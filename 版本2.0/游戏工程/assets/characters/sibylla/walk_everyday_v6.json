@@ -1,0 +1,25 @@
+{
+	"anchor": [
+		32,
+		92
+	],
+	"columns": [
+		"step_a",
+		"idle",
+		"step_b"
+	],
+	"frame_size": [
+		64,
+		96
+	],
+	"front_back_source": "walk_everyday_v5.png",
+	"rows": [
+		"front",
+		"back",
+		"right",
+		"left"
+	],
+	"side_shared_scale": 0.225721784776903,
+	"source_sha256": "983dbc990e3cdca0ec6902beabe9a54fa004d0a3b9f77fae3403a49d3e5e4faf",
+	"status": "profile_revision_requires_visual_review"
+}

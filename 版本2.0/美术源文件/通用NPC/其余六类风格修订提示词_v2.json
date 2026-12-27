@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-07",
+  "tool": "built-in image_gen",
+  "prompts": [
+    {
+      "id": "maid_blue",
+      "prompt": "Use case: style-transfer. Make a transparent low-resolution walking sprite sheet for this NPC. Image1 is costume/identity reference ONLY. Image2 is approved same-game pixel STYLE and adult head/body/camera reference: MATCH its compact proportions, large coherent chunky pixel clusters, muted colors and overhead view; never keep the source's tall skinny small-headed anatomy. Adult visible height80 logical pixels in64x96 cell, head including hair around26pixels, short neck, torso upright, broad clear shoulders, visible crown/shoulder/boot tops. True 90-degree side profiles one eye visible, not diagonal.\nExactly20 complete figures, FIVE equal columns by FOUR equal rows. Row1 front DOWN, row2 back UP, row3 RIGHT profile screenright, row4 LEFT profile screenleft. Each row5distinct natural walk poses: left contact, left passing, neutral BOTH FEET GROUNDED, right passing, right contact. Same head/body size in every frame; small arm swing and cloth followthrough. No jumping, floating, high knees or running. Middle column genuine grounded idle. Crisp opaque dark outline, limited muted palette, NO gradients, antialiasing, glitter, scattered colored outline noise or bright blue eyes.\nAll cells same64:96 aspect, generous transparent gutters, entire hair and feet visible with margin. Genuine transparent background, no checkerboard, shadows, text, captions, gridlines, scenery or extra people.\nCharacter: Adult female household worker, dark brown/black hair in broad shoulder/upper-back clumps, desaturated slate-blue LONG dress and ivory long sleeves, muted brown FRONT apron with horizontal waistband and vertical panel. BACK blue dress and waist ties only, no front apron duplicated behind. Plain dark shoes. No noble jewelry or revealing neckline.",
+      "style": "maid_dark"
+    },
+    {
+      "id": "kitchen_helper",
+      "prompt": "Use case: style-transfer. Make a transparent low-resolution walking sprite sheet for this NPC. Image1 is costume/identity reference ONLY. Image2 is approved same-game pixel STYLE and adult head/body/camera reference: MATCH its compact proportions, large coherent chunky pixel clusters, muted colors and overhead view; never keep the source's tall skinny small-headed anatomy. Adult visible height80 logical pixels in64x96 cell, head including hair around26pixels, short neck, torso upright, broad clear shoulders, visible crown/shoulder/boot tops. True 90-degree side profiles one eye visible, not diagonal.\nExactly20 complete figures, FIVE equal columns by FOUR equal rows. Row1 front DOWN, row2 back UP, row3 RIGHT profile screenright, row4 LEFT profile screenleft. Each row5distinct natural walk poses: left contact, left passing, neutral BOTH FEET GROUNDED, right passing, right contact. Same head/body size in every frame; small arm swing and cloth followthrough. No jumping, floating, high knees or running. Middle column genuine grounded idle. Crisp opaque dark outline, limited muted palette, NO gradients, antialiasing, glitter, scattered colored outline noise or bright blue eyes.\nAll cells same64:96 aspect, generous transparent gutters, entire hair and feet visible with margin. Genuine transparent background, no checkerboard, shadows, text, captions, gridlines, scenery or extra people.\nCharacter: Adult male kitchen assistant, tousled short medium-brown hair, offwhite long sleeve shirt, dark muted olive-gray trousers, plain ivory FRONT work apron and brown practical shoes. Back has shirt and apron waist ties only, no white apron skirt behind. No tall modern chef toque, no pots or food in hands. Ordinary adult build, small dark eyes, not young noble or old head chef.",
+      "style": "maid_dark"
+    },
+    {
+      "id": "yard_servant",
+      "prompt": "Use case: style-transfer. Make a transparent low-resolution walking sprite sheet for this NPC. Image1 is costume/identity reference ONLY. Image2 is approved same-game pixel STYLE and adult head/body/camera reference: MATCH its compact proportions, large coherent chunky pixel clusters, muted colors and overhead view; never keep the source's tall skinny small-headed anatomy. Adult visible height80 logical pixels in64x96 cell, head including hair around26pixels, short neck, torso upright, broad clear shoulders, visible crown/shoulder/boot tops. True 90-degree side profiles one eye visible, not diagonal.\nExactly20 complete figures, FIVE equal columns by FOUR equal rows. Row1 front DOWN, row2 back UP, row3 RIGHT profile screenright, row4 LEFT profile screenleft. Each row5distinct natural walk poses: left contact, left passing, neutral BOTH FEET GROUNDED, right passing, right contact. Same head/body size in every frame; small arm swing and cloth followthrough. No jumping, floating, high knees or running. Middle column genuine grounded idle. Crisp opaque dark outline, limited muted palette, NO gradients, antialiasing, glitter, scattered colored outline noise or bright blue eyes.\nAll cells same64:96 aspect, generous transparent gutters, entire hair and feet visible with margin. Genuine transparent background, no checkerboard, shadows, text, captions, gridlines, scenery or extra people.\nCharacter: Adult male courtyard servant, short dark wavy hair, plain muted brown long sleeve tunic, darker brown trousers, small brown belt and worn dark brown shoes. Ordinary compact adult body, neutral expression, no apron, armor, sword, noble trim, cape or hat. Fully clothed, relaxed hands.",
+      "style": "gate_chain"
+    },
+    {
+      "id": "mercenary_leather",
+      "prompt": "Use case: style-transfer. Make a transparent low-resolution walking sprite sheet for this NPC. Image1 is costume/identity reference ONLY. Image2 is approved same-game pixel STYLE and adult head/body/camera reference: MATCH its compact proportions, large coherent chunky pixel clusters, muted colors and overhead view; never keep the source's tall skinny small-headed anatomy. Adult visible height80 logical pixels in64x96 cell, head including hair around26pixels, short neck, torso upright, broad clear shoulders, visible crown/shoulder/boot tops. True 90-degree side profiles one eye visible, not diagonal.\nExactly20 complete figures, FIVE equal columns by FOUR equal rows. Row1 front DOWN, row2 back UP, row3 RIGHT profile screenright, row4 LEFT profile screenleft. Each row5distinct natural walk poses: left contact, left passing, neutral BOTH FEET GROUNDED, right passing, right contact. Same head/body size in every frame; small arm swing and cloth followthrough. No jumping, floating, high knees or running. Middle column genuine grounded idle. Crisp opaque dark outline, limited muted palette, NO gradients, antialiasing, glitter, scattered colored outline noise or bright blue eyes.\nAll cells same64:96 aspect, generous transparent gutters, entire hair and feet visible with margin. Genuine transparent background, no checkerboard, shadows, text, captions, gridlines, scenery or extra people.\nCharacter: Adult male ordinary mercenary, low brown leather cap, muted brown leather torso armor and modest shoulder panels over offwhite long sleeves, dark olive-gray trousers, leather belt and boots. No plume, feather, bright heraldry or huge pauldrons. No weapons or shield for this walk set. Helmet/cap and armor wrap consistently to rear, no face or front belt buckle on back. Compact adult, visibly distinct from metal kettle guard.",
+      "style": "gate_chain"
+    },
+    {
+      "id": "pantry_worker",
+      "prompt": "Use case: style-transfer. Make a transparent low-resolution walking sprite sheet for this NPC. Image1 is costume/identity reference ONLY. Image2 is approved same-game pixel STYLE and adult head/body/camera reference: MATCH its compact proportions, large coherent chunky pixel clusters, muted colors and overhead view; never keep the source's tall skinny small-headed anatomy. Adult visible height80 logical pixels in64x96 cell, head including hair around26pixels, short neck, torso upright, broad clear shoulders, visible crown/shoulder/boot tops. True 90-degree side profiles one eye visible, not diagonal.\nExactly20 complete figures, FIVE equal columns by FOUR equal rows. Row1 front DOWN, row2 back UP, row3 RIGHT profile screenright, row4 LEFT profile screenleft. Each row5distinct natural walk poses: left contact, left passing, neutral BOTH FEET GROUNDED, right passing, right contact. Same head/body size in every frame; small arm swing and cloth followthrough. No jumping, floating, high knees or running. Middle column genuine grounded idle. Crisp opaque dark outline, limited muted palette, NO gradients, antialiasing, glitter, scattered colored outline noise or bright blue eyes.\nAll cells same64:96 aspect, generous transparent gutters, entire hair and feet visible with margin. Genuine transparent background, no checkerboard, shadows, text, captions, gridlines, scenery or extra people.\nCharacter: Adult male pantry/food supply assistant. Short messy DARK ASH-BLOND hair in large muted clusters, NOT neon yellow spiky anime hair. Offwhite long sleeve shirt, charcoal trousers, plain dark umber FRONT apron, brown shoes. Back has shirt and apron waist ties, no front apron panel. Neutral adult expression, no hat, pots, baskets or props. Distinct from brown-haired white-apron kitchen helper.",
+      "style": "maid_dark"
+    },
+    {
+      "id": "robe_attendant",
+      "prompt": "Use case: style-transfer. Make a transparent low-resolution walking sprite sheet for this NPC. Image1 is costume/identity reference ONLY. Image2 is approved same-game pixel STYLE and adult head/body/camera reference: MATCH its compact proportions, large coherent chunky pixel clusters, muted colors and overhead view; never keep the source's tall skinny small-headed anatomy. Adult visible height80 logical pixels in64x96 cell, head including hair around26pixels, short neck, torso upright, broad clear shoulders, visible crown/shoulder/boot tops. True 90-degree side profiles one eye visible, not diagonal.\nExactly20 complete figures, FIVE equal columns by FOUR equal rows. Row1 front DOWN, row2 back UP, row3 RIGHT profile screenright, row4 LEFT profile screenleft. Each row5distinct natural walk poses: left contact, left passing, neutral BOTH FEET GROUNDED, right passing, right contact. Same head/body size in every frame; small arm swing and cloth followthrough. No jumping, floating, high knees or running. Middle column genuine grounded idle. Crisp opaque dark outline, limited muted palette, NO gradients, antialiasing, glitter, scattered colored outline noise or bright blue eyes.\nAll cells same64:96 aspect, generous transparent gutters, entire hair and feet visible with margin. Genuine transparent background, no checkerboard, shadows, text, captions, gridlines, scenery or extra people.\nCharacter: Adult ordinary household attendant in plain dull brown hooded long robe, dark inner collar, narrow rope waist tie and dark practical shoes. Hands at sides, no staff, spell glow, mystical eyes, crosses or religious symbols. Hood shows top plane consistent with cast camera, face has modest shadow but remains human; back has continuous hood and robe, no face or front collar duplicated. Costume reference only, not a named doctor identity.",
+      "style": "gate_chain"
+    }
+  ],
+  "sources": [
+    {
+      "id": "maid_blue",
+      "path": "C:\\Users\\shi\\.codex\\generated_images\\01a18ca7-66ae-76a2-a7e6-af84dd0bc43c\\exec-00f62807-d964-41d8-84be-607e2396ac42.png"
+    },
+    {
+      "id": "kitchen_helper",
+      "path": "C:\\Users\\shi\\.codex\\generated_images\\01a18ca7-66ae-76a2-a7e6-af84dd0bc43c\\exec-bdceabf9-6543-4b7d-a580-80eba8e65ed3.png"
+    },
+    {
+      "id": "yard_servant",
+      "path": "C:\\Users\\shi\\.codex\\generated_images\\01a18ca7-66ae-76a2-a7e6-af84dd0bc43c\\exec-9604d30c-b9dd-46be-991c-bce799bcfe8d.png"
+    },
+    {
+      "id": "mercenary_leather",
+      "path": "C:\\Users\\shi\\.codex\\generated_images\\01a18ca7-66ae-76a2-a7e6-af84dd0bc43c\\exec-717e9f24-ebac-48ad-abdf-d21f347ffb2a.png"
+    },
+    {
+      "id": "pantry_worker",
+      "path": "C:\\Users\\shi\\.codex\\generated_images\\01a18ca7-66ae-76a2-a7e6-af84dd0bc43c\\exec-cffe3822-eda0-4f36-ad38-d7f070a49740.png"
+    },
+    {
+      "id": "robe_attendant",
+      "path": "C:\\Users\\shi\\.codex\\generated_images\\01a18ca7-66ae-76a2-a7e6-af84dd0bc43c\\exec-25be7691-660c-47e1-a50e-42f10ba6d75b.png"
+    }
+  ],
+  "license": "CC-BY-SA-3.0; adaptations of matching LPC compositions; original credits retained"
+}

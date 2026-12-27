@@ -7,14 +7,14 @@
 <link rel="stylesheet" href="style.css">
 <!-- 日常层的样式（HUD 时间显示 / 【日记】按钮 / 日记本）。只增不改，
      全部挂在 dy- 前缀的类上，撞不到 style.css 里的任何一条 -->
-<link rel="stylesheet" href="../daily/daily.css">
+<link rel="stylesheet" href="../04_游戏程序/系统/daily.css">
 <!-- 熬药界面的样式（浮层 / 火候与火口那两根条 / 手册 / 结算）。
      同样只增不改，全部挂在 dy-brew- 前缀的类上 -->
-<link rel="stylesheet" href="../daily/brew.css">
+<link rel="stylesheet" href="../04_游戏程序/系统/brew.css">
 </head>
 <body>
 
-<!-- 加载失败时的提示（比如用 file:// 直接双击打开，fetch 读不到 story.json） -->
+<!-- 加载失败时的提示（比如用 file:// 直接双击打开，fetch 读不到剧本 JSON） -->
 <pre id="boot-error"></pre>
 
 <div id="app">
@@ -24,7 +24,7 @@
 
     <!-- 背景：像素块网格 + 真实图片层。
          图片层盖在网格上面；图不存在（404）时浏览器什么都不画，像素块就露出来了。
-         换成真图：把文件放到 act1/images/<素材key>.jpg —— 见 ui.js 顶部的说明 -->
+         换成真图：把文件放到 images/<素材key>.jpg —— 见 ui.js 顶部的说明 -->
     <div id="bg-layer">
       <div id="bg-grid-host"></div>
       <div id="bg-image" data-src="images/bg_hall.jpg"></div>
@@ -152,21 +152,26 @@
 <!-- 引擎：剧情规则与数值（纯逻辑，不依赖 DOM，Node 里也能跑） -->
 <script src="engine.js"></script>
 <!-- 渲染层（把引擎数据画成上面的 DOM） -->
+<script>
+  // 正式页面的剧本入口（相对本页面 URL）。stage0 不设这个变量，
+  // 仍按 ui.js 的老约定读它自己目录下的 story.json。
+  window.ACT1_STORY_URL = '../03_游戏运行文本/第一幕/第一天/act1.json';
+</script>
 <script src="ui.js"></script>
 <!-- 日记本的规则：一天记哪几条、现在第几天什么时辰。纯逻辑，不碰 DOM；
-     tests/daily.test.cjs 跑的是同一份 -->
-<script src="../daily/diary.js"></script>
+     06_测试/daily.test.cjs 跑的是同一份 -->
+<script src="../04_游戏程序/系统/diary.js"></script>
 <!-- 日常层的界面层：HUD 左上角的时间显示 + HUD 上的【日记】按钮 + 摊开的册子。
      排在 ui.js 后面，DOM 全是运行时 createElement 造的，不往这个页面加新 id -->
-<script src="../daily/daily.js"></script>
+<script src="../04_游戏程序/系统/daily.js"></script>
 <!-- 熬药那一路，三份的次序不能换：目录（材料与药方）→ 引擎（判定与结算）→ 界面。
      加起来的规矩与上面一样：DOM 全是运行时建的，index.html 一个新 id 都没添 -->
-<script src="../daily/alchemy.js"></script>
-<!-- 六张物品图（现在是占位，带「占位」角标）。有正式图就把 src 写进 story.json -->
-<script src="../daily/item-icons.js"></script>
+<script src="../04_游戏程序/系统/alchemy.js"></script>
+<!-- 六张物品图（现在是占位，带「占位」角标）。有正式图就写进 daily.json 的 art.assets -->
+<script src="../04_游戏程序/系统/item-icons.js"></script>
 <!-- 制作执行引擎：状态机、三条工序处理器、评分、结算计划。纯逻辑，Node 里也能跑 -->
-<script src="../daily/brew.js"></script>
+<script src="../04_游戏程序/系统/brew.js"></script>
 <!-- 熬药浮层：挂在 dy_d2_ev_brew_e 的倒数第二句之后；账册那条固定采购也在这层结 -->
-<script src="../daily/brew-ui.js"></script>
+<script src="../04_游戏程序/系统/brew-ui.js"></script>
 </body>
 </html>

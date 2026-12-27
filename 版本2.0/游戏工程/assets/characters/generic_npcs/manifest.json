@@ -1,0 +1,418 @@
+[
+	{
+		"anchor": [
+			32,
+			92
+		],
+		"columns": 8,
+		"frame_size": [
+			64,
+			96
+		],
+		"id": "maid_dark",
+		"idle": "res://assets/characters/generic_npcs/maid_dark_idle.png",
+		"license": "CC-BY-SA-3.0",
+		"name": "勤务女佣·深裙",
+		"native_bounds": [
+			17,
+			13,
+			30,
+			51
+		],
+		"scale": 1.56862745098039,
+		"sources": [
+			{
+				"file": "Clothes00/Clothes00/LongHairBack_brunette.png",
+				"sha256": "b399e63956d6e3e02371d9868ec638330c455053b860586cb3a519395337ae6f"
+			},
+			{
+				"file": "lpcfemalelight.png",
+				"sha256": "7ad67d78c3955b4f9d6088c17a514c394b1831d369e720e0c2861b3e4d16cfda"
+			},
+			{
+				"file": "Clothes00/Clothes00/LongBoots_dark.png",
+				"sha256": "a1cd9d3d7aa24b7e5b50ff4af6e0b9a17e1dd732e0627a2ce3c8b8be46f52ba3"
+			},
+			{
+				"file": "Clothes00/Clothes00/TightDress_black.png",
+				"sha256": "c746f14fec42e50b7d864c7b78dfc06244da8442664cc291517dd00ad2839118"
+			},
+			{
+				"file": "Aprons/Aprons/Apron_female_white.png",
+				"sha256": "131b36618e8b977914f5a2e34c4e682e3b75a58d5ff11a1a58ed8c0754df553b"
+			},
+			{
+				"file": "Clothes00/Clothes00/LongHair_brunette.png",
+				"sha256": "2baef95418bec43dfc9da756107b29e22fbc91f4217051325a829cef843ac971"
+			}
+		],
+		"status": "existing_asset_candidate_not_named_character_final",
+		"walk": "res://assets/characters/generic_npcs/maid_dark_walk.png"
+	},
+	{
+		"anchor": [
+			32,
+			92
+		],
+		"columns": 8,
+		"frame_size": [
+			64,
+			96
+		],
+		"id": "maid_blue",
+		"idle": "res://assets/characters/generic_npcs/maid_blue_idle.png",
+		"license": "CC-BY-SA-3.0",
+		"name": "勤务女佣·蓝裙",
+		"native_bounds": [
+			17,
+			13,
+			30,
+			51
+		],
+		"scale": 1.56862745098039,
+		"sources": [
+			{
+				"file": "Clothes00/Clothes00/LongHairBack_black.png",
+				"sha256": "238dd198c19ad0de1985aae6bf982a830b2cbdc5629dd3ccf7bef251bd718d73"
+			},
+			{
+				"file": "lpcfemalelight.png",
+				"sha256": "7ad67d78c3955b4f9d6088c17a514c394b1831d369e720e0c2861b3e4d16cfda"
+			},
+			{
+				"file": "Clothes00/Clothes00/LongBoots_dark.png",
+				"sha256": "a1cd9d3d7aa24b7e5b50ff4af6e0b9a17e1dd732e0627a2ce3c8b8be46f52ba3"
+			},
+			{
+				"file": "Clothes00/Clothes00/TightDress_lightblue.png",
+				"sha256": "a5d85b3bd52299e239335edea8c53eda2861733638bde985efde7edf9c19346a"
+			},
+			{
+				"file": "Aprons/Aprons/Apron_female.png",
+				"sha256": "56d5fd8f400d113df1abee7334afd1486e45f7c43f03d928d2e64121087c6eef"
+			},
+			{
+				"file": "Clothes00/Clothes00/LongHair_black.png",
+				"sha256": "d1872358cd424811bc4508d0bc4eb43b6ff873a0a63fd5d6bbe4fc0f45accb66"
+			}
+		],
+		"status": "existing_asset_candidate_not_named_character_final",
+		"walk": "res://assets/characters/generic_npcs/maid_blue_walk.png"
+	},
+	{
+		"anchor": [
+			32,
+			92
+		],
+		"columns": 8,
+		"frame_size": [
+			64,
+			96
+		],
+		"id": "kitchen_helper",
+		"idle": "res://assets/characters/generic_npcs/kitchen_helper_idle.png",
+		"license": "CC-BY-SA-3.0",
+		"name": "厨房帮工",
+		"native_bounds": [
+			16,
+			8,
+			32,
+			55
+		],
+		"scale": 1.45454545454545,
+		"sources": [
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/BODY_male.png",
+				"sha256": "81f975f01d9c41c82e1e983d98be825d8b91996498d4936b270a83daec28203f"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/FEET_shoes_brown.png",
+				"sha256": "c3a1e902b55a9133979af74121deef3185cabfc68fa92d0deaa35c159dcdb5e6"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/LEGS_pants_greenish.png",
+				"sha256": "7845a3dab0279c91c39c8c98d2d7f2250781ef1e382ad467d663b16e96c8a923"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/TORSO_leather_armor_shirt_white.png",
+				"sha256": "b77ab473a38b2d0339bed070219c04d0d31667900054b0c898125070768e9bec"
+			},
+			{
+				"file": "Aprons/Aprons/Apron_male_white.png",
+				"sha256": "8443611b1712c185467ab1a6ae078a99e42b70d92398d924d8451f61acb0d705"
+			},
+			{
+				"file": "Clothes01/Clothes01/HalfMessy_brunette.png",
+				"sha256": "4243fcf4dc52fe32906f079865ddc2ecf172b4e4d2c489c16b2c2c4f000b2e1a"
+			}
+		],
+		"status": "existing_asset_candidate_not_named_character_final",
+		"walk": "res://assets/characters/generic_npcs/kitchen_helper_walk.png"
+	},
+	{
+		"anchor": [
+			32,
+			92
+		],
+		"columns": 8,
+		"frame_size": [
+			64,
+			96
+		],
+		"id": "yard_servant",
+		"idle": "res://assets/characters/generic_npcs/yard_servant_idle.png",
+		"license": "CC-BY-SA-3.0",
+		"name": "庭院勤务仆役",
+		"native_bounds": [
+			16,
+			8,
+			32,
+			55
+		],
+		"scale": 1.45454545454545,
+		"sources": [
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/BODY_male.png",
+				"sha256": "81f975f01d9c41c82e1e983d98be825d8b91996498d4936b270a83daec28203f"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/FEET_shoes_brown.png",
+				"sha256": "c3a1e902b55a9133979af74121deef3185cabfc68fa92d0deaa35c159dcdb5e6"
+			},
+			{
+				"file": "Clothes01/Clothes01/Pants_brown.png",
+				"sha256": "aa3acaef9ed8be718d463a772e24dc897430b50e9e7ce7f41e794c7cf92c41ca"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/TORSO_robe_shirt_brown.png",
+				"sha256": "05520db7b4984606423e4cf22f65036762188b173ce7eb6310b84a184c9e9f25"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/BELT_leather.png",
+				"sha256": "21781079e178887c02440a22f0ed3ba5ccccbd5c11664dcdaad3cb0d5a7b54b2"
+			},
+			{
+				"file": "Clothes01/Clothes01/HalfMessy_black.png",
+				"sha256": "e005878bc2826ab5fdbe4b52689fcb9132ff13d707af4181d875e32fc8e978e5"
+			}
+		],
+		"status": "existing_asset_candidate_not_named_character_final",
+		"walk": "res://assets/characters/generic_npcs/yard_servant_walk.png"
+	},
+	{
+		"anchor": [
+			32,
+			92
+		],
+		"columns": 8,
+		"frame_size": [
+			64,
+			96
+		],
+		"id": "mercenary_leather",
+		"idle": "res://assets/characters/generic_npcs/mercenary_leather_idle.png",
+		"license": "CC-BY-SA-3.0",
+		"name": "佣兵·皮甲",
+		"native_bounds": [
+			10,
+			6,
+			44,
+			57
+		],
+		"scale": 1.40350877192982,
+		"sources": [
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/BODY_male.png",
+				"sha256": "81f975f01d9c41c82e1e983d98be825d8b91996498d4936b270a83daec28203f"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/FEET_shoes_brown.png",
+				"sha256": "c3a1e902b55a9133979af74121deef3185cabfc68fa92d0deaa35c159dcdb5e6"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/LEGS_pants_greenish.png",
+				"sha256": "7845a3dab0279c91c39c8c98d2d7f2250781ef1e382ad467d663b16e96c8a923"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/TORSO_leather_armor_shirt_white.png",
+				"sha256": "b77ab473a38b2d0339bed070219c04d0d31667900054b0c898125070768e9bec"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/TORSO_leather_armor_torso.png",
+				"sha256": "692f355b6eeafa53ee7c09cee7d5a592fd4cda433be149760a6261ed678762c5"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/TORSO_leather_armor_shoulders.png",
+				"sha256": "1c666fa7cb02b435f6dbdcea8b1fc70d46bebe2a660ede0d5c2d2080fea519de"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/TORSO_leather_armor_bracers.png",
+				"sha256": "1acc8eaac32e33b60c8eb551b322dff0b84aaf35a64e57303ce933e2e8e15c19"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/BELT_leather.png",
+				"sha256": "21781079e178887c02440a22f0ed3ba5ccccbd5c11664dcdaad3cb0d5a7b54b2"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/HEAD_leather_armor_hat.png",
+				"sha256": "bf1d3b4c5ac71c8fb120a9ab34acee45503e43b0ffae9bf067502856920f7230"
+			}
+		],
+		"status": "existing_asset_candidate_not_named_character_final",
+		"walk": "res://assets/characters/generic_npcs/mercenary_leather_walk.png"
+	},
+	{
+		"anchor": [
+			32,
+			92
+		],
+		"columns": 8,
+		"frame_size": [
+			64,
+			96
+		],
+		"id": "gate_chain",
+		"idle": "res://assets/characters/generic_npcs/gate_chain_idle.png",
+		"license": "CC-BY-SA-3.0",
+		"name": "门楼守卫·锁甲",
+		"native_bounds": [
+			16,
+			13,
+			32,
+			50
+		],
+		"scale": 1.6,
+		"sources": [
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/BODY_male.png",
+				"sha256": "81f975f01d9c41c82e1e983d98be825d8b91996498d4936b270a83daec28203f"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/FEET_shoes_brown.png",
+				"sha256": "c3a1e902b55a9133979af74121deef3185cabfc68fa92d0deaa35c159dcdb5e6"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/LEGS_pants_greenish.png",
+				"sha256": "7845a3dab0279c91c39c8c98d2d7f2250781ef1e382ad467d663b16e96c8a923"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/TORSO_chain_armor_torso.png",
+				"sha256": "b6d12ce9b710318893138576a972774449f5fe4fc4d8196feac0a1f1badcd327"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/BELT_leather.png",
+				"sha256": "21781079e178887c02440a22f0ed3ba5ccccbd5c11664dcdaad3cb0d5a7b54b2"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/HEAD_chain_armor_hood.png",
+				"sha256": "bd3804b3d3edca89b9e744866486f2bb603d988ef34c8f3b3dd7874e05133579"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/HEAD_chain_armor_helmet.png",
+				"sha256": "0e49b4b391f67818de133345d49f0d8e17f39d0069a078b86d20f5ab4d17be17"
+			}
+		],
+		"status": "existing_asset_candidate_not_named_character_final",
+		"walk": "res://assets/characters/generic_npcs/gate_chain_walk.png"
+	},
+	{
+		"anchor": [
+			32,
+			92
+		],
+		"columns": 8,
+		"frame_size": [
+			64,
+			96
+		],
+		"id": "pantry_worker",
+		"idle": "res://assets/characters/generic_npcs/pantry_worker_idle.png",
+		"license": "CC-BY-SA-3.0",
+		"name": "食品库勤务仆役",
+		"native_bounds": [
+			16,
+			8,
+			32,
+			55
+		],
+		"scale": 1.45454545454545,
+		"sources": [
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/BODY_male.png",
+				"sha256": "81f975f01d9c41c82e1e983d98be825d8b91996498d4936b270a83daec28203f"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/FEET_shoes_brown.png",
+				"sha256": "c3a1e902b55a9133979af74121deef3185cabfc68fa92d0deaa35c159dcdb5e6"
+			},
+			{
+				"file": "Clothes01/Clothes01/Pants_black.png",
+				"sha256": "0c2f34e1bf0fc94e610e3fec11416cd541b60bee68cb5793bd2874fb924ffd18"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/TORSO_leather_armor_shirt_white.png",
+				"sha256": "b77ab473a38b2d0339bed070219c04d0d31667900054b0c898125070768e9bec"
+			},
+			{
+				"file": "Aprons/Aprons/Apron_male.png",
+				"sha256": "ae6534b3f1ddb44bc6aad9f8da095b645e8ed306ef8ff7654715f7195978adcc"
+			},
+			{
+				"file": "Clothes01/Clothes01/HalfMessy_gold.png",
+				"sha256": "6b9db7c69dc73e913c976fd5e151c2bdd8d2d437012524559f0d43e8b1780998"
+			}
+		],
+		"status": "existing_asset_candidate_not_named_character_final",
+		"walk": "res://assets/characters/generic_npcs/pantry_worker_walk.png"
+	},
+	{
+		"anchor": [
+			32,
+			92
+		],
+		"columns": 8,
+		"frame_size": [
+			64,
+			96
+		],
+		"id": "robe_attendant",
+		"idle": "res://assets/characters/generic_npcs/robe_attendant_idle.png",
+		"license": "CC-BY-SA-3.0",
+		"name": "药师服装候选",
+		"native_bounds": [
+			16,
+			14,
+			32,
+			49
+		],
+		"scale": 1.63265306122449,
+		"sources": [
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/BODY_male.png",
+				"sha256": "81f975f01d9c41c82e1e983d98be825d8b91996498d4936b270a83daec28203f"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/FEET_shoes_brown.png",
+				"sha256": "c3a1e902b55a9133979af74121deef3185cabfc68fa92d0deaa35c159dcdb5e6"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/LEGS_robe_skirt.png",
+				"sha256": "b7145329dfa40b52b30d1df765a6a2caeff60bf91f98aab45c8a06190d1710e2"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/TORSO_robe_shirt_brown.png",
+				"sha256": "05520db7b4984606423e4cf22f65036762188b173ce7eb6310b84a184c9e9f25"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/BELT_rope.png",
+				"sha256": "926aba27be5780329361fe332bfdfe0222cc43361d4d19596e157feee413657a"
+			},
+			{
+				"file": "lpc_entry/lpc_entry/png/walkcycle/HEAD_robe_hood.png",
+				"sha256": "889e87f5be90b3a01d0aa03871e76e90367c4e8fff9e8ee5791cb5c7feeec18b"
+			}
+		],
+		"status": "existing_asset_candidate_not_named_character_final",
+		"walk": "res://assets/characters/generic_npcs/robe_attendant_walk.png"
+	}
+]

@@ -1,0 +1,1200 @@
+{
+  "authority": "2026-11-22 用户明确批准v0.2：召见答应后先出房等候，再带路；2026-11-24 用户要求删除重复应门走位、补齐牵手入座和原文动作演出。",
+  "before": {
+    "id": "opening_bedroom",
+    "text_status": "author_script_with_authorized_narration_and_floor_adaptation",
+    "source": "版本1.0/作者剧情稿/当前有效/普里森堡_第一二天剧情稿_第一夜日记后续衔接修正版.docx",
+    "source_sha256": "04a122b877363bac9019d17cf93077147b2c8cd0f19829f31fb7b14218373575",
+    "entry": "b1_room",
+    "nodes": [
+      {
+        "id": "b1_room",
+        "title": "第一天 · 新房间",
+        "lines": [
+          {
+            "id": "bedroom_112",
+            "speaker": "旁白",
+            "text": "房间很狭窄，但是这里的待遇，比你这半年间待过的任何一位伯爵公爵家都要好上很多。至少，不再是女仆们挤在一起的隔间。",
+            "kind": "narration",
+            "source_paragraph": 112,
+            "read_seconds": 9.2
+          },
+          {
+            "id": "bedroom_113",
+            "speaker": "旁白",
+            "text": "你站起身，将行李放在床上，手指摸着崭新的木柜。看来奥布里并不准备为难你。",
+            "kind": "narration",
+            "source_paragraph": 113,
+            "read_seconds": 6.34,
+            "actions": [
+              {
+                "at": "你站起身",
+                "event": "stand_up"
+              },
+              {
+                "at": "将行李放在床上",
+                "event": "put_luggage"
+              },
+              {
+                "at": "手指摸着崭新的木柜",
+                "event": "inspect_cabinet"
+              }
+            ]
+          }
+        ],
+        "next": "b2_haier_knock"
+      },
+      {
+        "id": "b2_haier_knock",
+        "title": "第一天 · 新房间",
+        "lines": [
+          {
+            "id": "bedroom_115",
+            "speaker": "海尔",
+            "text": "西比拉小姐，这是布朗先生叫我送来的衣服。",
+            "kind": "dialogue",
+            "source_paragraph": 115,
+            "read_seconds": 5,
+            "actions": [
+              {
+                "at": "送来的衣服",
+                "event": "hear_haier"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_116",
+            "speaker": "旁白",
+            "text": "房外，忽然传来一个稚嫩又胆怯的喊声，不用打开房门，你也知道是谁。",
+            "kind": "narration",
+            "source_paragraph": 116,
+            "read_seconds": 5.77
+          },
+          {
+            "id": "bedroom_117",
+            "speaker": "旁白",
+            "text": "你将门轻轻打开一条不大不小的缝，海尔站在门外。一套是女仆服，另一套是作为教师的衣服，你看着像是女牧师的衣服。",
+            "kind": "narration",
+            "source_paragraph": 117,
+            "read_seconds": 8.91,
+            "actions": [
+              {
+                "at": "一条不大不小的缝",
+                "event": "crack_door"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_118",
+            "speaker": "旁白",
+            "text": "你接过衣服，笑了笑。",
+            "kind": "narration",
+            "source_paragraph": 118,
+            "read_seconds": 2.63,
+            "actions": [
+              {
+                "at": "接过衣服",
+                "event": "take_clothes"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_119",
+            "speaker": "西比拉",
+            "text": "海尔，谢谢你，你现在还有事要做吗？",
+            "kind": "dialogue",
+            "source_paragraph": 119,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_120",
+            "speaker": "海尔",
+            "text": "唉！",
+            "kind": "dialogue",
+            "source_paragraph": 120,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_121",
+            "speaker": "旁白",
+            "text": "海尔突然惊叫一声，随后面容怪异，眼睛四处乱瞟着——",
+            "kind": "narration",
+            "source_paragraph": 121,
+            "read_seconds": 5.07,
+            "actions": [
+              {
+                "at": "眼睛四处乱瞟着",
+                "event": "haier_hesitates"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_122",
+            "speaker": "海尔",
+            "text": "布朗，布朗先生叫我……",
+            "kind": "dialogue",
+            "source_paragraph": 122,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_123",
+            "speaker": "旁白",
+            "text": "海尔憋红了脸，仿佛是要说出什么艰难的话。",
+            "kind": "narration",
+            "source_paragraph": 123,
+            "read_seconds": 5
+          }
+        ],
+        "next": "b3_letgo"
+      },
+      {
+        "id": "b3_letgo",
+        "title": "第一天 · 新房间",
+        "lines": [
+          {
+            "id": "bedroom_133",
+            "speaker": "西比拉",
+            "text": "不愿意吗？没关系的，那下次再见了，海尔。",
+            "kind": "dialogue",
+            "source_paragraph": 133,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_134",
+            "speaker": "旁白",
+            "text": "你见海尔慌乱的样子，倚着房门，语气轻柔，随后准备将门关上。",
+            "kind": "narration",
+            "source_paragraph": 134,
+            "read_seconds": 5.34,
+            "actions": [
+              {
+                "at": "准备将门关上",
+                "event": "close_door"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_135",
+            "speaker": "旁白",
+            "text": "海尔伸手抵住了门。",
+            "kind": "narration",
+            "source_paragraph": 135,
+            "read_seconds": 2.49,
+            "actions": [
+              {
+                "at": "抵住了门",
+                "event": "hold_door"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_136",
+            "speaker": "海尔",
+            "text": "西，西比拉小姐，不是这样的，我，管家先生叫我给你交代一些事情。",
+            "kind": "dialogue",
+            "source_paragraph": 136,
+            "read_seconds": 5.93
+          }
+        ],
+        "next": "b4_enter"
+      },
+      {
+        "id": "b4_enter",
+        "title": "第一天 · 新房间",
+        "lines": [
+          {
+            "id": "bedroom_139",
+            "speaker": "西比拉",
+            "text": "既然这样，小海尔，进来说吧，我也有些疑问想要问你。",
+            "kind": "dialogue",
+            "source_paragraph": 139,
+            "read_seconds": 5.07
+          },
+          {
+            "id": "bedroom_140",
+            "speaker": "旁白",
+            "text": "你重新将门打开，指着床边，随后将衣服放在了书桌之上。",
+            "kind": "narration",
+            "source_paragraph": 140,
+            "read_seconds": 4.91,
+            "actions": [
+              {
+                "at": "重新将门打开",
+                "event": "open_inside"
+              },
+              {
+                "at": "指着床边",
+                "event": "indicate_bed"
+              },
+              {
+                "at": "放在了书桌之上",
+                "event": "put_clothes"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_141",
+            "speaker": "旁白",
+            "text": "海尔走进房间，好奇地打量着，毫不掩饰她的羡慕。",
+            "kind": "narration",
+            "source_paragraph": 141,
+            "read_seconds": 4.49,
+            "actions": [
+              {
+                "at": "走进房间",
+                "event": "haier_enters"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_142",
+            "speaker": "海尔",
+            "text": "西比拉小姐能拥有独立的房间真好啊。",
+            "kind": "dialogue",
+            "source_paragraph": 142,
+            "read_seconds": 5
+          }
+        ],
+        "next": "b5_quarters"
+      },
+      {
+        "id": "b5_quarters",
+        "title": "第一夜 · 与海尔交谈",
+        "lines": [
+          {
+            "id": "bedroom_149",
+            "speaker": "西比拉",
+            "text": "你们是住哪呢？",
+            "kind": "dialogue",
+            "source_paragraph": 149,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_150",
+            "speaker": "旁白",
+            "text": "你牵着海尔在床沿坐下，床垫发出一声轻响。",
+            "kind": "narration",
+            "source_paragraph": 150,
+            "read_seconds": 4.06,
+            "actions": [
+              {
+                "at": "在床沿坐下",
+                "event": "sit_together"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_152",
+            "speaker": "海尔",
+            "text": "在阁楼的隔间里，所有的低级女仆都是睡在那。",
+            "kind": "dialogue",
+            "source_paragraph": 152,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_153",
+            "speaker": "旁白",
+            "text": "她看着西比拉，补充道——",
+            "kind": "narration",
+            "source_paragraph": 153,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_154",
+            "speaker": "海尔",
+            "text": "二楼是厨师长、糕点师、大人的药师和管家先生住的地方，而三楼是大人以及伊莎贝尔小姐居住的地方，现在又加上了西比拉小姐。",
+            "kind": "dialogue",
+            "source_paragraph": 154,
+            "read_seconds": 9.79
+          }
+        ],
+        "next": "b5_no_servant"
+      },
+      {
+        "id": "b5_no_servant",
+        "title": "第一夜 · 与海尔交谈",
+        "lines": [
+          {
+            "id": "bedroom_156",
+            "speaker": "西比拉",
+            "text": "伯爵大人没有贴身的仆人吗？",
+            "kind": "dialogue",
+            "source_paragraph": 156,
+            "read_seconds": 5
+          }
+        ],
+        "next": "b6_laundry"
+      },
+      {
+        "id": "b6_laundry",
+        "title": "第一夜 · 与海尔交谈",
+        "lines": [
+          {
+            "id": "bedroom_160",
+            "speaker": "海尔",
+            "text": "没有，大人不喜欢被打扰。",
+            "kind": "dialogue",
+            "source_paragraph": 160,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_161",
+            "speaker": "旁白",
+            "text": "海尔摇了摇头，嘟着嘴，坐在床上的脚还碰不到地面，随意地晃着，低下头。",
+            "kind": "narration",
+            "source_paragraph": 161,
+            "read_seconds": 6.06,
+            "actions": [
+              {
+                "at": "随意地晃着",
+                "event": "haier_feet"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_162",
+            "speaker": "海尔",
+            "text": "西比拉小姐，管家先生要我告诉你，洗衣房在一楼，你需要时刻保持衣服的整洁。",
+            "kind": "dialogue",
+            "source_paragraph": 162,
+            "read_seconds": 6.64
+          },
+          {
+            "id": "bedroom_163",
+            "speaker": "西比拉",
+            "text": "我会记住的。",
+            "kind": "dialogue",
+            "source_paragraph": 163,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_164",
+            "speaker": "旁白",
+            "text": "你笑了笑。",
+            "kind": "narration",
+            "source_paragraph": 164,
+            "read_seconds": 2.4
+          }
+        ],
+        "next": "b7_offer"
+      },
+      {
+        "id": "b7_offer",
+        "title": "第一夜 · 与海尔交谈",
+        "lines": [
+          {
+            "id": "bedroom_166",
+            "speaker": "旁白",
+            "text": "海尔瞟了你一眼，脸色忽然变得红润。",
+            "kind": "narration",
+            "source_paragraph": 166,
+            "read_seconds": 3.63
+          },
+          {
+            "id": "bedroom_167",
+            "speaker": "海尔",
+            "text": "要，要是西比拉小姐没有时间，把衣服给我，我可以帮您洗。",
+            "kind": "dialogue",
+            "source_paragraph": 167,
+            "read_seconds": 5.36
+          },
+          {
+            "id": "bedroom_168",
+            "speaker": "西比拉",
+            "text": "谢谢你的好心，小海尔。",
+            "kind": "dialogue",
+            "source_paragraph": 168,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_169",
+            "speaker": "旁白",
+            "text": "你有些惊讶，随后笑起来。",
+            "kind": "narration",
+            "source_paragraph": 169,
+            "read_seconds": 2.91
+          },
+          {
+            "id": "bedroom_170",
+            "speaker": "西比拉",
+            "text": "不过这么一点事，我自己还是能做的。",
+            "kind": "dialogue",
+            "source_paragraph": 170,
+            "read_seconds": 5
+          }
+        ],
+        "next": "b8_farewell"
+      },
+      {
+        "id": "b8_farewell",
+        "title": "第一夜 · 与海尔交谈",
+        "lines": [
+          {
+            "id": "bedroom_172",
+            "speaker": "旁白",
+            "text": "海尔没有勉强，沉默着晃了晃腿，最后跳下床，转了个身看向你。",
+            "kind": "narration",
+            "source_paragraph": 172,
+            "read_seconds": 5.34,
+            "actions": [
+              {
+                "at": "跳下床",
+                "event": "haier_stands"
+              },
+              {
+                "at": "看向你",
+                "event": "haier_turns"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_173",
+            "speaker": "海尔",
+            "text": "西比拉小姐，我还需要清洗士兵换下来的衣服，得回去了。",
+            "kind": "dialogue",
+            "source_paragraph": 173,
+            "read_seconds": 5.21
+          },
+          {
+            "id": "bedroom_174",
+            "speaker": "西比拉",
+            "text": "海尔要是有什么想问我的，可以随时来找我。",
+            "kind": "dialogue",
+            "source_paragraph": 174,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_175",
+            "speaker": "旁白",
+            "text": "你点了点头，将海尔送出房间。",
+            "kind": "narration",
+            "source_paragraph": 175,
+            "read_seconds": 3.2,
+            "actions": [
+              {
+                "at": "将海尔送出房间",
+                "event": "escort_out"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_176",
+            "speaker": "海尔",
+            "text": "谢谢您，西比拉小姐。",
+            "kind": "dialogue",
+            "source_paragraph": 176,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_177",
+            "speaker": "旁白",
+            "text": "海尔深深地弯腰感谢，终于放松了些——",
+            "kind": "narration",
+            "source_paragraph": 177,
+            "read_seconds": 5,
+            "actions": [
+              {
+                "at": "弯腰感谢",
+                "event": "haier_bows"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_178",
+            "speaker": "海尔",
+            "text": "我走了。",
+            "kind": "dialogue",
+            "source_paragraph": 178,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_179",
+            "speaker": "海尔",
+            "text": "对了，西比拉小姐，奥布里大人叫您去书房一趟。",
+            "kind": "dialogue",
+            "source_paragraph": 179,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_180",
+            "speaker": "西比拉",
+            "text": "嗯。",
+            "kind": "dialogue",
+            "source_paragraph": 180,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_181",
+            "speaker": "旁白",
+            "text": "你将房门关好，跟着海尔去书房。",
+            "kind": "narration",
+            "source_paragraph": 181,
+            "read_seconds": 3.34,
+            "actions": [
+              {
+                "at": "将房门关好",
+                "event": "close_farewell"
+              }
+            ]
+          }
+        ],
+        "ending": "第一夜 · 书房的吩咐"
+      }
+    ],
+    "scope": "Linear author scene112-181, no response menus. Questions about quarters and personal servants are sequential.",
+    "continuity": {
+      "floor": 3,
+      "adjacent_room": "伊莎贝尔",
+      "brown_residence_floor": 2
+    },
+    "adaptations": [
+      {
+        "source_paragraph": 154,
+        "original": "二楼是厨师长、糕点师和大人的药师住的地方，而三楼是大人、管家先生以及伊莎贝尔小姐居住的地方，现在又加上了西比拉小姐。",
+        "text": "二楼是厨师长、糕点师、大人的药师和管家先生住的地方，而三楼是大人以及伊莎贝尔小姐居住的地方，现在又加上了西比拉小姐。",
+        "authority": "用户本轮明确确认布朗住二楼，并要求修改原先将其安排在三楼的台词。"
+      }
+    ],
+    "narration_adaptations": [
+      {
+        "scene": "opening_bedroom",
+        "source_paragraph": 118,
+        "original": "她将衣服从海尔手上拿下，笑着说——",
+        "text": "西比拉接过衣服，笑了笑。",
+        "reason": "保留动作与情绪，去除重复引语提示"
+      },
+      {
+        "scene": "opening_bedroom",
+        "source_paragraph": 134,
+        "original": "西比拉见海尔慌乱的样子，倚着房门轻轻说道，随后准备将门关上。",
+        "text": "西比拉见海尔慌乱的样子，倚着房门，语气轻柔，随后准备将门关上。",
+        "reason": "保留动作与情绪，去除重复引语提示"
+      },
+      {
+        "scene": "opening_bedroom",
+        "source_paragraph": 135,
+        "original": "海尔见状将手卡着门，说道——",
+        "text": "海尔伸手抵住了门。",
+        "reason": "保留动作与情绪，去除重复引语提示"
+      },
+      {
+        "scene": "opening_bedroom",
+        "source_paragraph": 141,
+        "original": "海尔走进房间，好奇地打量着西比拉的布置，毫不掩饰她的羡慕，眼睛一闪一闪的发着亮，她说道——",
+        "text": "海尔走进房间，好奇地打量着西比拉的布置，毫不掩饰她的羡慕，眼睛一闪一闪的发着亮。",
+        "reason": "保留动作与情绪，去除重复引语提示"
+      },
+      {
+        "scene": "opening_bedroom",
+        "source_paragraph": 151,
+        "original": "海尔说道——",
+        "text": null,
+        "reason": "删除纯说话人提示"
+      },
+      {
+        "scene": "opening_bedroom",
+        "source_paragraph": 157,
+        "original": "西比拉问道。",
+        "text": null,
+        "reason": "删除纯说话人提示"
+      },
+      {
+        "scene": "opening_bedroom",
+        "source_paragraph": 161,
+        "original": "海尔摇了摇头，嘟着嘴，坐在床上的脚还碰不到地面，随意地晃着，低下头说道——",
+        "text": "海尔摇了摇头，嘟着嘴，坐在床上的脚还碰不到地面，随意地晃着，低下头。",
+        "reason": "保留动作与情绪，去除重复引语提示"
+      },
+      {
+        "scene": "opening_bedroom",
+        "source_paragraph": 164,
+        "original": "西比拉笑着说。",
+        "text": "西比拉笑了笑。",
+        "reason": "保留动作与情绪，去除重复引语提示"
+      },
+      {
+        "scene": "opening_bedroom",
+        "source_paragraph": 175,
+        "original": "西比拉点了点头，将海尔送出房间，对她说道。",
+        "text": "西比拉点了点头，将海尔送出房间。",
+        "reason": "保留动作与情绪，去除重复引语提示"
+      }
+    ]
+  },
+  "after": {
+    "id": "opening_bedroom",
+    "text_status": "author_script_with_authorized_narration_and_floor_adaptation",
+    "source": "版本1.0/作者剧情稿/当前有效/普里森堡_第一二天剧情稿_第一夜日记后续衔接修正版.docx",
+    "source_sha256": "04a122b877363bac9019d17cf93077147b2c8cd0f19829f31fb7b14218373575",
+    "entry": "b2_haier_knock",
+    "nodes": [
+      {
+        "id": "b2_haier_knock",
+        "title": "第一天 · 新房间",
+        "lines": [
+          {
+            "id": "bedroom_115",
+            "speaker": "海尔",
+            "text": "西比拉小姐，这是布朗先生叫我送来的衣服。",
+            "kind": "dialogue",
+            "source_paragraph": 115,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_116",
+            "speaker": "旁白",
+            "text": "房外，忽然传来一个稚嫩又胆怯的喊声，不用打开房门，你也知道是谁。",
+            "kind": "narration",
+            "source_paragraph": 116,
+            "read_seconds": 5.77
+          },
+          {
+            "id": "bedroom_117",
+            "speaker": "旁白",
+            "text": "你将门轻轻打开一条不大不小的缝，海尔站在门外。一套是女仆服，另一套是作为教师的衣服，你看着像是女牧师的衣服。",
+            "kind": "narration",
+            "source_paragraph": 117,
+            "read_seconds": 8.91,
+            "actions": [
+              {
+                "at": "一条不大不小的缝",
+                "event": "crack_door"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_118",
+            "speaker": "旁白",
+            "text": "你接过衣服，笑了笑。",
+            "kind": "narration",
+            "source_paragraph": 118,
+            "read_seconds": 2.63,
+            "actions": [
+              {
+                "at": "接过衣服",
+                "event": "take_clothes"
+              },
+              {
+                "at": "你接过",
+                "event": "sibylla_nod"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_119",
+            "speaker": "西比拉",
+            "text": "海尔，谢谢你，你现在还有事要做吗？",
+            "kind": "dialogue",
+            "source_paragraph": 119,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_120",
+            "speaker": "海尔",
+            "text": "唉！",
+            "kind": "dialogue",
+            "source_paragraph": 120,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_121",
+            "speaker": "旁白",
+            "text": "海尔突然惊叫一声，随后面容怪异，眼睛四处乱瞟着——",
+            "kind": "narration",
+            "source_paragraph": 121,
+            "read_seconds": 5.07,
+            "actions": [
+              {
+                "at": "眼睛四处乱瞟着",
+                "event": "haier_hesitates"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_122",
+            "speaker": "海尔",
+            "text": "布朗，布朗先生叫我……",
+            "kind": "dialogue",
+            "source_paragraph": 122,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_123",
+            "speaker": "旁白",
+            "text": "海尔憋红了脸，仿佛是要说出什么艰难的话。",
+            "kind": "narration",
+            "source_paragraph": 123,
+            "read_seconds": 5,
+            "actions": [
+              {
+                "at": "海尔憋",
+                "event": "haier_shy"
+              }
+            ]
+          }
+        ],
+        "next": "b3_letgo"
+      },
+      {
+        "id": "b3_letgo",
+        "title": "第一天 · 新房间",
+        "lines": [
+          {
+            "id": "bedroom_133",
+            "speaker": "西比拉",
+            "text": "不愿意吗？没关系的，那下次再见了，海尔。",
+            "kind": "dialogue",
+            "source_paragraph": 133,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_134",
+            "speaker": "旁白",
+            "text": "你见海尔慌乱的样子，倚着房门，语气轻柔，随后准备将门关上。",
+            "kind": "narration",
+            "source_paragraph": 134,
+            "read_seconds": 5.34,
+            "actions": [
+              {
+                "at": "准备将门关上",
+                "event": "close_door"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_135",
+            "speaker": "旁白",
+            "text": "海尔伸手抵住了门。",
+            "kind": "narration",
+            "source_paragraph": 135,
+            "read_seconds": 2.49,
+            "actions": [
+              {
+                "at": "抵住了门",
+                "event": "hold_door"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_136",
+            "speaker": "海尔",
+            "text": "西，西比拉小姐，不是这样的，我，管家先生叫我给你交代一些事情。",
+            "kind": "dialogue",
+            "source_paragraph": 136,
+            "read_seconds": 5.93
+          }
+        ],
+        "next": "b4_enter"
+      },
+      {
+        "id": "b4_enter",
+        "title": "第一天 · 新房间",
+        "lines": [
+          {
+            "id": "bedroom_139",
+            "speaker": "西比拉",
+            "text": "既然这样，小海尔，进来说吧，我也有些疑问想要问你。",
+            "kind": "dialogue",
+            "source_paragraph": 139,
+            "read_seconds": 5.07
+          },
+          {
+            "id": "bedroom_140",
+            "speaker": "旁白",
+            "text": "你重新将门打开，指着床边，随后将衣服放在了书桌之上。",
+            "kind": "narration",
+            "source_paragraph": 140,
+            "read_seconds": 4.91,
+            "actions": [
+              {
+                "at": "重新将门打开",
+                "event": "open_inside"
+              },
+              {
+                "at": "指着床边",
+                "event": "indicate_bed"
+              },
+              {
+                "at": "放在了书桌之上",
+                "event": "put_clothes"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_141",
+            "speaker": "旁白",
+            "text": "海尔走进房间，好奇地打量着，毫不掩饰她的羡慕。",
+            "kind": "narration",
+            "source_paragraph": 141,
+            "read_seconds": 4.49,
+            "actions": [
+              {
+                "at": "走进房间",
+                "event": "haier_enters"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_142",
+            "speaker": "海尔",
+            "text": "西比拉小姐能拥有独立的房间真好啊。",
+            "kind": "dialogue",
+            "source_paragraph": 142,
+            "read_seconds": 5
+          }
+        ],
+        "next": "b5_quarters"
+      },
+      {
+        "id": "b5_quarters",
+        "title": "第一夜 · 与海尔交谈",
+        "lines": [
+          {
+            "id": "bedroom_149",
+            "speaker": "西比拉",
+            "text": "你们是住哪呢？",
+            "kind": "dialogue",
+            "source_paragraph": 149,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_150",
+            "speaker": "旁白",
+            "text": "你牵着海尔在床沿坐下，床垫发出一声轻响。",
+            "kind": "narration",
+            "source_paragraph": 150,
+            "read_seconds": 4.06,
+            "actions": [
+              {
+                "at": "在床沿坐下",
+                "event": "sit_together"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_152",
+            "speaker": "海尔",
+            "text": "在阁楼的隔间里，所有的低级女仆都是睡在那。",
+            "kind": "dialogue",
+            "source_paragraph": 152,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_153",
+            "speaker": "旁白",
+            "text": "她看着西比拉，补充道——",
+            "kind": "narration",
+            "source_paragraph": 153,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_154",
+            "speaker": "海尔",
+            "text": "二楼是厨师长、糕点师、大人的药师和管家先生住的地方，而三楼是大人以及伊莎贝尔小姐居住的地方，现在又加上了西比拉小姐。",
+            "kind": "dialogue",
+            "source_paragraph": 154,
+            "read_seconds": 9.79
+          }
+        ],
+        "next": "b5_no_servant"
+      },
+      {
+        "id": "b5_no_servant",
+        "title": "第一夜 · 与海尔交谈",
+        "lines": [
+          {
+            "id": "bedroom_156",
+            "speaker": "西比拉",
+            "text": "伯爵大人没有贴身的仆人吗？",
+            "kind": "dialogue",
+            "source_paragraph": 156,
+            "read_seconds": 5
+          }
+        ],
+        "next": "b6_laundry"
+      },
+      {
+        "id": "b6_laundry",
+        "title": "第一夜 · 与海尔交谈",
+        "lines": [
+          {
+            "id": "bedroom_160",
+            "speaker": "海尔",
+            "text": "没有，大人不喜欢被打扰。",
+            "kind": "dialogue",
+            "source_paragraph": 160,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_161",
+            "speaker": "旁白",
+            "text": "海尔摇了摇头，嘟着嘴，坐在床上的脚还碰不到地面，随意地晃着，低下头。",
+            "kind": "narration",
+            "source_paragraph": 161,
+            "read_seconds": 6.06,
+            "actions": [
+              {
+                "at": "随意地晃着",
+                "event": "haier_feet"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_162",
+            "speaker": "海尔",
+            "text": "西比拉小姐，管家先生要我告诉你，洗衣房在一楼，你需要时刻保持衣服的整洁。",
+            "kind": "dialogue",
+            "source_paragraph": 162,
+            "read_seconds": 6.64
+          },
+          {
+            "id": "bedroom_163",
+            "speaker": "西比拉",
+            "text": "我会记住的。",
+            "kind": "dialogue",
+            "source_paragraph": 163,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_164",
+            "speaker": "旁白",
+            "text": "你笑了笑。",
+            "kind": "narration",
+            "source_paragraph": 164,
+            "read_seconds": 2.4,
+            "actions": [
+              {
+                "at": "你笑了",
+                "event": "sibylla_nod"
+              }
+            ]
+          }
+        ],
+        "next": "b7_offer"
+      },
+      {
+        "id": "b7_offer",
+        "title": "第一夜 · 与海尔交谈",
+        "lines": [
+          {
+            "id": "bedroom_166",
+            "speaker": "旁白",
+            "text": "海尔瞟了你一眼，脸色忽然变得红润。",
+            "kind": "narration",
+            "source_paragraph": 166,
+            "read_seconds": 3.63,
+            "actions": [
+              {
+                "at": "海尔瞟",
+                "event": "haier_glance"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_167",
+            "speaker": "海尔",
+            "text": "要，要是西比拉小姐没有时间，把衣服给我，我可以帮您洗。",
+            "kind": "dialogue",
+            "source_paragraph": 167,
+            "read_seconds": 5.36
+          },
+          {
+            "id": "bedroom_168",
+            "speaker": "西比拉",
+            "text": "谢谢你的好心，小海尔。",
+            "kind": "dialogue",
+            "source_paragraph": 168,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_169",
+            "speaker": "旁白",
+            "text": "你有些惊讶，随后笑起来。",
+            "kind": "narration",
+            "source_paragraph": 169,
+            "read_seconds": 2.91,
+            "actions": [
+              {
+                "at": "你有些",
+                "event": "sibylla_nod"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_170",
+            "speaker": "西比拉",
+            "text": "不过这么一点事，我自己还是能做的。",
+            "kind": "dialogue",
+            "source_paragraph": 170,
+            "read_seconds": 5
+          }
+        ],
+        "next": "b8_farewell"
+      },
+      {
+        "id": "b8_farewell",
+        "title": "第一夜 · 与海尔交谈",
+        "lines": [
+          {
+            "id": "bedroom_172",
+            "speaker": "旁白",
+            "text": "海尔没有勉强，沉默着晃了晃腿，最后跳下床，转了个身看向你。",
+            "kind": "narration",
+            "source_paragraph": 172,
+            "read_seconds": 5.34,
+            "actions": [
+              {
+                "at": "跳下床",
+                "event": "haier_stands"
+              },
+              {
+                "at": "看向你",
+                "event": "haier_turns"
+              }
+            ]
+          },
+          {
+            "id": "bedroom_174",
+            "speaker": "西比拉",
+            "text": "海尔要是有什么想问我的，可以随时来找我。",
+            "kind": "dialogue",
+            "source_paragraph": 174,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_176",
+            "speaker": "海尔",
+            "text": "谢谢您，西比拉小姐。",
+            "kind": "dialogue",
+            "source_paragraph": 176,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_179",
+            "speaker": "海尔",
+            "text": "对了，西比拉小姐，奥布里大人叫您去书房一趟。",
+            "kind": "dialogue",
+            "source_paragraph": 179,
+            "read_seconds": 5
+          },
+          {
+            "id": "bedroom_180",
+            "speaker": "西比拉",
+            "text": "嗯。",
+            "kind": "dialogue",
+            "source_paragraph": 180,
+            "read_seconds": 5
+          },
+          {
+            "id": "play_haier_wait",
+            "speaker": "海尔",
+            "text": "我先在门外等您。",
+            "kind": "dialogue",
+            "source_paragraph": 0,
+            "read_seconds": 3
+          },
+          {
+            "id": "play_haier_leaves",
+            "speaker": "旁白",
+            "text": "海尔走出房间，轻轻带上门。",
+            "kind": "narration",
+            "source_paragraph": 0,
+            "read_seconds": 3.5,
+            "actions": [
+              {
+                "at": "走出房间",
+                "event": "escort_out"
+              },
+              {
+                "at": "带上门",
+                "event": "close_farewell"
+              }
+            ]
+          }
+        ],
+        "ending": "第一夜 · 书房的吩咐"
+      }
+    ],
+    "scope": "Linear author scene112-181, no response menus. Questions about quarters and personal servants are sequential.",
+    "continuity": {
+      "floor": 3,
+      "adjacent_room": "伊莎贝尔",
+      "brown_residence_floor": 2
+    },
+    "adaptations": [
+      {
+        "source_paragraph": 154,
+        "original": "二楼是厨师长、糕点师和大人的药师住的地方，而三楼是大人、管家先生以及伊莎贝尔小姐居住的地方，现在又加上了西比拉小姐。",
+        "text": "二楼是厨师长、糕点师、大人的药师和管家先生住的地方，而三楼是大人以及伊莎贝尔小姐居住的地方，现在又加上了西比拉小姐。",
+        "authority": "用户本轮明确确认布朗住二楼，并要求修改原先将其安排在三楼的台词。"
+      }
+    ],
+    "narration_adaptations": [
+      {
+        "scene": "opening_bedroom",
+        "source_paragraph": 118,
+        "original": "她将衣服从海尔手上拿下，笑着说——",
+        "text": "西比拉接过衣服，笑了笑。",
+        "reason": "保留动作与情绪，去除重复引语提示"
+      },
+      {
+        "scene": "opening_bedroom",
+        "source_paragraph": 134,
+        "original": "西比拉见海尔慌乱的样子，倚着房门轻轻说道，随后准备将门关上。",
+        "text": "西比拉见海尔慌乱的样子，倚着房门，语气轻柔，随后准备将门关上。",
+        "reason": "保留动作与情绪，去除重复引语提示"
+      },
+      {
+        "scene": "opening_bedroom",
+        "source_paragraph": 135,
+        "original": "海尔见状将手卡着门，说道——",
+        "text": "海尔伸手抵住了门。",
+        "reason": "保留动作与情绪，去除重复引语提示"
+      },
+      {
+        "scene": "opening_bedroom",
+        "source_paragraph": 141,
+        "original": "海尔走进房间，好奇地打量着西比拉的布置，毫不掩饰她的羡慕，眼睛一闪一闪的发着亮，她说道——",
+        "text": "海尔走进房间，好奇地打量着西比拉的布置，毫不掩饰她的羡慕，眼睛一闪一闪的发着亮。",
+        "reason": "保留动作与情绪，去除重复引语提示"
+      },
+      {
+        "scene": "opening_bedroom",
+        "source_paragraph": 151,
+        "original": "海尔说道——",
+        "text": null,
+        "reason": "删除纯说话人提示"
+      },
+      {
+        "scene": "opening_bedroom",
+        "source_paragraph": 157,
+        "original": "西比拉问道。",
+        "text": null,
+        "reason": "删除纯说话人提示"
+      },
+      {
+        "scene": "opening_bedroom",
+        "source_paragraph": 161,
+        "original": "海尔摇了摇头，嘟着嘴，坐在床上的脚还碰不到地面，随意地晃着，低下头说道——",
+        "text": "海尔摇了摇头，嘟着嘴，坐在床上的脚还碰不到地面，随意地晃着，低下头。",
+        "reason": "保留动作与情绪，去除重复引语提示"
+      },
+      {
+        "scene": "opening_bedroom",
+        "source_paragraph": 164,
+        "original": "西比拉笑着说。",
+        "text": "西比拉笑了笑。",
+        "reason": "保留动作与情绪，去除重复引语提示"
+      },
+      {
+        "scene": "opening_bedroom",
+        "source_paragraph": 175,
+        "original": "西比拉点了点头，将海尔送出房间，对她说道。",
+        "text": "西比拉点了点头，将海尔送出房间。",
+        "reason": "保留动作与情绪，去除重复引语提示"
+      }
+    ],
+    "authority": "2026-11-22 用户明确批准v0.2：召见答应后先出房等候，再带路",
+    "source_runtime": "data/opening_bedroom.json"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "downloaded": "2026-11-07",
+  "selected_licenses": {
+    "lpc_castle.png": "CC BY 3.0",
+    "forest.zip": "CC BY-SA 3.0",
+    "horse.zip": "CC BY-SA 3.0",
+    "base.zip": "CC BY-SA 3.0"
+  },
+  "downloads": [
+    {
+      "file": "lpc_castle.png",
+      "url": "https://opengameart.org/sites/default/files/lpc_castle_2.png",
+      "bytes": 24484,
+      "sha256": "4dd697c44f32ca5b387dfcd5019c952be356cf35ce600ce2ebae1be315fe8669"
+    },
+    {
+      "file": "forest.zip",
+      "url": "https://opengameart.org/sites/default/files/LPC_forest_0.zip",
+      "bytes": 471749,
+      "sha256": "794da05d3ed91256243e52b7a321370df13b1b0d0a7d4aab71515a2e5977aad8"
+    },
+    {
+      "file": "horse.zip",
+      "url": "https://opengameart.org/sites/default/files/horse-1.1.zip",
+      "bytes": 161380,
+      "sha256": "038efb9bf5101c7fbfe47b45645780784c5789d4235a1b0adfe21de6ffdb6a1d"
+    },
+    {
+      "file": "base.zip",
+      "url": "https://opengameart.org/sites/default/files/lpc_base_assets.zip",
+      "bytes": 712926,
+      "sha256": "69efec8a26ef20b26cfd7a8de370e87d0e667136eba2d00392dde13d2ac52465"
+    }
+  ],
+  "runtime_files": [
+    {
+      "file": "castle.png",
+      "bytes": 24484,
+      "sha256": "4dd697c44f32ca5b387dfcd5019c952be356cf35ce600ce2ebae1be315fe8669"
+    },
+    {
+      "file": "castlefloors_outside.png",
+      "bytes": 1875,
+      "sha256": "90f6245f434641c62bdce222aa9d63ab255f81576bd55e271c854eaf92e7ff4c"
+    },
+    {
+      "file": "dirt.png",
+      "bytes": 8607,
+      "sha256": "115ffc435f5ce95a5462c08708a158bac014ac4f6fd631af44e335b77a0a264b"
+    },
+    {
+      "file": "forest.png",
+      "bytes": 106424,
+      "sha256": "c2f9e2b0b675a38127e2581d97880d4bd1fe15e0152357365bd9d527e2575991"
+    },
+    {
+      "file": "horse.png",
+      "bytes": 3588,
+      "sha256": "7feca8df9e6d3f1fee46e571b2564ae329ec4f3a9be5968362433ee8b5b4570e"
+    },
+    {
+      "file": "treetop.png",
+      "bytes": 11062,
+      "sha256": "37f3d9c4beb61b05fad39bd5efdecc03b5d67504307936397bb1645824bbf475"
+    },
+    {
+      "file": "trunk.png",
+      "bytes": 4413,
+      "sha256": "8b03c5efa6950b5be6c6db989e22bee024c0ee232bc665768db3c35e68a28651"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+	"back_body": "idle_back_everyday_v8.png",
+	"body_rows_unchanged": [
+		0,
+		85
+	],
+	"body_scale": 1,
+	"foot_region": [
+		20,
+		86,
+		24,
+		6
+	],
+	"front_body": "walk_everyday_v7.png cell(2,0)",
+	"order": [
+		0,
+		1,
+		2,
+		3,
+		4,
+		5
+	],
+	"source_foot_patch_sha256": "51bb8d689a6538aac7826affda9e9b9d0cf3b678db4cfdecb5462cf0c4373c63"
+}

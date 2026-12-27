@@ -1,0 +1,32 @@
+{
+  "method": "built-in image_gen",
+  "requests": [
+    {
+      "id": "isabelle",
+      "refs": [
+        "D:/MyTextGame/版本2.0/游戏工程/assets/characters/isabelle/seated_hall_v1.png"
+      ],
+      "prompt": "Edit target is the supplied accepted pixel sprite of Isabelle seated on an oak chair. Preserve her exact blonde hair, face, powder-blue gold-edged cape, ivory LONG modest dress covering knees, both small dark shoes dangling visibly, child scale, chair and coarse pixel clusters. Change ONLY her arms/hand gesture: she leans slightly forward with BOTH forearms extending in front of her, elbows resting on an INVISIBLE tabletop at chest/waist height, hands lightly supporting her cheeks/chin. This is a child listening at a noble banquet table, relaxed and curious. The table itself MUST NOT be drawn. Keep frontal-facing south/down-screen, consistent slightly elevated JRPG view with head top visible. Chair and both legs remain clearly seated. Single complete character with chair centered, isolated true transparent background, no scenery, no text, no grid. Authentic low resolution pixel art about 35x62 logical pixels enlarged with crisp square clusters, not smooth illustration. Keep total body/chair proportion as close to reference as possible."
+    },
+    {
+      "id": "aubrey",
+      "refs": [
+        "D:/MyTextGame/版本2.0/游戏工程/assets/characters/aubrey/model_v3.png"
+      ],
+      "prompt": "Use the FRONT row of this accepted Aubrey pixel character sheet as the identity and pixel-art style reference. Produce ONE frontal/south-facing seated pose of the same slender young adult man in a dark oak chair, from a slightly elevated top-down JRPG camera with crown of head and shoulders visible. Preserve swept messy charcoal-black hair, narrow pale face, dark stern melancholy brows, lean physique and recognisable original head shape. SCENE COSTUME: simple very dark charcoal WOOL outer coat over dark clothing, narrow cream collar; matte wool, minimal dull brass fastening, no shoulder cape, no gold embroidery, no gold chain across chest, no ornate uniform. One small blue signet ring is enough. Hands resting calmly near knees, feet naturally forward, no wide-legged heroic pose. His cane can rest vertically beside his own right hand (viewer left), unobtrusive. Full seated figure including simple chair and feet, one isolated sprite on actual transparent background. No table or environment, no text or grid. Match existing coarse hand-pixelled rendering, solid controlled clusters and muted slate shadows, about 44x76 logical pixels then nearest-neighbour enlarged, no blur/antialiasing/painting style."
+    },
+    {
+      "id": "armour",
+      "prompt": "Use case: stylized-concept. Production pixel-art RPG wall prop. ONE coordinated medieval noble household heirloom display: a complete well-maintained dark steel suit of plate armour on a narrow dark walnut mounting plaque, with one straight longsword displayed vertically immediately alongside it on the same plaque. Empty closed helmet, no person inside. Clearly readable helmet, gorget, breastplate, paired pauldrons, arm gauntlets and articulated legs; actual sword with blade, crossguard and pommel. No shield. Steel is clean and maintained with restrained silver highlights, no rust, no fantasy glowing crystals, no invented crest or writing. Narrow vertical composition, full silhouette visible, frontal wall-facing object viewed very slightly from above, designed for a top-down 2D JRPG castle hall. Art roughly 44 pixels wide by 76 pixels tall, rendered as coarse crisp hand-placed pixel clusters with 1-2 pixel edges, palette charcoal blue grey steel, aged dull brass and dark walnut. Pure transparent alpha background, no room/wall/table, no floor or cast shadow, no labels, no second object variation. Enlarge neatly for viewing without smooth shading."
+    }
+  ],
+  "sha256": {
+    "isabelle.png": "f2d6a747dc5f320ff7207f2e6ff28e292b4e83ab7765b5b2bc7fe00b51449e01",
+    "aubrey.png": "e6cba5c9d1cffea596dcb9e4b1b8ec3a9f66bb936be4f32dfca904b08c71253a",
+    "armour.png": "e23e9920c9435533e291baeebfbae6ed22a65fcc953dcdc43f94b0919cb75c77",
+    "runtime/isabelle_seated.png": "4a1eb934d08cbce62ad89904fe9755463b828b94bd056a6aeb397d7ba941a9c5",
+    "runtime/aubrey_wool.png": "ca2f2cce169f875ff6599489ba8f575aaa3c96d00b2a75464ba4f5bc1dc8d72d",
+    "runtime/heirlooms.png": "2bc2d0b7e79d725a4c4396d3b81515ea39119e10b36c332e40d5bb4e8358e270"
+  },
+  "packing": "tools/prepare_arrival_polish.gd: alpha threshold, crop, nearest-neighbour normalization. Full prompts retained above."
+}

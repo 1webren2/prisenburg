@@ -334,9 +334,9 @@
         }
         roamData = story.freeRoam;
       }
-      // 日记数据（日常层 daily/story.json 里的 diary 块）跟 freeRoam 一个道理：
+      // 日记数据（日常层 03_游戏运行文本/第一幕/00_共享运行文件/daily.json 里的 diary 块）跟 freeRoam 一个道理：
       // 只认一份，写在后面几幕里照样带得出来。引擎**不认识它的内部结构**，
-      // 只是原样留在拼好的剧本上，给界面层读（daily/diary.js 的 blockOf()）。
+      // 只是原样留在拼好的剧本上，给界面层读（04_游戏程序/系统/diary.js 的 blockOf()）。
       // 少了这一段，daily.js 从 window.act1.story 里就找不到那本册子。
       if (story.diary) {
         if (diaryData && JSON.stringify(diaryData) !== JSON.stringify(story.diary)) {
@@ -344,10 +344,10 @@
         }
         diaryData = story.diary;
       }
-      /* 府邸账目与固定采购（daily/story.json 里的 pharmacy 块）同理，而且**只可能
+      /* 府邸账目与固定采购（03_游戏运行文本/第一幕/00_共享运行文件/daily.json 里的 pharmacy 块）同理，而且**只可能
          写在日常层那一份里** —— 写在 act1 的话它就成了 first，反而更绕。
          引擎同样**不认识它的内部结构**：账目怎么算、采购发多少，那是 alchemy/brew
-         那两层的事（daily/brew.js 的 purchasePlan）。这里只是别让它在拼接时被丢掉。 */
+         那两层的事（04_游戏程序/系统/brew.js 的 purchasePlan）。这里只是别让它在拼接时被丢掉。 */
       if (story.pharmacy) {
         if (pharmacyData && JSON.stringify(pharmacyData) !== JSON.stringify(story.pharmacy)) {
           throw new Error(`第 ${actNo} 幕的府邸账目和前面那一幕定义得不一样`);
@@ -754,7 +754,7 @@
      *   · 决定点（原著里的两选）读它自己的 `defaultPick`，
      *   · 日常层那个「处理选择」节点（dy_…_r）也读它自己的 `defaultPick`。
      * 于是「亲历 + 按 defaultPick 选」与「跳过」两条路走出来的数值逐项相同 ——
-     * tests/daily.test.cjs 里有一条端到端断言钉着这一点。
+     * 06_测试/daily.test.cjs 里有一条端到端断言钉着这一点。
      *
      * 走法：从入口节点出发，有 choices 就按 defaultPick（没写就是 0）拐，
      * 没有就顺着 next；**撞到这一天的时段菜单（dy_dX_*_hub）就把它当这一段

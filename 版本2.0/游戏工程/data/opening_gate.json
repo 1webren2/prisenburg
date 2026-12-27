@@ -1,0 +1,306 @@
+{
+  "id": "opening_gate",
+  "text_status": "author_confirmed_script",
+  "source": "版本1.0/作者剧情稿/当前有效/普里森堡_第一二天剧情稿_第一夜日记后续衔接修正版.docx",
+  "source_sha256": "04a122b877363bac9019d17cf93077147b2c8cd0f19829f31fb7b14218373575",
+  "scope": "Author paragraphs 26-59, excluding section headings 34 and 45. Ends at crossing into the outer courtyard.",
+  "lines": [
+    {
+      "id": "gate_26",
+      "speaker": "旁白",
+      "text": "马车在城堡门口停下。皮肤黝黑、棕色卷发的约翰马夫将你们扶下马车。",
+      "kind": "narration",
+      "section": "gate",
+      "source_paragraph": 26,
+      "read_seconds": 6.07,
+      "on_enter": "disembark"
+    },
+    {
+      "id": "gate_27",
+      "speaker": "旁白",
+      "text": "你将双手叠在腹前，跟在布朗管家身后。",
+      "kind": "narration",
+      "section": "gate",
+      "source_paragraph": 27,
+      "read_seconds": 5
+    },
+    {
+      "id": "gate_28",
+      "speaker": "海尔",
+      "text": "管家先生，你们终于到了。",
+      "kind": "dialogue",
+      "section": "gate",
+      "source_paragraph": 28,
+      "read_seconds": 5
+    },
+    {
+      "id": "gate_29",
+      "speaker": "旁白",
+      "text": "眼前这位小巧的女仆抬起眼睛偷偷看你。",
+      "kind": "narration",
+      "section": "gate",
+      "source_paragraph": 29,
+      "read_seconds": 3.77
+    },
+    {
+      "id": "gate_30",
+      "speaker": "旁白",
+      "text": "你朝她温和地笑笑，抬起头望向塔楼——门房里没有一位士兵的身影。",
+      "kind": "narration",
+      "section": "gate",
+      "source_paragraph": 30,
+      "read_seconds": 5.93
+    },
+    {
+      "id": "gate_31",
+      "speaker": "布朗管家",
+      "text": "放下吊桥！我是布朗管家！",
+      "kind": "dialogue",
+      "section": "gate",
+      "source_paragraph": 31,
+      "read_seconds": 5
+    },
+    {
+      "id": "gate_32",
+      "speaker": "旁白",
+      "text": "一名士兵探出脑袋，看起来混杂了些北方人血统。",
+      "kind": "narration",
+      "section": "gate",
+      "source_paragraph": 32,
+      "read_seconds": 5,
+      "on_enter": "guard_appears"
+    },
+    {
+      "id": "gate_33",
+      "speaker": "门房佣兵",
+      "text": "布朗管家！请你稍等！我这就让他们放下吊桥！",
+      "kind": "dialogue",
+      "section": "gate",
+      "source_paragraph": 33,
+      "read_seconds": 5
+    },
+    {
+      "id": "gate_35",
+      "speaker": "布朗管家",
+      "text": "这群该死的佣兵！昨天我就写信叫他们提前放下吊桥，今天却还是这幅样子，准是又喝酒一直到了天亮！我真该叫奥布里大人把他们换掉！",
+      "kind": "dialogue",
+      "section": "bridge",
+      "source_paragraph": 35,
+      "read_seconds": 10.21
+    },
+    {
+      "id": "gate_36",
+      "speaker": "旁白",
+      "text": "他摸了摸白净的光头，抹下一手的汗。",
+      "kind": "narration",
+      "section": "bridge",
+      "source_paragraph": 36,
+      "read_seconds": 5
+    },
+    {
+      "id": "gate_37",
+      "speaker": "旁白",
+      "text": "你拿出一块手帕递给布朗。",
+      "kind": "narration",
+      "section": "bridge",
+      "source_paragraph": 37,
+      "read_seconds": 5,
+      "on_enter": "offer_handkerchief"
+    },
+    {
+      "id": "gate_38",
+      "speaker": "西比拉",
+      "text": "管家先生，请你消消气。我想这些佣兵是因为要时刻保护城堡的安全，所以没有提前放下吊桥。",
+      "kind": "dialogue",
+      "section": "bridge",
+      "source_paragraph": 38,
+      "read_seconds": 7.5
+    },
+    {
+      "id": "gate_39",
+      "speaker": "旁白",
+      "text": "布朗深深地看了你一眼。",
+      "kind": "narration",
+      "section": "bridge",
+      "source_paragraph": 39,
+      "read_seconds": 5
+    },
+    {
+      "id": "gate_40",
+      "speaker": "布朗管家",
+      "text": "西比拉小姐真是个善心人，主一定会保佑你的。",
+      "kind": "dialogue",
+      "section": "bridge",
+      "source_paragraph": 40,
+      "read_seconds": 5
+    },
+    {
+      "id": "gate_41",
+      "speaker": "旁白",
+      "text": "他接过手帕，擦完手和头之后又丢回你手中。",
+      "kind": "narration",
+      "section": "bridge",
+      "source_paragraph": 41,
+      "read_seconds": 5,
+      "on_enter": "return_handkerchief"
+    },
+    {
+      "id": "gate_42",
+      "speaker": "布朗管家",
+      "text": "真抱歉把它弄脏了。",
+      "kind": "dialogue",
+      "section": "bridge",
+      "source_paragraph": 42,
+      "read_seconds": 5
+    },
+    {
+      "id": "gate_43",
+      "speaker": "旁白",
+      "text": "你将手帕仔细收好，头微微低下。",
+      "kind": "narration",
+      "section": "bridge",
+      "source_paragraph": 43,
+      "read_seconds": 5,
+      "on_enter": "stow_handkerchief"
+    },
+    {
+      "id": "gate_44",
+      "speaker": "西比拉",
+      "text": "这是我应该做的。",
+      "kind": "dialogue",
+      "section": "bridge",
+      "source_paragraph": 44,
+      "read_seconds": 5
+    },
+    {
+      "id": "gate_46",
+      "speaker": "旁白",
+      "text": "你察觉到一股视线，低下头寻去。",
+      "kind": "narration",
+      "section": "haier",
+      "source_paragraph": 46,
+      "read_seconds": 5,
+      "on_enter": "look_at_haier"
+    },
+    {
+      "id": "gate_47",
+      "speaker": "旁白",
+      "text": "眼前，打伞的小女仆胆怯地看着你。",
+      "kind": "narration",
+      "section": "haier",
+      "source_paragraph": 47,
+      "read_seconds": 5
+    },
+    {
+      "id": "gate_48",
+      "speaker": "海尔",
+      "text": "小姐，你真美丽。",
+      "kind": "dialogue",
+      "section": "haier",
+      "source_paragraph": 48,
+      "read_seconds": 5
+    },
+    {
+      "id": "gate_49",
+      "speaker": "旁白",
+      "text": "你摸了摸她的脑袋。",
+      "kind": "narration",
+      "section": "haier",
+      "source_paragraph": 49,
+      "read_seconds": 5
+    },
+    {
+      "id": "gate_50",
+      "speaker": "西比拉",
+      "text": "你叫做什么名字？",
+      "kind": "dialogue",
+      "section": "haier",
+      "source_paragraph": 50,
+      "read_seconds": 5
+    },
+    {
+      "id": "gate_51",
+      "speaker": "旁白",
+      "text": "布朗管家冷哼一声，抢着在小女仆之前回答了你的问题。",
+      "kind": "narration",
+      "section": "haier",
+      "source_paragraph": 51,
+      "read_seconds": 4.77
+    },
+    {
+      "id": "gate_52",
+      "speaker": "布朗管家",
+      "text": "她叫做海尔，你可别被她这模样欺骗！",
+      "kind": "dialogue",
+      "section": "haier",
+      "source_paragraph": 52,
+      "read_seconds": 5
+    },
+    {
+      "id": "gate_53",
+      "speaker": "旁白",
+      "text": "小海尔被吓得身体缩了缩，伞顿时一斜，布朗肩膀沾上几滴雨水。",
+      "kind": "narration",
+      "section": "haier",
+      "source_paragraph": 53,
+      "read_seconds": 5.64,
+      "on_enter": "umbrella_tilt"
+    },
+    {
+      "id": "gate_54",
+      "speaker": "布朗管家",
+      "text": "你看！西比拉小姐，这孩子总是这样毛手毛脚的！",
+      "kind": "dialogue",
+      "section": "haier",
+      "source_paragraph": 54,
+      "read_seconds": 5
+    },
+    {
+      "id": "gate_55",
+      "speaker": "旁白",
+      "text": "海尔当即惊慌地道歉。",
+      "kind": "narration",
+      "section": "haier",
+      "source_paragraph": 55,
+      "read_seconds": 5
+    },
+    {
+      "id": "gate_56",
+      "speaker": "海尔",
+      "text": "很抱歉，布朗先生，请您饶过我这一回。",
+      "kind": "dialogue",
+      "section": "haier",
+      "source_paragraph": 56,
+      "read_seconds": 5,
+      "on_enter": "umbrella_recover"
+    },
+    {
+      "id": "gate_57",
+      "speaker": "旁白",
+      "text": "布朗看了看你，又看了看海尔，蛮横地骂了几句，总算没有继续计较。",
+      "kind": "narration",
+      "section": "haier",
+      "source_paragraph": 57,
+      "read_seconds": 5.63
+    },
+    {
+      "id": "gate_58",
+      "speaker": "旁白",
+      "text": "你皱着眉，却没有说什么，将手重新放回腹前。",
+      "kind": "narration",
+      "section": "haier",
+      "source_paragraph": 58,
+      "read_seconds": 5
+    },
+    {
+      "id": "gate_59",
+      "speaker": "旁白",
+      "text": "吊桥轰隆放下，尘雾呛得布朗连连咳嗽。他骂了几句，带你走进府邸。",
+      "kind": "narration",
+      "section": "haier",
+      "source_paragraph": 59,
+      "read_seconds": 5.93,
+      "on_enter": "lower_bridge"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+	"base": "walk_vertical_v14.png",
+	"base_sha256": "9c94d25eac31ceb246d650f936cb29b0290a950d6736dcb2f103788e9822c6b7",
+	"body_scale": 1,
+	"cell_size": [
+		64,
+		96
+	],
+	"columns": 6,
+	"edit_region": [
+		18,
+		86,
+		28,
+		10
+	],
+	"edit_sha256": "f19dc847dc2872148c38b2131e1bb6e3373997fa0d16f7b4437b4351c11ea24f",
+	"rows": [
+		"front",
+		"back"
+	],
+	"scope": "both boots visible, original body/hem/arm motion preserved",
+	"unchanged_rows": [
+		0,
+		85
+	]
+}

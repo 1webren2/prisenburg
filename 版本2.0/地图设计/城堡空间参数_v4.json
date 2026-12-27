@@ -1,0 +1,633 @@
+{
+  "title": "普里森堡",
+  "revision": 4,
+  "units": "设计网格单位；非真实米制测绘，32px为后续白盒起始工作值",
+  "bounds": [
+    0,
+    0,
+    72,
+    68
+  ],
+  "manor": {
+    "rect": [
+      24,
+      6,
+      28,
+      14
+    ],
+    "floors": 3,
+    "floor_height": 4.5,
+    "eaves": 13.5,
+    "ridge": 20,
+    "attic": true
+  },
+  "barracks": {
+    "rect": [
+      7,
+      30,
+      13,
+      17
+    ],
+    "eaves": 3.8,
+    "ridge": 7.4
+  },
+  "service": {
+    "rect": [
+      52,
+      6,
+      14,
+      16
+    ],
+    "eaves": 3.8,
+    "ridge": 5.4
+  },
+  "garden": [
+    7,
+    6,
+    13,
+    16
+  ],
+  "laundry_yard": [
+    55,
+    27,
+    11,
+    15
+  ],
+  "wall": {
+    "thickness": 3,
+    "walk_height": 5.2,
+    "parapet_top": 6.4
+  },
+  "corner_towers": [
+    [
+      3,
+      3
+    ],
+    [
+      69,
+      3
+    ],
+    [
+      3,
+      65
+    ],
+    [
+      69,
+      65
+    ]
+  ],
+  "gate": {
+    "tower_centers": [
+      [
+        30.8,
+        63.5
+      ],
+      [
+        41.2,
+        63.5
+      ]
+    ],
+    "radius": 2.2,
+    "passage": [
+      33,
+      59,
+      6,
+      9
+    ],
+    "tower_eaves": 8.5,
+    "tower_roof": 12.8
+  },
+  "bridge": [
+    33,
+    68,
+    6,
+    12
+  ],
+  "ditch": [
+    -3,
+    70,
+    78,
+    7
+  ],
+  "main_path": [
+    33,
+    20,
+    6,
+    48
+  ],
+  "note": "v4按作者最新分配：布朗住二楼；三楼仅奥布里、伊莎贝尔、西比拉居住，另有外侧教室及三间空房。保留二楼藏书室门口顺序与外部体块。",
+  "floors": [
+    {
+      "level": 1,
+      "title": "一楼 / 接待与勤务",
+      "rooms": [
+        {
+          "name": "大厅",
+          "rect": [
+            0.8,
+            0.8,
+            18,
+            12.4
+          ],
+          "color": "#d9ccb0"
+        },
+        {
+          "name": "侧库 / 待定",
+          "rect": [
+            19.2,
+            0.8,
+            4,
+            4.4
+          ],
+          "color": "#c9c8b6"
+        },
+        {
+          "name": "洗衣房",
+          "rect": [
+            19.2,
+            8,
+            4,
+            5.2
+          ],
+          "color": "#bccaca"
+        }
+      ],
+      "doors": [
+        {
+          "x": 18.8,
+          "y": 6,
+          "axis": "v"
+        },
+        {
+          "x": 20.4,
+          "y": 5.2,
+          "axis": "h"
+        },
+        {
+          "x": 20.4,
+          "y": 8,
+          "axis": "h"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "title": "二楼 / 布朗、书房与藏书室",
+      "rooms": [
+        {
+          "id": "chef",
+          "name": "厨师长居室",
+          "rect": [
+            18.4,
+            0.8,
+            4.8,
+            4.4
+          ],
+          "color": "#d9cbb9"
+        },
+        {
+          "id": "pastry",
+          "name": "糕点师居室",
+          "rect": [
+            13.6,
+            0.8,
+            4.8,
+            4.4
+          ],
+          "color": "#d9cbb9"
+        },
+        {
+          "id": "apothecary",
+          "name": "药师居室",
+          "rect": [
+            8.8,
+            0.8,
+            4.8,
+            4.4
+          ],
+          "color": "#c5c7b9"
+        },
+        {
+          "id": "library",
+          "name": "藏书室",
+          "rect": [
+            0.8,
+            0.8,
+            8,
+            12.4
+          ],
+          "color": "#d2c7af"
+        },
+        {
+          "id": "study",
+          "name": "书房",
+          "rect": [
+            8.8,
+            8,
+            8.4,
+            5.2
+          ],
+          "color": "#c2cdd0"
+        },
+        {
+          "id": "brown",
+          "name": "布朗居室",
+          "rect": [
+            17.2,
+            8,
+            6,
+            5.2
+          ],
+          "color": "#d9cbb9",
+          "resident": "布朗"
+        }
+      ],
+      "doors": [
+        {
+          "x": 19.4,
+          "y": 5.2,
+          "axis": "h",
+          "connects": [
+            "corridor",
+            "chef"
+          ]
+        },
+        {
+          "x": 14.6,
+          "y": 5.2,
+          "axis": "h",
+          "connects": [
+            "corridor",
+            "pastry"
+          ]
+        },
+        {
+          "x": 9.8,
+          "y": 5.2,
+          "axis": "h",
+          "connects": [
+            "corridor",
+            "apothecary"
+          ]
+        },
+        {
+          "x": 8.8,
+          "y": 6,
+          "axis": "v",
+          "connects": [
+            "corridor",
+            "library"
+          ]
+        },
+        {
+          "x": 14.2,
+          "y": 8,
+          "axis": "h",
+          "connects": [
+            "corridor",
+            "study"
+          ],
+          "opens_south": true
+        },
+        {
+          "x": 20.4,
+          "y": 8,
+          "axis": "h",
+          "connects": [
+            "corridor",
+            "brown"
+          ],
+          "opens_south": true
+        }
+      ],
+      "corridor": [
+        8.8,
+        5.2,
+        14.8,
+        2.8
+      ],
+      "connections": [
+        [
+          "stairs",
+          "corridor"
+        ],
+        [
+          "corridor",
+          "chef"
+        ],
+        [
+          "corridor",
+          "pastry"
+        ],
+        [
+          "corridor",
+          "apothecary"
+        ],
+        [
+          "corridor",
+          "library"
+        ],
+        [
+          "corridor",
+          "study"
+        ],
+        [
+          "corridor",
+          "brown"
+        ]
+      ],
+      "route_points": [
+        [
+          25.35,
+          6.7
+        ],
+        [
+          6.6,
+          6.7
+        ]
+      ],
+      "notes": [
+        "沿走廊依次经过厨师长、糕点师、药师门口。",
+        "各房间独立开门，藏书室仍在走廊最深处。",
+        "布朗移至南侧居室，书房与藏书室分设。"
+      ],
+      "library_details": {
+        "book_free_corner": [
+          1,
+          1,
+          3.1,
+          4
+        ],
+        "stove": [
+          1.7,
+          2.5,
+          1.6,
+          1.6
+        ],
+        "shelves": [
+          [
+            4.5,
+            1.1,
+            2,
+            0.65
+          ],
+          [
+            7.5,
+            4.5,
+            0.7,
+            1.2
+          ],
+          [
+            7.5,
+            7.8,
+            0.7,
+            4.6
+          ],
+          [
+            5.6,
+            5.2,
+            0.8,
+            2.9
+          ]
+        ],
+        "table": [
+          3,
+          9.5,
+          2.6,
+          1.2
+        ],
+        "reading_seat": [
+          1.5,
+          10.7,
+          1.4,
+          1.4
+        ],
+        "opposite_seat": [
+          5.9,
+          9.6,
+          1.2,
+          1.2
+        ],
+        "dark_book_position": [
+          7.2,
+          11.9
+        ],
+        "source": "用户本轮明确提供的藏书室正文；仓库对照：第十一章.txt 第1-3、7、17-20、52行",
+        "design_additions": "按作者本轮澄清，经过房间是经过走廊门口，不是串门；西端、精确尺度、窗位和家具布置为设计补充。"
+      },
+      "corridor_pass_order": [
+        "chef",
+        "pastry",
+        "apothecary",
+        "library"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "三楼 / 三位住户与外侧教室",
+      "rooms": [
+        {
+          "id": "aubrey",
+          "name": "奥布里居室",
+          "rect": [
+            0.8,
+            0.8,
+            8,
+            4.4
+          ],
+          "color": "#d9cbb9",
+          "resident": "奥布里"
+        },
+        {
+          "id": "isabelle",
+          "name": "伊莎贝尔居室",
+          "rect": [
+            8.8,
+            0.8,
+            7.2,
+            4.4
+          ],
+          "color": "#d9cbb9",
+          "resident": "伊莎贝尔"
+        },
+        {
+          "id": "sibylla",
+          "name": "西比拉居室",
+          "rect": [
+            16,
+            0.8,
+            7.2,
+            4.4
+          ],
+          "color": "#d9cbb9",
+          "resident": "西比拉"
+        },
+        {
+          "id": "empty_1",
+          "name": "空房一",
+          "rect": [
+            0.8,
+            8,
+            5.8,
+            5.2
+          ],
+          "color": "#e0ddd3",
+          "unoccupied": true
+        },
+        {
+          "id": "empty_2",
+          "name": "空房二",
+          "rect": [
+            6.6,
+            8,
+            5.8,
+            5.2
+          ],
+          "color": "#e0ddd3",
+          "unoccupied": true
+        },
+        {
+          "id": "empty_3",
+          "name": "空房三",
+          "rect": [
+            12.4,
+            8,
+            4.8,
+            5.2
+          ],
+          "color": "#e0ddd3",
+          "unoccupied": true
+        },
+        {
+          "id": "classroom",
+          "name": "教室",
+          "rect": [
+            17.2,
+            8,
+            6,
+            5.2
+          ],
+          "color": "#c3cbb7"
+        }
+      ],
+      "doors": [
+        {
+          "x": 1.8,
+          "y": 5.2,
+          "axis": "h",
+          "connects": [
+            "corridor",
+            "aubrey"
+          ],
+          "opens_south": false
+        },
+        {
+          "x": 11.5,
+          "y": 5.2,
+          "axis": "h",
+          "connects": [
+            "corridor",
+            "isabelle"
+          ],
+          "opens_south": false
+        },
+        {
+          "x": 19,
+          "y": 5.2,
+          "axis": "h",
+          "connects": [
+            "corridor",
+            "sibylla"
+          ],
+          "opens_south": false
+        },
+        {
+          "x": 3.8,
+          "y": 8,
+          "axis": "h",
+          "connects": [
+            "corridor",
+            "empty_1"
+          ],
+          "opens_south": true
+        },
+        {
+          "x": 8.8,
+          "y": 8,
+          "axis": "h",
+          "connects": [
+            "corridor",
+            "empty_2"
+          ],
+          "opens_south": true
+        },
+        {
+          "x": 13.6,
+          "y": 8,
+          "axis": "h",
+          "connects": [
+            "corridor",
+            "empty_3"
+          ],
+          "opens_south": true
+        },
+        {
+          "x": 21.2,
+          "y": 8,
+          "axis": "h",
+          "connects": [
+            "corridor",
+            "classroom"
+          ],
+          "opens_south": true
+        }
+      ],
+      "corridor": [
+        0.8,
+        5.2,
+        22.8,
+        2.8
+      ],
+      "connections": [
+        [
+          "stairs",
+          "corridor"
+        ],
+        [
+          "corridor",
+          "aubrey"
+        ],
+        [
+          "corridor",
+          "isabelle"
+        ],
+        [
+          "corridor",
+          "sibylla"
+        ],
+        [
+          "corridor",
+          "empty_1"
+        ],
+        [
+          "corridor",
+          "empty_2"
+        ],
+        [
+          "corridor",
+          "empty_3"
+        ],
+        [
+          "corridor",
+          "classroom"
+        ]
+      ],
+      "notes": [
+        "三位住户；伊莎贝尔与西比拉两间相邻。",
+        "教室靠近楼梯，奥布里房门位于最深处。",
+        "另留三间无人居住的空房；布朗住二楼。"
+      ],
+      "source": "用户2026-11-05最新楼层与居住关系指示；原文不改。具体方位、门位与三间空房的数量选择为本稿设计安排。"
+    }
+  ]
+}

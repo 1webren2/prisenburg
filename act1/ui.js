@@ -91,10 +91,12 @@
    * 把 rel 拼到 base（一个文件路径）所在目录后面，处理 . 和 ..。
    * 用来顺着 meta.continues 找后面几幕的剧本。
    *
-   * 返回的是**相对当前页面**的路径（fetch 会拿页面地址去解），不是绝对路径 ——
-   * 页面就和入口剧本在同一个目录里，所以两者等价。
+   * 返回的是**相对当前页面**的路径（fetch 会拿页面地址去解），不是绝对路径。
+   * 入口剧本现在在 03_游戏运行文本 里，已经不和页面同目录；把 base 当成页面相对
+   * 路径来拼仍然成立：比如入口是 '../03_.../act1.json'，它写 '../00_.../act2.json'，
+   * 拼出来就是 '../03_.../00_.../act2.json'，浏览器从 /act1/ 退一级正好找到。
    *
-   * 注意开头的 .. 要留着：base 是 'story.json' 时它没有目录部分，
+   * 注意开头的 .. 要留着：base 是 'story.json'（stage0 的老约定）时它没有目录部分，
    * 而 '../act2/story.json' 正是靠这个 .. 从 /act1/ 上到根再进 /act2/ 的。
    * 这里如果把栈底的 .. 弹掉（早先就是这么写的），路径会悄悄变成
    * 'act2/story.json'，浏览器就去 /act1/act2/ 找 —— 第二幕整个载入不了。
@@ -733,7 +735,7 @@
     /**
      * 过场插画整屏铺一层：一幅图 + 一句原文 + 一行提示，按空格关掉。
      *
-     * **DOM 是运行时造的，不带 id** —— `tests/dom-stub.cjs` 是按 index.html 里的
+     * **DOM 是运行时造的，不带 id** —— `06_测试/dom-stub.cjs` 是按 index.html 里的
      * `id="..."` 建元素的，往那儿加东西就得同步 mount() 清单和 ui.test 的计数；
      * 而这一层本来也不参与 #app 的栅格，索性整块挂在 <body> 底下。
      */
@@ -1505,11 +1507,15 @@
       return drain();
     }
 
-    // 剧本用 fetch 读 story.json。**双击 index.html（file://）打不开** ——
-    // 浏览器不许 file:// 页面 fetch 本地文件（跟存档没关系，存档走 localStorage）。
-    // 本地试玩请起一个静态服务器：node server.js 然后访问 http://localhost:3000/act1
-    fetchStory('story.json')
-      .then((first) => loadAllStories('story.json', first))
+    // 剧本入口默认仍是页面同目录的 story.json（stage0 那样把本文件借去用的页面
+    // 不设 ACT1_STORY_URL，就还按老约定找）。正式页面在 index.html 里先设好
+    // window.ACT1_STORY_URL，指向 03_游戏运行文本 里的入口；之后各幕仍由
+    // meta.continues 相对入口逐级解析。
+    // **双击 index.html（file://）打不开** —— 浏览器不许 file:// 页面 fetch 本地
+    // 文件（跟存档没关系，存档走 localStorage）。本地试玩请起静态服务器。
+    const entryUrl = win.ACT1_STORY_URL || 'story.json';
+    fetchStory(entryUrl)
+      .then((first) => loadAllStories(entryUrl, first))
       .then((stories) => {
         const story = stories.length > 1 ? win.Act1Story.composeStories(stories) : stories[0];
         const engine = new win.Act1Story.StoryEngine(story);

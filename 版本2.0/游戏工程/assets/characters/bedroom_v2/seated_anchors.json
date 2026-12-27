@@ -1,0 +1,29 @@
+{
+  "sheet": "res://assets/characters/bedroom_v2/seated_pair_v1.png",
+  "sibylla": {
+    "region": [
+      254,
+      41,
+      462,
+      824
+    ],
+    "height": 72,
+    "hip": [
+      101.64,
+      560.32
+    ]
+  },
+  "haier": {
+    "region": [
+      1168,
+      263,
+      280,
+      512
+    ],
+    "height": 52,
+    "hip": [
+      50.4,
+      358.4
+    ]
+  }
+}

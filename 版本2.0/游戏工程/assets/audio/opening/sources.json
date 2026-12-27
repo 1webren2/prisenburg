@@ -1,0 +1,35 @@
+[
+  {
+    "file": "rain.ogg",
+    "author": "Ove Melaa",
+    "source": "https://opengameart.org/content/rain-ambient-not-loopable-2-versions-available",
+    "download": "https://opengameart.org/sites/default/files/Ove%20Melaa%20-%20Rainy%20%28NOT%20loopable%29.ogg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "5083851776c2b3ff56b81550672d7f697efcdb88f605f83402d7dfc91c56b476",
+    "bytes": 1633276,
+    "note": "Original explicitly non-loopable; playback uses overlapping crossfade, not a hard loop."
+  },
+  {
+    "file": "hooves.ogg",
+    "author": "EZduzziteh",
+    "source": "https://opengameart.org/content/horse-trotting",
+    "download": "https://opengameart.org/sites/default/files/Trot.ogg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "0fd1a787f3ebb2c0213de8a807566a4879b659bdf2643c8720d6e1720bb436b9",
+    "bytes": 138357,
+    "note": "Horse trotting foley; slower playback for a muddy approach."
+  },
+  {
+    "file": "forest_theme.mp3",
+    "author": "cynicmusic",
+    "source": "https://opengameart.org/content/dark-forest-theme",
+    "download": "https://opengameart.org/sites/default/files/GameMusic_ForestTheme_24_0.mp3",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "c9e83d01741e97a462c44963aff81645a9c2aa3a7a33e5849114a1399d1b0914",
+    "bytes": 1942315,
+    "note": "Low-volume instrumental background; no character voiceover."
+  }
+]

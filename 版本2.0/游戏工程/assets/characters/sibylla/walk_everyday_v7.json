@@ -1,0 +1,41 @@
+{
+	"anchor": [
+		32,
+		92
+	],
+	"frame_size": [
+		64,
+		96
+	],
+	"idle": 2,
+	"new_columns": [
+		1,
+		3
+	],
+	"order": [
+		0,
+		1,
+		2,
+		3,
+		4,
+		3,
+		2,
+		1
+	],
+	"original": "res://assets/characters/sibylla/walk_everyday_v6.png",
+	"original_columns": [
+		0,
+		2,
+		4
+	],
+	"row_boundaries": [
+		0,
+		448,
+		866,
+		1282,
+		1774
+	],
+	"shared_scale": 0.239554317548747,
+	"source_sha256": "51773b038c13e328b35c4c8e52c153bdbd97219a272f56fbce9e02cc87cd2789",
+	"status": "five_unique_pose_trial"
+}

@@ -1,0 +1,37 @@
+{
+	"anchor": [
+		32,
+		92
+	],
+	"columns": 5,
+	"frame_size": [
+		64,
+		96
+	],
+	"idle": 2,
+	"rows": [
+		"front",
+		"back",
+		"right",
+		"left"
+	],
+	"scale": 0.251572327044025,
+	"source_sha256": "6f62c9e9499fe25b7831d023abec512f3f7d0d36aba6e0d9a5b0d9e0acdf9114",
+	"status": "new_character_trial_needs_author_review",
+	"target_height_trial": 80,
+	"x_cuts": [
+		0,
+		264,
+		471,
+		673,
+		881,
+		1145
+	],
+	"y_cuts": [
+		0,
+		342,
+		687,
+		1030,
+		1374
+	]
+}

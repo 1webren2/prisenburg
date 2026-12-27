@@ -1,0 +1,51 @@
+{
+  "updated": "2026-12-05",
+  "title": "西比拉的第一夜、晨课与午间",
+  "boundary": "正式路线从马车入堡接到第二天。晨课后可回房换女仆服，到一楼找海尔取饭，去树荫下用餐并谈起小熊玩偶。当前可玩至两人返回大厅，之后的布朗与狩猎邀约尚未制作。",
+  "changes": [
+    "晨课后的存档可以继续推进午间剧情。剧情调试台新增换装、下楼、留饭和树荫四个入口。",
+    "修复任务中回房卡门、墙边错误离房、NPC穿人及进度覆盖。",
+    "新开试玩与已有继续点隔离，菜单可分别继续；任务区域与存档前置校验加强。",
+    "门扇展开后才进入房间，人物回座与入场时序修正，室内外倍率统一。",
+    "日记按实际事件筛选定稿文字，增加备课、书写及浇花操作近景。",
+    "课堂加入教学示范选择与学生尝试；伊莎贝尔房间加入大床、床帘和梳妆位置。"
+  ],
+  "segments": [
+    {
+      "id": "opening",
+      "title": "从马车出发",
+      "description": "从阴雨中的来路开始，连续游玩至西比拉与海尔用餐后返回大厅。",
+      "scene": "res://scenes/opening_carriage.tscn",
+      "story": "opening_carriage.json"
+    },
+    {
+      "id": "gate",
+      "title": "城堡门前",
+      "description": "海尔持伞迎接、吊桥落下，三人进入城堡。",
+      "scene": "res://scenes/opening_gate.tscn",
+      "story": "opening_gate.json"
+    },
+    {
+      "id": "arrival",
+      "title": "外庭院与大厅",
+      "description": "经过外庭院和长走廊，拜见奥布里与伊莎贝尔。",
+      "scene": "res://scenes/opening_arrival.tscn",
+      "story": "opening_arrival.json"
+    },
+    {
+      "id": "bedroom",
+      "title": "新房间与海尔",
+      "description": "旧版房间演出对照；新版请用“从卧室开始自主行动”。",
+      "scene": "res://scenes/opening_bedroom.tscn",
+      "story": "opening_bedroom.json"
+    },
+    {
+      "id": "study",
+      "title": "第一夜书房",
+      "description": "陪同、敲门入室、接受每日记录的吩咐。",
+      "scene": "res://scenes/opening_study.tscn",
+      "story": "opening_study.json"
+    }
+  ],
+  "playRoute": "进卧室自主操作 → 海尔送衣 → 出房会合与带路 → 书房 → 日记与备课 → 次日晨课"
+}

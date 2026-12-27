@@ -1,0 +1,26 @@
+{
+	"alpha_threshold": 0.7,
+	"anchor": [
+		32,
+		92
+	],
+	"columns": [
+		"step_a",
+		"idle",
+		"step_b"
+	],
+	"frame_size": [
+		64,
+		96
+	],
+	"note": "Common scale; cropped frames bottom aligned. Gait and cane timing require artistic review.",
+	"rows": [
+		"front",
+		"back",
+		"right",
+		"left"
+	],
+	"shared_scale": 0.241573033707865,
+	"source_sha256": "a96dbd7e80fd78df8b2491f643ba24e8970e49c23dcc8fd1663588b50bd548f0",
+	"status": "base_model_motion_draft_not_final_limp"
+}

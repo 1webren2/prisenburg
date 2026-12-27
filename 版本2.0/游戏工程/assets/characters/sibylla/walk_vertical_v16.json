@@ -1,0 +1,24 @@
+{
+	"ankle_transition_rows": [
+		84,
+		85
+	],
+	"base": "walk_vertical_v14.png",
+	"base_sha256": "9c94d25eac31ceb246d650f936cb29b0290a950d6736dcb2f103788e9822c6b7",
+	"full_shift_from_row": 86,
+	"horizontal_offsets": [
+		-4,
+		-4,
+		0,
+		5,
+		5,
+		0
+	],
+	"new_art": false,
+	"scale": 1,
+	"unchanged_rows": [
+		0,
+		83
+	],
+	"vertical_offsets": 0
+}

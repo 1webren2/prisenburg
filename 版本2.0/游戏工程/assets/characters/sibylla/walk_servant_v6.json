@@ -1,0 +1,25 @@
+{
+	"anchor": [
+		32,
+		92
+	],
+	"columns": [
+		"step_a",
+		"idle",
+		"step_b"
+	],
+	"frame_size": [
+		64,
+		96
+	],
+	"front_back_source": "walk_servant_v5.png",
+	"rows": [
+		"front",
+		"back",
+		"right",
+		"left"
+	],
+	"side_shared_scale": 0.212345679012346,
+	"source_sha256": "57a40c720cf7a26d730a1bee985332e56eb211e60b062b09e032e6b1eb2e9d6c",
+	"status": "profile_revision_requires_visual_review"
+}

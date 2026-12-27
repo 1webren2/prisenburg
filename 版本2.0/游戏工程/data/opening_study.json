@@ -1,0 +1,151 @@
+{
+  "id": "opening_study",
+  "source": "版本1.0/作者剧情稿/当前有效/普里森堡_第一二天剧情稿_第一夜日记后续衔接修正版.docx",
+  "source_sha256": "04a122b877363bac9019d17cf93077147b2c8cd0f19829f31fb7b14218373575",
+  "text_status": "authorized_game_dialogue_adaptation",
+  "entry": "b8_study_diary",
+  "adaptation_file": "data/adaptations/study_dialogue_v1.json",
+  "nodes": [
+    {
+      "id": "b8_study_diary",
+      "title": "第一夜 · 书房里的吩咐",
+      "lines": [
+        {
+          "id": "study_183",
+          "source_paragraph": 183,
+          "speaker": "旁白",
+          "text": "你跟在海尔的身边走到书房前，深深地吸了一口气，敲了敲门。",
+          "kind": "narration",
+          "read_seconds": 5.2,
+          "actions": [
+            {
+              "at": "书房前",
+              "event": "approach"
+            },
+            {
+              "at": "敲了敲门",
+              "event": "knock_study"
+            }
+          ]
+        },
+        {
+          "id": "study_184",
+          "source_paragraph": 184,
+          "speaker": "奥布里",
+          "text": "请进。",
+          "kind": "dialogue",
+          "read_seconds": 2.4,
+          "actions": [
+            {
+              "at": "请进",
+              "event": "enter_study"
+            }
+          ]
+        },
+        {
+          "id": "study_185",
+          "source_paragraph": 185,
+          "speaker": "西比拉",
+          "text": "沃大人，请问是有什么需要交代的事吗？",
+          "kind": "dialogue",
+          "read_seconds": 3.77
+        },
+        {
+          "id": "study_186",
+          "source_paragraph": 186,
+          "speaker": "奥布里",
+          "text": "西比拉小姐，你不必紧张，只是一件无关紧要的小事。",
+          "kind": "dialogue",
+          "read_seconds": 4.63
+        },
+        {
+          "id": "study_187",
+          "source_paragraph": 187,
+          "speaker": "旁白",
+          "text": "你显然没有丝毫放松的心思。",
+          "kind": "narration",
+          "read_seconds": 3.06
+        },
+        {
+          "id": "study_188",
+          "source_paragraph": 188,
+          "speaker": "奥布里",
+          "text": "我想请你记录下每天的生活，要是可以，连着府中的也一起。",
+          "kind": "dialogue",
+          "read_seconds": 5.06
+        },
+        {
+          "id": "study_189",
+          "source_paragraph": 189,
+          "speaker": "旁白",
+          "text": "你纠结地看着他，最终点了点头。",
+          "kind": "narration",
+          "read_seconds": 3.34,
+          "actions": [
+            {
+              "at": "点了点头",
+              "event": "nod"
+            }
+          ]
+        },
+        {
+          "id": "study_190",
+          "source_paragraph": 190,
+          "speaker": "西比拉",
+          "text": "我明白了，大人，请问是要用什么记录呢？",
+          "kind": "dialogue",
+          "read_seconds": 3.91
+        },
+        {
+          "id": "study_191",
+          "source_paragraph": 191,
+          "speaker": "旁白",
+          "text": "奥布里拿起桌上的厚书，递给西比拉。",
+          "kind": "narration",
+          "read_seconds": 3.63,
+          "actions": [
+            {
+              "at": "递给西比拉",
+              "event": "give_book"
+            }
+          ]
+        },
+        {
+          "id": "study_191_instruction",
+          "source_paragraph": 191,
+          "speaker": "奥布里",
+          "text": "就写在这本书里。写完以后，把它放回我的桌边。",
+          "kind": "dialogue",
+          "read_seconds": 4.34
+        },
+        {
+          "id": "study_192_reply",
+          "source_paragraph": 192,
+          "speaker": "西比拉",
+          "text": "是，大人。",
+          "kind": "dialogue",
+          "read_seconds": 2.4
+        },
+        {
+          "id": "study_192",
+          "source_paragraph": 192,
+          "speaker": "旁白",
+          "text": "你退出书房，将门轻轻带上。",
+          "kind": "narration",
+          "read_seconds": 3.06,
+          "actions": [
+            {
+              "at": "退出书房",
+              "event": "leave_study"
+            },
+            {
+              "at": "轻轻带上",
+              "event": "close_study"
+            }
+          ]
+        }
+      ],
+      "ending": "写下第一篇手记"
+    }
+  ]
+}

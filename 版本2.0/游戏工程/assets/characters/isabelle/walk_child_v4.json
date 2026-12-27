@@ -1,0 +1,40 @@
+{
+	"anchor": [
+		32,
+		92
+	],
+	"columns": 5,
+	"correction_cell": [],
+	"correction_sha256": "",
+	"frame_size": [
+		64,
+		96
+	],
+	"idle_column": 2,
+	"idle_source": "res://assets/characters/isabelle/standing_child_v3.png",
+	"rows": [
+		"front",
+		"back",
+		"right",
+		"left"
+	],
+	"scale": 0.195945945945946,
+	"source_sha256": "737031ce0ca309977fe2bcbaae0b0902e73a277be9c69f5a55b4fc942c907592",
+	"status": "child_walk_v4_in_game_review",
+	"target_height": 58,
+	"x_cuts": [
+		0,
+		232,
+		465,
+		693,
+		920,
+		1145
+	],
+	"y_cuts": [
+		0,
+		344,
+		687,
+		1031,
+		1374
+	]
+}

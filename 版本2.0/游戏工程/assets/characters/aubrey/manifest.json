@@ -1,0 +1,195 @@
+{
+	"alpha_threshold": 0.7,
+	"columns": [
+		"step_a",
+		"passing",
+		"step_b"
+	],
+	"foot_anchor": [
+		32,
+		92
+	],
+	"frame_size": [
+		64,
+		96
+	],
+	"frames": [
+		{
+			"column": 0,
+			"destination_offset": [
+				12,
+				12
+			],
+			"row": 0,
+			"source_rect": [
+				183,
+				23,
+				171,
+				333
+			]
+		},
+		{
+			"column": 1,
+			"destination_offset": [
+				12,
+				12
+			],
+			"row": 0,
+			"source_rect": [
+				466,
+				22,
+				162,
+				334
+			]
+		},
+		{
+			"column": 2,
+			"destination_offset": [
+				11,
+				12
+			],
+			"row": 0,
+			"source_rect": [
+				744,
+				22,
+				171,
+				334
+			]
+		},
+		{
+			"column": 0,
+			"destination_offset": [
+				11,
+				10
+			],
+			"row": 1,
+			"source_rect": [
+				173,
+				364,
+				181,
+				342
+			]
+		},
+		{
+			"column": 1,
+			"destination_offset": [
+				13,
+				10
+			],
+			"row": 1,
+			"source_rect": [
+				466,
+				363,
+				170,
+				343
+			]
+		},
+		{
+			"column": 2,
+			"destination_offset": [
+				11,
+				10
+			],
+			"row": 1,
+			"source_rect": [
+				749,
+				364,
+				183,
+				342
+			]
+		},
+		{
+			"column": 0,
+			"destination_offset": [
+				6,
+				12
+			],
+			"row": 2,
+			"source_rect": [
+				152,
+				708,
+				193,
+				334
+			]
+		},
+		{
+			"column": 1,
+			"destination_offset": [
+				13,
+				11
+			],
+			"row": 2,
+			"source_rect": [
+				471,
+				708,
+				140,
+				336
+			]
+		},
+		{
+			"column": 2,
+			"destination_offset": [
+				4,
+				12
+			],
+			"row": 2,
+			"source_rect": [
+				739,
+				708,
+				202,
+				334
+			]
+		},
+		{
+			"column": 0,
+			"destination_offset": [
+				11,
+				10
+			],
+			"row": 3,
+			"source_rect": [
+				167,
+				1048,
+				204,
+				340
+			]
+		},
+		{
+			"column": 1,
+			"destination_offset": [
+				16,
+				10
+			],
+			"row": 3,
+			"source_rect": [
+				480,
+				1049,
+				142,
+				340
+			]
+		},
+		{
+			"column": 2,
+			"destination_offset": [
+				11,
+				10
+			],
+			"row": 3,
+			"source_rect": [
+				755,
+				1048,
+				205,
+				341
+			]
+		}
+	],
+	"rows": [
+		"front",
+		"back",
+		"right",
+		"left"
+	],
+	"scale": 0.24,
+	"source_sha256": "33f40a141ae2e9d69aa7b54fcd34e66181ae4d28f2c4495f3deee1eaf8ae2338",
+	"status": "viewpoint_test_only_not_final_pixel_art"
+}

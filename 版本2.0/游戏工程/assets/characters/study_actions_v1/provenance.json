@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-20",
+  "tool": "built-in image_gen",
+  "sheet": "interaction_sheet_v1.png",
+  "sha256": "192a766fc260d573daaa4fa27df1a25bb725a4d33ea3e3032e1ca4fa3db4d3c4",
+  "size": [
+    1774,
+    887
+  ],
+  "mode": "RGBA",
+  "transparency": true,
+  "source_pixels_modified": false,
+  "reference_sheets": [
+    "assets/characters/sibylla/walk_everyday_v7.png",
+    "assets/characters/aubrey/model_v3.png"
+  ],
+  "prompt": "generation_prompt.txt",
+  "runtime_regions": "poses.json"
+}

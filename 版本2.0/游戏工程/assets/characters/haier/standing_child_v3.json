@@ -1,0 +1,27 @@
+{
+	"anchor": [
+		32,
+		92
+	],
+	"cuts": [
+		0,
+		548,
+		1086,
+		1621,
+		2172
+	],
+	"frame_size": [
+		64,
+		96
+	],
+	"scale": 0.110183639398998,
+	"source_sha256": "f407dce9260a73ce90c56cf1b549f11b4d448a14df0265f5c570a3ca8af5caab",
+	"status": "child_standing_proportion_trial_not_walking",
+	"target_height_trial": 66,
+	"views": [
+		"front",
+		"back",
+		"right",
+		"left"
+	]
+}

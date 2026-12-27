@@ -1,0 +1,57 @@
+[
+  {
+    "file": "kenney_impact.zip",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "download": "https://kenney.nl/download-link/6173736574732f696d706163742d736f756e6473",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8",
+    "bytes": 800850,
+    "checked": "2026-11-10"
+  },
+  {
+    "file": "kenney_rpg.zip",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/rpg-audio",
+    "download": "https://kenney.nl/download-link/6173736574732f7270672d617564696f",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "6dbeaf8544da958d8f2adcb4a4a4b76c1ade34a05f8ab9edccd327da7375f38b",
+    "bytes": 964837,
+    "checked": "2026-11-10"
+  },
+  {
+    "file": "bart_winch.zip",
+    "author": "bart",
+    "source": "https://opengameart.org/content/chain-winch-sounds",
+    "download": "https://opengameart.org/sites/default/files/winch.zip",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "276c46982e4ea7bd1cc1b90e2bcef8b460c967788be7668b83b1a235d198368a",
+    "bytes": 1480794,
+    "checked": "2026-11-10"
+  },
+  {
+    "file": "fabric_rustling.ogg",
+    "author": "Iochi Glaucus",
+    "source": "https://opengameart.org/content/fabric-rustling",
+    "download": "https://opengameart.org/sites/default/files/rustling.ogg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "897c0937041afdf3581427b80a7546f99d219d0008e12ff5500c2afdfa4b7a1e",
+    "bytes": 337262,
+    "checked": "2026-11-10"
+  },
+  {
+    "file": "tinyworlds_steps.zip",
+    "author": "TinyWorlds",
+    "source": "https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud",
+    "download": "https://opengameart.org/sites/default/files/%5Bkdd%5DDifferentSteps_0.zip",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "987d072b7deaa65177e005ddd8185f2351be7c9a76cd7575dea560549c39b33b",
+    "bytes": 77711,
+    "checked": "2026-11-10"
+  }
+]

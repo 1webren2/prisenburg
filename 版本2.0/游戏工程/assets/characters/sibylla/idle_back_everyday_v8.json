@@ -1,0 +1,15 @@
+{
+	"anchor": [
+		32,
+		92
+	],
+	"frame_size": [
+		64,
+		96
+	],
+	"preserved_upper_rows": 78,
+	"scale": 0.137190082644628,
+	"source_column": 0,
+	"source_sha256": "9797554b5d5d209792aa57d564ac76e476f65fe3293ac16075b19f9006ceca7c",
+	"use": "backward stationary only"
+}

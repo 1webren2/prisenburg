@@ -1,0 +1,37 @@
+{
+	"anchor": [
+		32,
+		92
+	],
+	"columns": 5,
+	"frame_size": [
+		64,
+		96
+	],
+	"height_limit": 80,
+	"idle_column": 2,
+	"rows": [
+		"front",
+		"back",
+		"right",
+		"left"
+	],
+	"scale": 0.28673835125448,
+	"source_sha256": "9cb8a025e523aca1c09a158b1a9dd8d9cc113fcb964ebf7a2d02b12ad82fb09c",
+	"status": "brown_model_review",
+	"x_cuts": [
+		0,
+		240,
+		459,
+		682,
+		901,
+		1145
+	],
+	"y_cuts": [
+		0,
+		346,
+		690,
+		1024,
+		1374
+	]
+}

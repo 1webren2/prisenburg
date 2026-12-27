@@ -1,0 +1,17 @@
+{
+  "method": "built-in image_gen",
+  "reference": "游戏工程/assets/characters/isabelle/standing_child_v3.png",
+  "initial_prompt": "Use case: identity-preserve. Asset type: single transparent-background pixel-art game sprite, NEW seated pose for the blonde girl Isabelle from the supplied four-direction standing sprite. Reference image is the existing child sprite sheet: use the FRONT-facing girl from its leftmost frame for identity, clothes, chunky pixel size and colors. Primary request: draw exactly ONE small girl sitting naturally on a simple dark carved oak chair, facing south/down the screen, for an elevated-view 2D JRPG. She is a small child, head and shoulders seen slightly from above, tiny body with a powder-blue cape edged in muted gold, ivory-white high-collared dress with long sleeves, blonde hair. Keep the established childlike scale and modest clothing, calm expression; no additions to costume. Most important: an unambiguous seated silhouette, her pelvis supported by a clearly visible wooden chair seat, dress bent over the lap, two separate bent knees, both little dark shoes dangling in front of the chair, visibly above the floor. Show chair-back posts peeking to either side behind shoulders and chair legs below the seat. Hands rest on lap. Elevation/perspective must agree with top-down RPG maps, NOT an eye-level fashion illustration. Render as authentic coarse hand-pixelled sprite at about 48 pixels wide by 64 pixels high, then a crisp nearest-neighbor enlargement for viewing. Solid coherent pixel clusters, no smooth shading, no blur, no antialiasing, no tiny decorative noise. Composition: one centered complete character and chair with generous transparent margin, no tables, no room, no text, no grid, no cast shadow, no second pose, no ground plane. Preserve actual alpha transparency.",
+  "dress_correction_prompt": "Edit target: the supplied seated Isabelle sprite. Preserve the existing composition, chair, small blonde girl's identity, exact powder-blue gold-edged cape, collar, tiny proportions, and coarse pixel-art style. Make one very small costume correction: the ivory dress must drape fully over both knees as a long modest dress; replace the two exposed skin-colored knee circles with ivory fabric and cool grey lap folds. Leave both dark shoes visibly dangling below the hem and separated. Keep hands resting on the lap. Do not alter her hair, face, chair, camera angle, pixel size, pose or transparent background. One centered complete character with her chair, no other objects or text. Real transparent alpha.",
+  "source_original": "伊莎贝尔_大厅坐姿_v1_初稿.png",
+  "source_selected": "伊莎贝尔_大厅坐姿_v1.png",
+  "runtime": "游戏工程/assets/characters/isabelle/seated_hall_v1.png",
+  "processing": "Godot: alpha threshold 0.5, used-rect crop, nearest-neighbor scale to 62 pixels high, pack onto 64x96 frame; no original standing or walk atlas overwritten",
+  "sha256": {
+    "伊莎贝尔_大厅坐姿_v1.png": "49bd8553bbd2e2fc81c46ac80afffeda5aa88209fd66a8b736636e1a99444127",
+    "伊莎贝尔_大厅坐姿_v1_初稿.png": "3840ae29f5c1a3365126f34e61fa58c2ee0f35a6153eef698fa00b3d7b42e4d6",
+    "assets/characters/isabelle/seated_hall_v1.png": "29afee914b5647c297cde7fd1bf0606c635e083215dcec5ec8a4698a9532c4b4",
+    "assets/characters/isabelle/standing_child_v3.png": "aeb248590926909a4059176d7016ee40064eb3b88193e8bb6cfec3f94c981501",
+    "assets/characters/isabelle/walk_child_v4.png": "9791d1d337433067b9b4c4e5cd7ae9815a7d5bb1c0d2e6ef9b4fe8cccaaf5384"
+  }
+}

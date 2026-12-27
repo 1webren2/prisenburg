@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-10",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. Production pixel RPG sprite anatomy correction. Reference is the approved Haier walking atlas; use ONLY the SECOND ROW (back view) as identity/style/body-size reference. Output ONE full-body BACK-VIEW stationary carrying pose on transparent background, no sheet, no text, no canopy. Same small child, same slightly overhead camera, same blue-black long hair down back, white gathered blouse and charcoal pinafore, same narrow shoulders, same silhouette, same 66-pixel-equivalent body height, crisp chunky native pixels. Correct the umbrella-carrying arm: her LEFT upper arm (VIEWER LEFT in this BACK view) drops naturally from left shoulder, elbow held slightly out at the side, forearm bends FORWARD away from camera toward her upper chest. The grip is IN FRONT of the torso, near shoulder/chest height on the left OUTSIDE edge. From behind, show the continuous white sleeve/outer elbow and only a SMALL side sliver of hand gripping a SHORT vertical shaft at the far side of that shoulder. Most of forearm and palm are naturally hidden by torso/hair. Do NOT place any hand on her back, across the back, behind the waist or behind hips. Do not draw a shaft across the visible middle of her back. The other arm rests naturally at the side. Two grounded shoes, neutral stance. Keep hair/background opaque colors distinct with real alpha around sprite. No face visible, no three-quarter turn, no head enlargement, no new clothing details. Visually prioritize clear shoulder-to-elbow continuity and anatomically plausible forward bend. Only a short shaft segment beside left shoulder; the game renders the rest.",
+  "source": "海尔_背身持伞_v2.png",
+  "reference": "../../游戏工程/assets/characters/haier/walk_child_v4.png",
+  "runtime": [
+    "assets/characters/haier/umbrella_back_idle_v2.png",
+    "assets/characters/haier/umbrella_back_walk_v2.png"
+  ],
+  "processing": "Godot crop alpha bounds, nearest-neighbour resize to height66, frame64x96 anchor32,92. Dedicated held upper body occupies rows0-77; five approved original back-view hem/foot frames retained at rows78-95. Original atlas never overwritten.",
+  "anatomy": "Elbow at side, forearm bends forward toward chest; small grip at outer shoulder. Back-view hair/torso occlude lower shaft. Canopy rendered separately above party.",
+  "scope": "Back-view escort walking and idle only; front holding pose unchanged."
+}

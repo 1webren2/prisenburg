@@ -1,65 +1,97 @@
 # 普里森堡（红狮骑士团 · 文字冒险）
 
-浏览器里跑的文字冒险：剧情写在 `story.json` 里，引擎照着演。第一幕（序章，西比拉视角）+ 第二幕（奥布里视角）+ 第三幕，每幕结局之后有一段「幕间自由活动」。
+> 文档分版：总入口见 [文档目录.md](文档目录.md)。公用文本在 `公用资源/文本资源/`；文游作者稿与历史材料在 `版本1.0/`；像素沙盒企划在 `版本2.0/`。
+> 下文现有运行路径、节点数量与测试约束适用于1.0文游工程，不自动限制2.0。stage0与兼容路径保持原位。
+
+浏览器里跑的文字冒险：剧情写在 `03_游戏运行文本/第一幕/` 的剧本 JSON 里，引擎照着演。第一幕（序章，西比拉视角）+ 第二幕（奥布里视角）+ 第三幕，每幕结局之后有一段「幕间自由活动」。
 
 **所有幕的图片统一放在仓库根目录的 `images/` 下**，不再分 `act1/images`、`act2/images`；剧本里一律写 `"src": "../images/xxx.webp"`（页面在 `/act1/`，要先退一级）。没写 `src` 就按 `images/<素材key>.webp` 找，找不到才回落到像素占位。
 
-## 文稿归了类：根目录那五个文件夹（第四轮收尾）
+## 目录结构（第四轮迁移后）
 
-**它们一个字节都不参与运行**，是给人翻的。真跑的东西（`act1/` `act2/` `act3/` `daily/` `hunt/` `stage0/` `images/` `store/`
-`act*/source/`、`server.js`、`tests/`）**全在原地没动** —— 它们靠相对路径加载、`tests/` 里还写死了一批路径、
-`server.js` 拿它们校验存档，搬走就散架。所以那四个分类文件夹里放的是**索引 README + 能搬的文稿**：
+**真正参与运行的**：
 
-| 文件夹 | 里面是什么 | 各自的 README 写清了什么 |
-|---|---|---|
-| `游戏实际运行稿/` | `script_review/`（当前实际剧本的人工编辑导出）、`普里森堡_剧情稿整理与Claude首轮修改资料包/`（＝原 `_instr_round1/`）、那份 `.docx`、`回填报告_首轮.md` | 真正的 `story.json` 在哪、改完该跑什么、红线是什么 |
-| `游戏小说原稿/` | `原著参考_第六至九章/`（与 `store/` 逐字节相同的副本） | 第一～三章在 `act*/source/`、第四～十一章在 `store/`，以及原文核对怎么用 |
-| `游戏立绘插图/` | 只有 README | 图全在 `images/`，逐条列了「一碰就出事」的规矩（不许删改名、不许加阴影、模糊只能加在 `#outfit-veil`） |
-| `游戏系统/` | 只有 README | 页面加载顺序、每个系统住在哪些文件里、测试怎么跑 |
-| `废件/` | 上一代 C++ 原型（`.cpp/.h/.obj`、`MyGame.exe`、`build.bat`）、上一代网页原型（根目录老的 `game.js`/`index.html`/`style.css`）、`首轮修改指令.zip`、`server.log`、空目录 | 逐条写「能不能从 git 捞回来」，等你划完再删 |
+| 位置 | 是什么 |
+|---|---|
+| `03_游戏运行文本/第一幕/` | 全部剧本 JSON，按“第几天”归档；入口是 `第一天/act1.json` |
+| `act1/engine.js`、`ui.js`、`style.css`、`index.html`、`game.js` | 引擎、界面骨架、终端入口；**不能搬**（`stage0/` 按旧相对路径引用） |
+| `04_游戏程序/系统/` | 日常层与熬药的 8 个 JS/CSS（`daily.js`、`diary.js`、`alchemy.js`、`brew.js`、`brew-ui.js`、`item-icons.js`、`daily.css`、`brew.css`） |
+| `images/` | 运行时 WebP/JPG；页面按 `../images/...` 取图，不能搬 |
+| `06_测试/` | 六道逻辑测试与截图脚本；`tests/` 只留 `stage0` 需要的两个再导出层和截图输出 |
+| `stage0/` | 独立实验原型，**一个字节都没动** |
+| `server.js`、`package.json`、`package-lock.json`、`vercel.json` | 存档/静态服务与部署，仍在根目录 |
 
-`server.js` 的拦截名单跟着加了 `/游戏实际运行稿`、`/游戏小说原稿`、`/废件` 三条
-（资料包里带着第六～九章原文，zip 里也是同一批）；**这三条是中文前缀，浏览器会 percent-encode，
-所以拦截时要先 `decodeURIComponent` 再比一遍** —— 只比原串等于没拦。
+**不参与运行的文稿归档**：
 
-**把根目录老 `index.html` 搬走有个副作用**：`express.static` 的 `index` 没了，
-`http://localhost:3000/` 不再有页面（真页面一直是 `/act1`）。
+| 文件夹 | 里面是什么 |
+|---|---|
+| `公用资源/文本资源/用户原文/` | `小说原著/`（第四～十一章）与 `作者指定只读正文/`（第一夜、第二天、教室线、取消线、第九章基准） |
+| `版本1.0/作者剧情稿/` | `当前有效/`、`历史版本/`、`阅读副本/`；作者最新口径优先，不重写原稿 |
+| `05_美术资源/` | `原始素材/`（28 张中文名 PNG，原文件名原字节）；`素材索引.md` |
+| `版本1.0/历史资料/` | `script_review/`、首轮资料包、回填报告、重复副本、旧索引、上一代源码 |
+
+**兼容路径（为了不破坏 `stage0/` 与老存档）**：
+
+- `act1/engine.js`、`act1/ui.js`、`act1/style.css` 原地保留；`stage0/` 仍加载它们。
+- `act1/source/`、`act2/source/`、`act3/source/` 原地保留；原文核对和 `stage0` 读这些路径。
+  小说第四～十一章已搬到 `公用资源/文本资源/用户原文/小说原著/`，前三章不搬。
+- `tests/dom-stub.cjs`、`tests/harness.cjs` 是再导出层，指向 `06_测试/` 的唯一实现；
+  `tests/shots/` 仍是截图输出目录（gitignore）。
+- `images/` 的中文名原图已搬到 `05_美术资源/原始素材/`；**`images/漫长 拷贝.jpg` 来源未确认，
+  原地保留、不移动、不删除**。
+- `server.js` 同时拦截旧前缀 `/游戏实际运行稿`、`/游戏小说原稿`、`/废件` 和新前缀
+  `/公用资源/文本资源/用户原文`、`/版本1.0/作者剧情稿`、`/版本1.0/历史资料`。**中文前缀要先 `decodeURIComponent`
+  再比一遍**（浏览器会 percent-encode）；`/03_游戏运行文本` 和 `/04_游戏程序` 必须放行。
+- 根目录老 `index.html` 已搬到 `版本1.0/历史资料/废件/上一代网页原型/` 后，`express.static`
+  没有默认 index 了：`http://localhost:3000/` 不再有页面，真页面一直是 `/act1`。
 
 ## 改东西先看这张表（别整仓库翻）
 
 | 想改什么 | 只看这个文件 |
 |---|---|
-| 剧情、台词、选项、数值、立绘指向 | `act1/story.json`、`act2/story.json`、`act3/story.json`、`daily/story.json` |
+| 剧情、台词、选项、数值、立绘指向 | `03_游戏运行文本/第一幕/第一天/act1.json`、`00_共享运行文件/{act2,act3,daily}.json`、`第六天/ch4.json`、`第七天/ch5~ch8.json`、`第八天/ch9.json` |
 | 剧情怎么走、数值判定、自由活动与换装的状态机、剧本自检 | `act1/engine.js`（纯逻辑：不碰 DOM，也不碰 Node） |
 | 画面、排版、立绘摆位、选项框、换装浮层 | `act1/ui.js` + `act1/style.css` |
 | 页面骨架（所有元素 id 都在这儿） | `act1/index.html` |
+| 页面读哪一份剧本 | `act1/index.html` 里的 `window.ACT1_STORY_URL`（`stage0` 不设，仍读自己的 `story.json`） |
 | 存档接口、静态文件 | `server.js` |
 | 终端里跑剧情、`--validate` | `act1/game.js`（命令行 + ANSI 渲染，一行剧情规则都没有） |
-| 测试 | `tests/*.cjs` |
-| **药材与药方的目录**（有哪几味、长什么样、几张方子、品质分档） | `daily/alchemy.js` |
-| **熬药的规则**（状态机、三条工序处理器、评分、结算计划） | `daily/brew.js`（纯逻辑） |
-| **熬药的界面**（浮层、手册、那两根条、账册采购的结算时点） | `daily/brew-ui.js` + `daily/brew.css` |
-| 六张物品图（**现在全是占位**） | `daily/item-icons.js` + `daily/story.json` 的 `art.assets` |
-| 府邸账目与固定采购的**数据** | `daily/story.json` 的 `pharmacy` 块 |
+| 测试 | `06_测试/*.cjs` |
+| **药材与药方的目录**（有哪几味、长什么样、几张方子、品质分档） | `04_游戏程序/系统/alchemy.js` |
+| **熬药的规则**（状态机、三条工序处理器、评分、结算计划） | `04_游戏程序/系统/brew.js`（纯逻辑） |
+| **熬药的界面**（浮层、手册、那两根条、账册采购的结算时点） | `04_游戏程序/系统/brew-ui.js` + `brew.css` |
+| 六张物品图（**现在全是占位**） | `04_游戏程序/系统/item-icons.js` + `00_共享运行文件/daily.json` 的 `art.assets` |
+| 府邸账目与固定采购的**数据** | `00_共享运行文件/daily.json` 的 `pharmacy` 块 |
 
 三个 JS 的分工一句话：**`engine.js` 决定下一步演什么 → `ui.js` 把它画成 DOM / `game.js` 把它画到终端**。
-浏览器只加载前两个（`act1/index.html` 末尾那两行 `<script>`），引擎在浏览器里挂在 `window.Act1Story`。
+浏览器里 `act1/index.html` 末尾按顺序加载 `engine.js`、入口地址、`ui.js` 和 `04_游戏程序/系统/` 的日常层；
+引擎在浏览器里挂在 `window.Act1Story`。
 熬药那一路是同一套分工的第二个例子：**`alchemy.js` 提供数据 → `brew.js` 决定这一步做得怎么样 → `brew-ui.js` 把它画成浮层**。
 
 ## 常跑的命令
 
-- `node tests/run.cjs` —— 六道逻辑测试（engine / ui / server / fidelity / daily / brew），**改完必跑**
-- `node tests/run.cjs ui` —— 只跑其中一道（engine / ui / server / fidelity / daily / brew）
+- `node 06_测试/run.cjs` —— 六道逻辑测试（engine / ui / server / fidelity / daily / brew），**改完必跑**
+- `node 06_测试/run.cjs ui` —— 只跑其中一道（engine / ui / server / fidelity / daily / brew）
 - `node act1/game.js --validate` —— 剧本自检：节点、结局、可达性、自由活动数据
-- `node tests/shots.cjs` —— 无头 Edge 截图 + 量真实尺寸（四个分辨率）；`--e2e` 是从开始界面真玩一遍
+- `node 06_测试/shots.cjs` —— 无头 Edge 截图 + 量真实尺寸（四个分辨率）；`--e2e` 是从开始界面真玩一遍
 - `node server.js` —— http://localhost:3000/act1
 - `node act1/game.js` —— 在终端里直接玩
 
 ## 不许碰的
 
-- **台词只能用小说原文逐字重建。** 原文在 `act1/source/`、`act2/source/`、`act3/source/`，`tests/fidelity.cjs` 有正查 + 反查两道机械核对。自由活动里的 `[...]` 占位文本是用户明确允许的，所以它们放在 `freeRoam` 数据块里、**不进节点的 `dialogues`** —— 进了就会被原文核对拦下。
-- `images/` 里的原件（含中文名原图）、`act1/source/`、`act2/source/`、`act3/source/` 是**若干文件的唯一副本**：不许删、不许改名。要用的素材先复制成 ASCII 名再放进去（`images/` 里如 `chr_maid.webp` 就是这么来的）。
-- 仓库根目录的 `game.js`、`index.html`、`MyGame.exe`、`*.cpp`、`*.obj` 是**上一代废弃原型**，没有被加载，不要改别在那儿找代码。（`act1/game.js` 是另一回事，那是现在的终端入口。）
+- **台词只能用小说原文逐字重建。** 前三章原文在 `act1/source/`、`act2/source/`、`act3/source/`，
+  第四～十一章在 `公用资源/文本资源/用户原文/小说原著/`，作者指定只读正文在 `公用资源/文本资源/用户原文/作者指定只读正文/`；
+  `06_测试/fidelity.cjs` 有正查 + 反查两道机械核对。自由活动里的 `[...]` 占位文本是用户明确允许的，
+  所以它们放在 `freeRoam` 数据块里、**不进节点的 `dialogues`** —— 进了就会被原文核对拦下。
+- `05_美术资源/原始素材/` 里的 28 张中文名原图、`act1/source/`、`act2/source/`、`act3/source/`、
+  `公用资源/文本资源/用户原文/` 是**若干文件的唯一副本**：不许删、不许改名。要用的素材先从 `原始素材/`
+  **复制**成 ASCII 名再转 WebP 放进 `images/`；运行时 WebP/JPG 也不要改名或删除（页面按名取图）。
+  `images/漫长 拷贝.jpg` 来源未确认，原地保留、不移动、不删除。
+- 上一代原型已归档到 `版本1.0/历史资料/废件/`（C++ 源码、旧网页原型、zip）；根 `废件/` 里只剩
+  被 gitignore 的 `.obj`、`MyGame.exe`、`server.log`，**没用、也别在那儿找代码**。
+  （`act1/game.js` 是另一回事，那是现在的终端入口。）
+- **`stage0/` 一个字节都不许动**（不改、不搬、不删）。它按旧相对路径读 `act1/engine.js`、
+  `act1/ui.js`、`act1/style.css`、`images/` 和 `tests/` 的两个兼容层；这些路径要一直留着。
 - 立绘槽位 `.portrait-slot` 和四个图片宿主不许有 border / background / box-shadow；`#portrait-image*` 不许用 `drop-shadow`（立绘是抠好的，加阴影会露出底边）。
 - 背景模糊只能加在换装浮层自己的 `#outfit-veil` 上。给 `#stage` / `#app` 加 `filter` 会让 `position:fixed` 的 `#bg-layer` 失去视口定位（`style.css` 里有注记）。
 - 大改动不要写进系统临时目录（没有 git 兜底），放项目里，跑完清掉。
@@ -74,34 +106,45 @@
 
 ## 几处「一改就红」的数字（都在测试里）
 
-- 节点 **109** 个（act1 34 + act2 42 + act3 33，其中 14 个是自由活动锚点，另有 1 个报仇结局 `fr_revenge` 不在 `anchors` 里）、结局 **5** 个、可达 109
-- 数值区间写在 `config.statRanges`，没写的按 `[0, 100]`；两个「好感」是 `[-100, 100]`（`西比拉_警惕` 没写，所以是 `[0, 100]`，第三幕那个 −1 最低只压到 0）
-- 枚举路径 `ALL_PATHS.length === 13824`，且每条路径**跨进第三幕那一刻**「伊莎贝尔_好感 + 西比拉_警惕 恒等于 3」（第三幕自己的选项会各 ±1）
-- 视角切换 2 次；`a10_end.continueTo === 'b1_room'`；`b25_end.continueTo === 'c1_door'`；`c27_end.continueTo` 不存在
-- `tests/dom-stub.cjs` 的元素是**按 `index.html` 里的 `id="..."` 正则扫出来**的：加了带 id 的新元素，要同步 `ui.js` 的 `mount()` 列表和 `ui.test.cjs` 里的计数
-- 数值提示（`#toast` / `statNotes`）里的文案**不许带数字**
-- 熬药那一轮之后：`initialStats` **31** 项、`config.statLabels` **43** 项（多出来的是 6 项库存 + 2 面结算旗），
-  六面库存全是 `[0, 99]`；`engine.test.cjs` 里那几条计数与「不从 0 起」的名单、`server.test.cjs` 里那张数值表都跟着改
-- 账目的加总（`pharmacy.ledger.total === 各项之和`、正文里那几个数）在 `tests/brew.test.cjs` 里对账 —— **改金额要同时改正文**，不然那一节就红
-- 教室线那一轮之后总节点数 **358**（日常层 **119**）、整场**只切 1 次视角**（周六夜进狩猎篇）；
-  `engine.test.cjs` 的 `RETIRED_CLASSROOM`、`server.test.cjs` 与 `tests/shots.cjs` 里的 358、
-  以及 `daily.test.cjs` 里那几条 day-2 结构断言都跟着改
+- **总节点 362、主线可达 268、结局 4 个、日常层 120**；整场**只切 1 次视角**（周六夜进狩猎篇）。
+  `06_测试/engine.test.cjs` 的 `RETIRED_CLASSROOM`、`06_测试/server.test.cjs` 与
+  `06_测试/shots.cjs` 里的 362、以及 `06_测试/daily.test.cjs` 里的 day-2 结构断言都跟着这几个数走。
+  第一幕 30、第二幕 42、第三幕 33；六～八天按 `ch4`（24）与 `ch9`（8）分文件，其余在共享 JSON 里。
+  （本轮 +4：第一夜送别拆出 `b8_farewell_close`（第二幕）与 `b8_study_diary_2`（日常层），
+  药汤那一问拆出 `h4_soup_reach` / `h4_soup_object`（第四章）。）
+- 数值区间写在 `config.statRanges`，没写的按 `[0, 100]`；两个「好感」是 `[-100, 100]`
+  （`西比拉_警惕` 没写，所以是 `[0, 100]`，第三幕那个 −1 最低只压到 0）。
+- 跨幕枚举由 `engine.test.cjs` 逐条核对（当前 **577 条链路**），覆盖 `meta.continues` 的接缝；
+  旧第三幕的 2×2×2 = 8 条只用于让脱链保持完整，**不再进入跨幕主链**。
+  v1 那条「好感 + 警惕 恒等于 3」的不变量已随 v2 作废，**不要再按它改数值**。
+- **`meta.continues` 是剧本图的唯一接线方式**：`act1.json → ../00_共享运行文件/act2.json →
+  act3.json → daily.json → ../第六天/ch4.json → ../第七天/ch5.json → ch6 → ch7 → ch8 →
+  ../第八天/ch9.json`。搬动/改名任何一份 JSON 都要同步它，否则 `composeStories()` 和整条测试链一起红。
+- `06_测试/dom-stub.cjs` 的元素是**按 `act1/index.html` 里的 `id="..."` 正则扫出来**的：
+  加了带 id 的新元素，要同步 `ui.js` 的 `mount()` 列表和 `ui.test.cjs` 里的计数。
+- 数值提示（`#toast` / `statNotes`）里的文案**不许带数字**。
+- 熬药那一轮之后：`initialStats` **31** 项、`config.statLabels` **43** 项
+  （多出来的是 6 项库存 + 2 面结算旗），六面库存全是 `[0, 99]`；
+  `engine.test.cjs` 里那几条计数与「不从 0 起」的名单、`server.test.cjs` 里那张数值表都跟着改。
+- 账目的加总（`pharmacy.ledger.total === 各项之和`、正文里那几个数）在
+  `06_测试/brew.test.cjs` 里对账 —— **改金额要同时改正文**，不然那一节就红。
 
 ## 第二天早晨的教室线（第四轮按作者稿重写）
 
 作者稿（`普里森堡_第一二天剧情稿_第一夜日记后续衔接修正版.docx`）把第二天早晨的
-「活动 A · 三楼的教室」整段写成了**奥布里视角**。所以现在走的是 `daily/story.json` 里的
+「活动 A · 三楼的教室」整段写成了**奥布里视角**。所以现在走的是
+`03_游戏运行文本/第一幕/00_共享运行文件/daily.json` 里的
 七节：`dy_d2_mo_cls_door_e`（走廊）→ `_room_e`（伊莎贝尔的房间）→ `_desk_e`（书房，
 楼下布朗与海尔）→ `_stand_e`（教室僵持）→ `_r`（介入，三选一 = 旗_授课方式）→
 `_call_e`（授课继续 + 敲门就餐）→ `_after_e`（教室里只剩西比拉）→ 午餐。
 三个走向仍是首轮那三节 `dy_d2_mo_{strict,plain,soft}_e`，正文没动，只是出口改接 `_call_e`。
 
 **第二幕原著那条同名线（`b12_morning` ~ `b22_after`）正文一个字未动，整条脱链留档**
-（见 `tests/engine.test.cjs` 的 `RETIRED_CLASSROOM`）。别再把它接回主线 ——
+（见 `06_测试/engine.test.cjs` 的 `RETIRED_CLASSROOM`）。别再把它接回主线 ——
 作者要的是上面那个奥布里视角的版本。
 
-- **正文逐字取自那份稿**，基准在 `store/第二天早晨教室线.txt`，
-  `tests/daily.test.cjs` 按拼接核对逐字钉住（与其它 author 稿同一套mechanism）。
+- **正文逐字取自那份稿**，基准在 `公用资源/文本资源/用户原文/作者指定只读正文/第二天早晨教室线.txt`，
+  `06_测试/daily.test.cjs` 按拼接核对逐字钉住（与其它 author 稿同一套 mechanism）。
   稿子里「后续：…」那几行是**给制作方的注记，不是台词** —— 它们存在三个选项的 `_note` 里。
 - **整条线都是奥布里的镜头**，所以从早晨菜单走进去**不切视角、不弹横幅**。
   以前前半段是她的镜头（`b12~b16`），走进去会闪一下「奥布里>西比拉」再弹回来。
@@ -111,7 +154,7 @@
   `upcomingAssets()` 也跟着它提前拉图 —— 给谁换了衣服的场景就用这一条，别去改人物表。
 - 日记那几条补记（她没亲历课堂时自己写下来的）挂在**新节点**上；其中两处的**时段是作者定的**
   （上课那段记在中午、海尔来叫吃饭那段记在午后），所以它们不跟着节点 id 的时段走，
-  这条豁免明写在 `tests/daily.test.cjs` 里。
+  这条豁免明写在 `06_测试/daily.test.cjs` 里。
 
 ## 对话框的覆盖范围（第四轮）
 
@@ -131,11 +174,11 @@
 皮是绝对定位，会盖住没定位的正文 —— 所以 `#dialogue-text` 抬到
 `position: relative; z-index: 1`，姓名牌与「继续」提示各补一个 `z-index: 1`。
 
-`tests/ui.test.cjs` 按「只有一个盒子在画背景」机械化地钉死这几条
+`06_测试/ui.test.cjs` 按「只有一个盒子在画背景」机械化地钉死这几条
 （本体自己不许再写 background / box-shadow / backdrop-filter / border-top），
-`tests/shots.cjs` 每一屏都量「皮够不够到窗口右边、正文在不在它上面」（`dlgStrip` / `dlgText`）。
+`06_测试/shots.cjs` 每一屏都量「皮够不够到窗口右边、正文在不在它上面」（`dlgStrip` / `dlgText`）。
 
-## 熬药（第四轮，全在 `daily/` 里）
+## 熬药（第四轮，脚本全在 `04_游戏程序/系统/` 里）
 
 第二天傍晚 `dy_d2_ev_brew_e` 那一场接了一个小游戏：四道工序、火候、来回扫的火口、评分、
 跳过，以及账册那条固定采购。分工见上面那张表。
@@ -170,25 +213,31 @@
 切走再回来时超时当场结清，制作照常往下走。游戏内那 30 分钟是**固定**的，
 不随玩家手快手慢改变，只进结算信息。
 
-**六张物品图现在全是占位**（`daily/item-icons.js`）：没有正式的成品图，
+**六张物品图现在全是占位**（`04_游戏程序/系统/item-icons.js`）：没有正式的成品图，
 所以画的是带「占位」角标的内联 SVG，节点上写着 `data-art="placeholder"`，
-`brew.test.cjs` 与 `shots.cjs` 都会查这件事。**别把它说成正式素材。**
-作者交图之后：把图放进 `images/`，在 `daily/story.json` 的 `art.assets` 里给那条
+`06_测试/brew.test.cjs` 与 `06_测试/shots.cjs` 都会查这件事。**别把它说成正式素材。**
+作者交图之后：把图放进 `images/`，在
+`03_游戏运行文本/第一幕/00_共享运行文件/daily.json` 的 `art.assets` 里给那条
 补一个 `"src": "../images/<key>.webp"` —— 代码一行不用改，角标自己消失。
 （这一组**故意不走**「没写 src 就按约定路径试」那条：那会每次开界面先 404 一轮。）
 
 **账册那一段是本轮唯一被授权扩写的正文。** 原文一字未动地留着（前段 + 收尾那半句），
-新增的四句夹在中间，由 `tests/daily.test.cjs` 里的 `LEDGER_ADDED` 逐字盯着 ——
+新增的四句夹在中间，由 `06_测试/daily.test.cjs` 里的 `LEDGER_ADDED` 逐字盯着 ——
 **想偷偷改原文，前段 / 收尾两条立刻拦下；想往中间塞东西，第三条拦下。**
-`store/第二天新场景.txt` 那份基准一个字都没动。金额是**暂定值**（原著没有货币单位），
-数据源是 `daily/story.json` 的 `pharmacy.ledger`，正文里那几个数由 `brew.test.cjs` 对着它核。
-
-## Stage 0 · 日记本（临时原型，整个在 `stage0/` 里）
+`公用资源/文本资源/用户原文/作者指定只读正文/第二天新场景.txt` 那份基准一个字都没动。金额是**暂定值**
+（原著没有货币单位），数据源是 `00_共享运行文件/daily.json` 的 `pharmacy.ledger`，
+正文里那几个数由 `06_测试/brew.test.cjs` 对着它核。
 
 ## Stage 0 · 日记本（临时原型，整个在 `stage0/` 里）
 
 跑法、文件分工见 `stage0/README.md`；设计见 `stage0/日记系统设计.md`。
-`stage0/` 是挂在 `act1/` 旁边的实验原型，**没有改过 `act1/` 里任何一个字节**。
+`stage0/` 是挂在 `act1/` 旁边的实验原型，**本轮迁移没有改过它里面任何一个字节**。
+它依赖的 `act1/engine.js`、`act1/ui.js`、`act1/style.css`、`images/` 与
+`tests/` 两个兼容层都留在旧路径；`act1/ui.js` 新增的可选 `window.ACT1_STORY_URL`
+不设时仍按老约定读 `stage0/story.json`。
+（已知问题：`stage0/index.html` 缺少新版 `mount()` 要求的系统菜单元素 id，
+`stage0/walkthrough.cjs` 当前会报「页面缺少这些元素」；这是迁移前就存在的接口错位，
+按“不许改 `stage0/`”的约束本轮不修。）
 
 > 设计稿是 **v3.2（2026-10-01）**，**代码和文档两边一致**（v2 已经没有了）。
 > 一页式手记、`choice.diary` + 记录旗、左上角时间显示；
@@ -220,7 +269,7 @@
 `旗_今日停课` 用 0/1 表示，`决斗_战绩` 用计数，它们和「好感 / 健康」这类真正的
 数值混在同一个 `stats` 字典里，共用 `config.statLabels` 的校验。
 正式 Scheduler 做起来之后，考虑**把 flags 和 stats 分开**。
-（目前只有 `stage0/story.json` 用到 flag，三幕里一个都没有。）
+（`stage0/story.json` 与 `00_共享运行文件/daily.json` 都在用 flag；三幕本体里没有。）
 
 **技术债 —— `diaryLog` 目前是 `stats` 里的 0/1 标记，不是字符串数组。**
 理由是 `snapshot()` 只存 `nodeId + stats + lineIndex`，只有数字进得去；

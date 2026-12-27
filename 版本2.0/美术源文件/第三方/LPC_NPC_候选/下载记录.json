@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-07",
+  "items": [
+    {
+      "file": "lpc_entry.zip",
+      "url": "https://opengameart.org/sites/default/files/lpc_entry.zip",
+      "sha256": "709896aa94fd9f190934901065f0e8f0bf74ca8a258b4160d1bff9af803a1db9",
+      "bytes": 3227927,
+      "selected_license": "CC-BY-SA-3.0"
+    },
+    {
+      "file": "Aprons.zip",
+      "url": "https://opengameart.org/sites/default/files/Aprons.zip",
+      "sha256": "d15aeb65d067373cf100bb56604bcdb45da2e344fd9fcd3a77b2ce0bd87321ab",
+      "bytes": 67149,
+      "selected_license": "CC-BY-SA-3.0"
+    },
+    {
+      "file": "Clothes00.zip",
+      "url": "https://opengameart.org/sites/default/files/Clothes00.zip",
+      "sha256": "d27887977e5b0c635e996897e12e69855a0b6afa034d6e6d8d9f55d6091a3646",
+      "bytes": 338748,
+      "selected_license": "CC-BY-SA-3.0"
+    },
+    {
+      "file": "Clothes01.zip",
+      "url": "https://opengameart.org/sites/default/files/Clothes01.zip",
+      "sha256": "0fb9440ff6986b045fd4726146fab88fcd4e7b964695115c2eba40529a19aec0",
+      "bytes": 272824,
+      "selected_license": "CC-BY-SA-3.0"
+    },
+    {
+      "file": "lpcfemalelight.png",
+      "url": "https://opengameart.org/sites/default/files/lpcfemalelight.png",
+      "sha256": "7ad67d78c3955b4f9d6088c17a514c394b1831d369e720e0c2861b3e4d16cfda",
+      "bytes": 76844,
+      "selected_license": "CC-BY-SA-3.0"
+    }
+  ]
+}

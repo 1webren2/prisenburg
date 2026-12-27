@@ -1,0 +1,180 @@
+{
+  "authority": "2026-11-19 用户认可书房对话逻辑改编建议并要求“修改吧”。仅修改2.0游戏改编，不修改原稿。",
+  "source_sha256": "04a122b877363bac9019d17cf93077147b2c8cd0f19829f31fb7b14218373575",
+  "originals": [
+    {
+      "source_paragraph": 183,
+      "speaker": "旁白",
+      "text": "你跟在海尔的身边走到书房前，深深的吸了一口气，敲了敲门。"
+    },
+    {
+      "source_paragraph": 184,
+      "speaker": "旁白",
+      "text": "门内传来奥布里请进的声音。"
+    },
+    {
+      "source_paragraph": 185,
+      "speaker": "西比拉",
+      "text": "沃大人，请问是有什么需要交代的事吗？"
+    },
+    {
+      "source_paragraph": 186,
+      "speaker": "奥布里",
+      "text": "西比拉小姐，你不必紧张，只是一件无关紧要的小事。"
+    },
+    {
+      "source_paragraph": 187,
+      "speaker": "旁白",
+      "text": "你显然没有丝毫放松的心思。"
+    },
+    {
+      "source_paragraph": 188,
+      "speaker": "奥布里",
+      "text": "我想请你记录下每天的生活，要是可以，连着府中的也一起。"
+    },
+    {
+      "source_paragraph": 189,
+      "speaker": "旁白",
+      "text": "你十分纠结地看着奥布里，最终还是点了点头。"
+    },
+    {
+      "source_paragraph": 190,
+      "speaker": "西比拉",
+      "text": "我明白了，大人，请问是要用什么记录呢？"
+    },
+    {
+      "source_paragraph": 191,
+      "speaker": "旁白",
+      "text": "奥布里将桌上的一本厚书递给你，说，记完之后，就可以将这书放在桌边，他是不会看的。"
+    },
+    {
+      "source_paragraph": 192,
+      "speaker": "旁白",
+      "text": "你应下了，退出去的时候把门轻轻带上。"
+    }
+  ],
+  "decision": "生活记录会交回奥布里桌边；取消不会阅读的承诺，不断言他实际是否阅读。与第一篇手记希望让沃大人知晓生活的表述衔接。",
+  "continuity_reference": {
+    "source_paragraph": 199,
+    "text": "听从沃大人的指示而写下这一篇日记，希望行文并不晦涩，也不难懂，能够让沃大人知晓我的生活。"
+  },
+  "entries": [
+    {
+      "id": "study_183",
+      "source_paragraph": 183,
+      "speaker": "旁白",
+      "text": "西比拉跟着海尔来到书房前，深吸了一口气，敲了敲门。",
+      "actions": [
+        {
+          "at": "书房前",
+          "event": "approach"
+        },
+        {
+          "at": "敲了敲门",
+          "event": "knock_study"
+        }
+      ]
+    },
+    {
+      "id": "study_184",
+      "source_paragraph": 184,
+      "speaker": "奥布里",
+      "text": "请进。",
+      "actions": [
+        {
+          "at": "请进",
+          "event": "enter_study"
+        }
+      ]
+    },
+    {
+      "id": "study_185",
+      "source_paragraph": 185,
+      "speaker": "西比拉",
+      "text": "沃大人，请问有什么吩咐？",
+      "actions": []
+    },
+    {
+      "id": "study_186",
+      "source_paragraph": 186,
+      "speaker": "奥布里",
+      "text": "不必紧张，西比拉小姐。有件小事想交代给你。",
+      "actions": []
+    },
+    {
+      "id": "study_187",
+      "source_paragraph": 187,
+      "speaker": "旁白",
+      "text": "西比拉仍有些紧张。",
+      "actions": []
+    },
+    {
+      "id": "study_188",
+      "source_paragraph": 188,
+      "speaker": "奥布里",
+      "text": "我想请你把每天的生活记下来。在府里见到的事，也可以一并写进去。",
+      "actions": []
+    },
+    {
+      "id": "study_189",
+      "source_paragraph": 189,
+      "speaker": "旁白",
+      "text": "西比拉犹豫片刻，点了点头。",
+      "actions": [
+        {
+          "at": "点了点头",
+          "event": "nod"
+        }
+      ]
+    },
+    {
+      "id": "study_190",
+      "source_paragraph": 190,
+      "speaker": "西比拉",
+      "text": "我明白了，大人。请问，这些记录要写在哪里？",
+      "actions": []
+    },
+    {
+      "id": "study_191",
+      "source_paragraph": 191,
+      "speaker": "旁白",
+      "text": "奥布里拿起桌上的厚书，递给西比拉。",
+      "actions": [
+        {
+          "at": "递给西比拉",
+          "event": "give_book"
+        }
+      ]
+    },
+    {
+      "id": "study_191_instruction",
+      "source_paragraph": 191,
+      "speaker": "奥布里",
+      "text": "就写在这本书里。写完以后，把它放回我的桌边。",
+      "actions": []
+    },
+    {
+      "id": "study_192_reply",
+      "source_paragraph": 192,
+      "speaker": "西比拉",
+      "text": "是，大人。",
+      "actions": []
+    },
+    {
+      "id": "study_192",
+      "source_paragraph": 192,
+      "speaker": "旁白",
+      "text": "西比拉带着厚书退出书房，轻轻带上了门。",
+      "actions": [
+        {
+          "at": "退出书房",
+          "event": "leave_study"
+        },
+        {
+          "at": "轻轻带上",
+          "event": "close_study"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "id": "opening_arrival",
+  "text_status": "author_script_with_authorized_narration_adaptation",
+  "source": "版本1.0/作者剧情稿/当前有效/普里森堡_第一二天剧情稿_第一夜日记后续衔接修正版.docx",
+  "source_sha256": "04a122b877363bac9019d17cf93077147b2c8cd0f19829f31fb7b14218373575",
+  "scope": "Confirmed paragraphs61-110, excluding five headings; no new dialogue.",
+  "lines": [
+    {
+      "id": "arrival_61",
+      "speaker": "旁白",
+      "text": "空气中飘来酒味、烟味、马粪味，还有混杂着烤面包的味道。",
+      "kind": "narration",
+      "section": "courtyard",
+      "source_paragraph": 61,
+      "read_seconds": 5.06,
+      "on_enter": "courtyard_walk"
+    },
+    {
+      "id": "arrival_62",
+      "speaker": "旁白",
+      "text": "布朗捂起鼻子，带你绕过宿舍。",
+      "kind": "narration",
+      "section": "courtyard",
+      "source_paragraph": 62,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_63",
+      "speaker": "布朗管家",
+      "text": "这些腌臜鬼！我一定要向奥布里大人建议禁止他们喝酒！",
+      "kind": "dialogue",
+      "section": "courtyard",
+      "source_paragraph": 63,
+      "read_seconds": 5.07
+    },
+    {
+      "id": "arrival_64",
+      "speaker": "西比拉",
+      "text": "伯爵大人不禁止仆人们喝酒吗？",
+      "kind": "dialogue",
+      "section": "courtyard",
+      "source_paragraph": 64,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_65",
+      "speaker": "布朗管家",
+      "text": "奥布里大人宽容得很，从来不管这些。",
+      "kind": "dialogue",
+      "section": "courtyard",
+      "source_paragraph": 65,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_66",
+      "speaker": "西比拉",
+      "text": "原来如此。",
+      "kind": "dialogue",
+      "section": "courtyard",
+      "source_paragraph": 66,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_67",
+      "speaker": "旁白",
+      "text": "像你是什么有名的大人物。当然，有名是确定的，但大人物却是错的。",
+      "kind": "narration",
+      "section": "courtyard",
+      "source_paragraph": 67,
+      "read_seconds": 5.63,
+      "on_enter": "maids_watch"
+    },
+    {
+      "id": "arrival_69",
+      "speaker": "旁白",
+      "text": "走进大厅，入眼是几条长桌。你跟着布朗走到大厅尽头，又看见一架高台。",
+      "kind": "narration",
+      "section": "hall",
+      "source_paragraph": 69,
+      "read_seconds": 6.21,
+      "on_enter": "hall_walk"
+    },
+    {
+      "id": "arrival_70",
+      "speaker": "旁白",
+      "text": "高台之上是一条长桌。长桌尽头，一位瘦削阴郁的男人坐在主座之上。",
+      "kind": "narration",
+      "section": "hall",
+      "source_paragraph": 70,
+      "read_seconds": 5.93
+    },
+    {
+      "id": "arrival_71",
+      "speaker": "旁白",
+      "text": "他右手第一位，是一个与他有几分相像的可爱女童，手撑在桌上晃荡脑袋，脚也一起晃。",
+      "kind": "narration",
+      "section": "hall",
+      "source_paragraph": 71,
+      "read_seconds": 7.07
+    },
+    {
+      "id": "arrival_72",
+      "speaker": "旁白",
+      "text": "男人穿着深色羊毛外衣，眼神深邃，看向你和布朗。",
+      "kind": "narration",
+      "section": "hall",
+      "source_paragraph": 72,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_73",
+      "speaker": "旁白",
+      "text": "你轻轻提起裙摆，左脚微微后撤，双膝微曲，身体向下沉，低下头颅。布朗微微曲身，左手放在胸前。",
+      "kind": "narration",
+      "section": "hall",
+      "source_paragraph": 73,
+      "read_seconds": 7.93,
+      "on_enter": "salute"
+    },
+    {
+      "id": "arrival_74",
+      "speaker": "西比拉",
+      "text": "伯爵大人。",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 74,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_75",
+      "speaker": "布朗管家",
+      "text": "奥布里大人。",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 75,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_77",
+      "speaker": "旁白",
+      "text": "奥布里点了点头。他右手戴着一颗镶嵌湛蓝色宝石的戒指，宝石上雕刻着一朵兰花的标记，你认得眼熟，那是沃家族的族徽。",
+      "kind": "narration",
+      "section": "hall",
+      "source_paragraph": 77,
+      "read_seconds": 9.36
+    },
+    {
+      "id": "arrival_78",
+      "speaker": "奥布里",
+      "text": "西比拉小姐不愧是克莱尔家的小姐，瞧瞧这得体规范的动作，很高兴能够与你再次见面。",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 78,
+      "read_seconds": 7.07
+    },
+    {
+      "id": "arrival_79",
+      "speaker": "旁白",
+      "text": "你提着裙摆的手微微颤抖，将头低得更深。",
+      "kind": "narration",
+      "section": "hall",
+      "source_paragraph": 79,
+      "read_seconds": 3.91
+    },
+    {
+      "id": "arrival_80",
+      "speaker": "西比拉",
+      "text": "伯爵大人，我也很高兴见到您。",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 80,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_81",
+      "speaker": "奥布里",
+      "text": "自从克莱尔家败落以后，我们就没有见过了。前个月有人告诉我，还有个克莱尔家的小姐一直在培养院呢。",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 81,
+      "read_seconds": 8.21
+    },
+    {
+      "id": "arrival_82",
+      "speaker": "旁白",
+      "text": "他侧身抱过右手边的女孩。",
+      "kind": "narration",
+      "section": "hall",
+      "source_paragraph": 82,
+      "read_seconds": 5,
+      "on_enter": "lift_child"
+    },
+    {
+      "id": "arrival_83",
+      "speaker": "奥布里",
+      "text": "没想到，居然会是你。我原以为你已经到了哪位公爵家里了。",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 83,
+      "read_seconds": 5.36
+    },
+    {
+      "id": "arrival_84",
+      "speaker": "西比拉",
+      "text": "伯爵大人，很抱歉，我无法欺骗您。姐妹们在克莱尔家沦落后就早早被买走了，唯独我一直没有人肯接纳。",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 84,
+      "read_seconds": 8.21
+    },
+    {
+      "id": "arrival_85",
+      "speaker": "奥布里",
+      "text": "难道就没有人将你买下过吗？",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 85,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_86",
+      "speaker": "西比拉",
+      "text": "有的。但都被女主人重新将我赶回了培养院。据夫人们说，我的头发是魔鬼的象征，放在府里，是亵渎的。",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 86,
+      "read_seconds": 8.21
+    },
+    {
+      "id": "arrival_87",
+      "speaker": "奥布里",
+      "text": "我倒觉得不是这个原因。",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 87,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_88",
+      "speaker": "旁白",
+      "text": "他脸上挂起一抹轻笑，却没有多说，低下头看了看怀里的女孩。",
+      "kind": "narration",
+      "section": "hall",
+      "source_paragraph": 88,
+      "read_seconds": 5.5
+    },
+    {
+      "id": "arrival_90",
+      "speaker": "奥布里",
+      "text": "西比拉小姐，这次买下你，除了作为女仆以外，还希望你能教导我的妹妹，伊莎贝尔，让她学习贵族的礼仪。",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 90,
+      "read_seconds": 8.36
+    },
+    {
+      "id": "arrival_91",
+      "speaker": "旁白",
+      "text": "他手指摩挲着伊莎贝尔的下巴，逗得女孩细细笑着。",
+      "kind": "narration",
+      "section": "hall",
+      "source_paragraph": 91,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_92",
+      "speaker": "旁白",
+      "text": "你攥紧了裙摆。",
+      "kind": "narration",
+      "section": "hall",
+      "source_paragraph": 92,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_93",
+      "speaker": "西比拉",
+      "text": "遵命，伯爵大人，我一定会好好教导伊莎贝尔小姐。",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 93,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_94",
+      "speaker": "奥布里",
+      "text": "按照克莱尔家的标准，不要因为她是我妹妹而松懈。",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 94,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_95",
+      "speaker": "旁白",
+      "text": "奥布里面容苍白，笑起来没有多少美感，反而凸显出一点悲凉。",
+      "kind": "narration",
+      "section": "hall",
+      "source_paragraph": 95,
+      "read_seconds": 5.5
+    },
+    {
+      "id": "arrival_96",
+      "speaker": "奥布里",
+      "text": "她今年七岁，我想应该让她学习一下礼仪了。",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 96,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_97",
+      "speaker": "西比拉",
+      "text": "是的大人，小姐们都是七岁开始的。",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 97,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_98",
+      "speaker": "旁白",
+      "text": "其实这是句假话。你从学习走路开始，就被教导贵族之间的礼仪了。",
+      "kind": "narration",
+      "section": "hall",
+      "source_paragraph": 98,
+      "read_seconds": 5.79
+    },
+    {
+      "id": "arrival_99",
+      "speaker": "奥布里",
+      "text": "嗯，那伊莎贝尔，你还不算晚呢。",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 99,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_100",
+      "speaker": "伊莎贝尔",
+      "text": "哥哥，我会努力的。",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 100,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_101",
+      "speaker": "奥布里",
+      "text": "好！",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 101,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_103",
+      "speaker": "旁白",
+      "text": "奥布里将伊莎贝尔放回原位，拍了拍她的头。",
+      "kind": "narration",
+      "section": "hall",
+      "source_paragraph": 103,
+      "read_seconds": 4.06,
+      "on_enter": "return_child"
+    },
+    {
+      "id": "arrival_104",
+      "speaker": "奥布里",
+      "text": "管家先生，请你将西比拉小姐安排到伊莎贝尔的房间隔壁住下，那里我已经让人打扫过了。",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 104,
+      "read_seconds": 7.21
+    },
+    {
+      "id": "arrival_105",
+      "speaker": "布朗管家",
+      "text": "遵命，奥布里大人。",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 105,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_106",
+      "speaker": "旁白",
+      "text": "布朗直起身。",
+      "kind": "narration",
+      "section": "hall",
+      "source_paragraph": 106,
+      "read_seconds": 2.4
+    },
+    {
+      "id": "arrival_107",
+      "speaker": "布朗管家",
+      "text": "西比拉小姐请随我来。",
+      "kind": "dialogue",
+      "section": "hall",
+      "source_paragraph": 107,
+      "read_seconds": 5
+    },
+    {
+      "id": "arrival_108",
+      "speaker": "旁白",
+      "text": "你点点头，跟着布朗走了。",
+      "kind": "narration",
+      "section": "hall",
+      "source_paragraph": 108,
+      "read_seconds": 5,
+      "on_enter": "leave_hall"
+    },
+    {
+      "id": "arrival_110",
+      "speaker": "旁白",
+      "text": "临走前，你看向大厅——主座背后高挂着画像，两边墙壁上的佩剑和铠甲，保养得很好。",
+      "kind": "narration",
+      "section": "hall",
+      "source_paragraph": 110,
+      "read_seconds": 6.77,
+      "on_enter": "portrait_look"
+    }
+  ],
+  "narration_adaptations": [
+    {
+      "scene": "opening_arrival",
+      "source_paragraph": 103,
+      "original": "奥布里将伊莎贝尔放回原位，拍了拍她的头，对布朗说道：",
+      "text": "奥布里将伊莎贝尔放回原位，拍了拍她的头。",
+      "reason": "保留动作与情绪，去除重复引语提示"
+    },
+    {
+      "scene": "opening_arrival",
+      "source_paragraph": 106,
+      "original": "布朗直起身向你说道：",
+      "text": "布朗直起身。",
+      "reason": "保留动作与情绪，去除重复引语提示"
+    }
+  ]
+}

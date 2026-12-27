@@ -1,0 +1,43 @@
+{
+	"anchor": [
+		32,
+		92
+	],
+	"columns": 5,
+	"correction_cell": [
+		2,
+		4
+	],
+	"correction_sha256": "40752101e400fca5a12eb7d1a433834f4e37a4117b8aa426b35e29cf59aaacd0",
+	"frame_size": [
+		64,
+		96
+	],
+	"idle_column": 2,
+	"idle_source": "res://assets/characters/haier/standing_child_v3.png",
+	"rows": [
+		"front",
+		"back",
+		"right",
+		"left"
+	],
+	"scale": 0.223728813559322,
+	"source_sha256": "f039ad1d5940ccb714a859a1260c0a128671a37ee976c34550b262f83ad506f4",
+	"status": "child_walk_v4_in_game_review",
+	"target_height": 66,
+	"x_cuts": [
+		0,
+		228,
+		458,
+		686,
+		916,
+		1145
+	],
+	"y_cuts": [
+		0,
+		338,
+		688,
+		1028,
+		1374
+	]
+}

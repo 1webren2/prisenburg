@@ -1,0 +1,109 @@
+{
+  "sheet": "res://assets/characters/study_actions_v1/interaction_sheet_v1.png",
+  "poses": {
+    "sibylla_rest": {
+      "region": [
+        100,
+        19,
+        237,
+        403
+      ],
+      "foot": [
+        121.75,
+        401
+      ],
+      "height": 87
+    },
+    "sibylla_raise": {
+      "region": [
+        545,
+        19,
+        240,
+        403
+      ],
+      "foot": [
+        120.75,
+        401
+      ],
+      "height": 87
+    },
+    "sibylla_knock": {
+      "region": [
+        988,
+        19,
+        246,
+        403
+      ],
+      "foot": [
+        120.75,
+        401
+      ],
+      "height": 87
+    },
+    "sibylla_latch": {
+      "region": [
+        1432,
+        19,
+        277,
+        403
+      ],
+      "foot": [
+        119.75,
+        401
+      ],
+      "height": 87
+    },
+    "aubrey_pick": {
+      "region": [
+        82,
+        478,
+        280,
+        389
+      ],
+      "foot": [
+        139.75,
+        387
+      ],
+      "height": 78
+    },
+    "aubrey_offer": {
+      "region": [
+        527,
+        478,
+        278,
+        389
+      ],
+      "foot": [
+        138.75,
+        387
+      ],
+      "height": 78
+    },
+    "sibylla_receive": {
+      "region": [
+        977,
+        464,
+        257,
+        402
+      ],
+      "foot": [
+        131.75,
+        400
+      ],
+      "height": 87
+    },
+    "sibylla_hold": {
+      "region": [
+        1432,
+        464,
+        234,
+        402
+      ],
+      "foot": [
+        119.75,
+        400
+      ],
+      "height": 87
+    }
+  }
+}

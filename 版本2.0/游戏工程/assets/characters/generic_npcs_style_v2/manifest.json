@@ -1,0 +1,274 @@
+[
+	{
+		"anchor": [
+			32,
+			92
+		],
+		"columns": 5,
+		"frame_size": [
+			64,
+			96
+		],
+		"id": "maid_dark",
+		"idle": "res://assets/characters/generic_npcs_style_v2/maid_dark_idle.png",
+		"license": "CC-BY-SA-3.0",
+		"name": "女佣·深裙",
+		"scale": 0.27681660899654,
+		"source_sha256": "692207a71e18adcc9e5c84296ca6ebc6585ec7b1bbde392c2cafc5ef928384ae",
+		"status": "style_revision_needs_visual_review",
+		"walk": "res://assets/characters/generic_npcs_style_v2/maid_dark_walk.png",
+		"x_cuts": [
+			0,
+			229,
+			459,
+			686,
+			917,
+			1145
+		],
+		"y_cuts": [
+			0,
+			357,
+			697,
+			1041,
+			1374
+		]
+	},
+	{
+		"anchor": [
+			32,
+			92
+		],
+		"columns": 5,
+		"frame_size": [
+			64,
+			96
+		],
+		"id": "gate_chain",
+		"idle": "res://assets/characters/generic_npcs_style_v2/gate_chain_idle.png",
+		"license": "CC-BY-SA-3.0",
+		"name": "门楼守卫",
+		"scale": 0.303030303030303,
+		"source_sha256": "f683c08e86564ec6be5875cbc36d8ffd58e0ee96d52e71d0239aedb07fc7ed3a",
+		"status": "style_revision_needs_visual_review",
+		"walk": "res://assets/characters/generic_npcs_style_v2/gate_chain_walk.png",
+		"x_cuts": [
+			0,
+			238,
+			465,
+			695,
+			922,
+			1145
+		],
+		"y_cuts": [
+			0,
+			364,
+			697,
+			1029,
+			1374
+		]
+	},
+	{
+		"anchor": [
+			32,
+			92
+		],
+		"columns": 5,
+		"frame_size": [
+			64,
+			96
+		],
+		"id": "maid_blue",
+		"idle": "res://assets/characters/generic_npcs_style_v2/maid_blue_idle.png",
+		"license": "CC-BY-SA-3.0",
+		"name": "女佣·蓝裙",
+		"scale": 0.283687943262411,
+		"source_sha256": "65fea8ea3b48c68a96ac2dafbd43c4f60c7d3f913d8ea33b2376a648a8d1e461",
+		"status": "style_revision_needs_visual_review",
+		"walk": "res://assets/characters/generic_npcs_style_v2/maid_blue_walk.png",
+		"x_cuts": [
+			0,
+			231,
+			459,
+			686,
+			911,
+			1145
+		],
+		"y_cuts": [
+			0,
+			361,
+			704,
+			1041,
+			1374
+		]
+	},
+	{
+		"anchor": [
+			32,
+			92
+		],
+		"columns": 5,
+		"frame_size": [
+			64,
+			96
+		],
+		"id": "kitchen_helper",
+		"idle": "res://assets/characters/generic_npcs_style_v2/kitchen_helper_idle.png",
+		"license": "CC-BY-SA-3.0",
+		"name": "厨房帮工",
+		"scale": 0.289855072463768,
+		"source_sha256": "8598891b3bcdba3d2469b1ef9f3bb32d857872f3940ce9ef5a9edfbf1ea7b625",
+		"status": "style_revision_needs_visual_review",
+		"walk": "res://assets/characters/generic_npcs_style_v2/kitchen_helper_walk.png",
+		"x_cuts": [
+			0,
+			229,
+			458,
+			687,
+			916,
+			1145
+		],
+		"y_cuts": [
+			0,
+			366,
+			707,
+			1045,
+			1374
+		]
+	},
+	{
+		"anchor": [
+			32,
+			92
+		],
+		"columns": 5,
+		"frame_size": [
+			64,
+			96
+		],
+		"id": "yard_servant",
+		"idle": "res://assets/characters/generic_npcs_style_v2/yard_servant_idle.png",
+		"license": "CC-BY-SA-3.0",
+		"name": "庭院勤务",
+		"scale": 0.299625468164794,
+		"source_sha256": "edce320afa4aa2f3c76d38351ffdca72a414bae5d926187bdb7a07c41d96ea0b",
+		"status": "style_revision_needs_visual_review",
+		"walk": "res://assets/characters/generic_npcs_style_v2/yard_servant_walk.png",
+		"x_cuts": [
+			0,
+			241,
+			466,
+			685,
+			908,
+			1145
+		],
+		"y_cuts": [
+			0,
+			361,
+			697,
+			1033,
+			1374
+		]
+	},
+	{
+		"anchor": [
+			32,
+			92
+		],
+		"columns": 5,
+		"frame_size": [
+			64,
+			96
+		],
+		"id": "mercenary_leather",
+		"idle": "res://assets/characters/generic_npcs_style_v2/mercenary_leather_idle.png",
+		"license": "CC-BY-SA-3.0",
+		"name": "皮甲佣兵",
+		"scale": 0.282685512367491,
+		"source_sha256": "3abfc820bbdd339792c66a719c819254e31600d97465579f4da2e00f7135272a",
+		"status": "style_revision_needs_visual_review",
+		"walk": "res://assets/characters/generic_npcs_style_v2/mercenary_leather_walk.png",
+		"x_cuts": [
+			0,
+			243,
+			464,
+			689,
+			904,
+			1145
+		],
+		"y_cuts": [
+			0,
+			369,
+			712,
+			1040,
+			1374
+		]
+	},
+	{
+		"anchor": [
+			32,
+			92
+		],
+		"columns": 5,
+		"frame_size": [
+			64,
+			96
+		],
+		"id": "pantry_worker",
+		"idle": "res://assets/characters/generic_npcs_style_v2/pantry_worker_idle.png",
+		"license": "CC-BY-SA-3.0",
+		"name": "食品库勤务",
+		"scale": 0.28673835125448,
+		"source_sha256": "5d68c5c3b1f2a3aa81d10b9ffd5ce408f33f6b9630d41a945d38d9121e743e28",
+		"status": "style_revision_needs_visual_review",
+		"walk": "res://assets/characters/generic_npcs_style_v2/pantry_worker_walk.png",
+		"x_cuts": [
+			0,
+			229,
+			459,
+			688,
+			916,
+			1145
+		],
+		"y_cuts": [
+			0,
+			365,
+			710,
+			1051,
+			1374
+		]
+	},
+	{
+		"anchor": [
+			32,
+			92
+		],
+		"columns": 5,
+		"frame_size": [
+			64,
+			96
+		],
+		"id": "robe_attendant",
+		"idle": "res://assets/characters/generic_npcs_style_v2/robe_attendant_idle.png",
+		"license": "CC-BY-SA-3.0",
+		"name": "长袍服装候选",
+		"scale": 0.337552742616034,
+		"source_sha256": "32ad2006bd6950e317f08d777c651974e6e2b60c63c75a9e3f93e7bf531e9617",
+		"status": "style_revision_needs_visual_review",
+		"walk": "res://assets/characters/generic_npcs_style_v2/robe_attendant_walk.png",
+		"x_cuts": [
+			0,
+			333,
+			581,
+			821,
+			1068,
+			1402
+		],
+		"y_cuts": [
+			0,
+			280,
+			559,
+			839,
+			1122
+		]
+	}
+]

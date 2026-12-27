@@ -1,0 +1,41 @@
+{
+	"anchor": [
+		32,
+		92
+	],
+	"frame_size": [
+		64,
+		96
+	],
+	"idle": 2,
+	"new_columns": [
+		1,
+		3
+	],
+	"order": [
+		0,
+		1,
+		2,
+		3,
+		4,
+		3,
+		2,
+		1
+	],
+	"original": "res://assets/characters/aubrey/model_v2.png",
+	"original_columns": [
+		0,
+		2,
+		4
+	],
+	"row_boundaries": [
+		0,
+		454,
+		880,
+		1312,
+		1774
+	],
+	"shared_scale": 0.244318181818182,
+	"source_sha256": "5c2fb7d949eb316e23002a2569604abea4d47ffda426c3c841de3e832bb69495",
+	"status": "five_unique_pose_trial"
+}

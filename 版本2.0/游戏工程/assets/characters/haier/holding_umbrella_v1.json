@@ -1,0 +1,11 @@
+{
+  "frame_size": [64, 96],
+  "anchor": [32, 92],
+  "visible_height": 66,
+  "hand_grip": [23, 60],
+  "view": "front",
+  "pose": "one_hand_umbrella_standing",
+  "source_record": "版本2.0/美术源文件/海尔/海尔_持伞站立_v1_生成记录.json",
+  "prepare_tool": "tools/prepare_haier_umbrella.gd",
+  "preserved_assets": ["standing_child_v3.png", "walk_child_v4.png"]
+}

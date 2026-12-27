@@ -38,6 +38,9 @@ const MAX_NUMBER = 1e6;       // 数值字段绝对值上限
 
 const ACT1_DIR = path.join(ROOT, 'act1');
 const ACT1_SAVE_FILE = path.join(ACT1_DIR, 'save.json');
+// 剧本入口跟着运行文本的归档位置走；之后各幕仍由 meta.continues 相对解析。
+const ACT1_STORY_FILE = path.join(ROOT, '03_游戏运行文本', '第一幕', '第一天', 'act1.json');
+const ACT1_STORY_LABEL = '03_游戏运行文本/第一幕/第一天/act1.json';
 
 /**
  * 存档是跨幕共用的（同一个页面、同一份 save.json），所以在第二幕存档时
@@ -69,7 +72,7 @@ function loadActs(entryPath) {
 
 const ACT1 = { loaded: false, nodeIds: new Set(), statLabels: new Set(), statRanges: {}, reason: '' };
 try {
-  const loaded = loadActs(path.join(ACT1_DIR, 'story.json'));
+  const loaded = loadActs(ACT1_STORY_FILE);
   ACT1.nodeIds = loaded.nodeIds;
   ACT1.statLabels = loaded.statLabels;
   ACT1.statRanges = loaded.statRanges;
@@ -98,15 +101,21 @@ const BLOCKED_PATHS = new Set([
 ]);
 
 // 小说原文不是游戏资源，不该能被直接下载
-// 小说原文不是游戏资源，一律挡住直链下载。store/ 是第四～十一章的原文
+// 小说原文不是游戏资源，一律挡住直链下载。公用资源/文本资源/用户原文/小说原著/ 是第四～十一章的原文
 // （狩猎篇的取材来源），行数和前三幕一样，漏一个就等于把整本小说挂出去。
 const BLOCKED_PREFIXES = [
+  // 公用原文与两个版本的文档归档均不对外提供下载；旧前缀继续保留。
+  '/公用资源', '/版本1.0', '/版本2.0',
   '/node_modules', '/.',
   '/act1/source', '/act2/source', '/act3/source',
   '/store',
   // 文稿归了类之后又多了几个能下到原文的地方：作者资料包里就带着第六～九章的
   // 原著副本，废件里的首轮修改指令.zip 也是同一批。一并挡住。
   '/游戏实际运行稿', '/游戏小说原稿', '/废件',
+  // 第四轮目录重构后的文稿区：用户原文、作者剧情稿、历史资料都不该被直链下载。
+  // 旧的三个前缀先留着，等确认没有旧链接再删。运行文本 03_ 与程序 04_ 不挡，
+  // 页面要照常 fetch 它们。
+  '/01_用户原文', '/02_作者剧情稿', '/99_历史资料',
 ];
 
 app.use((req, res, next) => {
@@ -295,7 +304,7 @@ function checkIdList(value, field) {
 /** 把请求体整理成规范的第一幕存档；返回 { save } 或 { error, status } */
 function normalizeAct1Save(payload) {
   if (!ACT1.loaded) {
-    return { error: `服务器没载入 act1/story.json（${ACT1.reason}）`, status: 503 };
+    return { error: `服务器没载入 ${ACT1_STORY_LABEL}（${ACT1.reason}）`, status: 503 };
   }
   if (!payload || typeof payload !== 'object' || Array.isArray(payload)) {
     return { error: '请求体必须是一个 JSON 对象' };
@@ -305,7 +314,7 @@ function normalizeAct1Save(payload) {
   const nodeId = String(payload.nodeId ?? '').trim();
   if (!nodeId) return { error: 'nodeId 必填' };
   if (!ACT1.nodeIds.has(nodeId)) {
-    return { error: `nodeId「${nodeId}」不在 act1/story.json 里，存档被拒绝` };
+    return { error: `nodeId「${nodeId}」不在 ${ACT1_STORY_LABEL} 的剧本节点表里，存档被拒绝` };
   }
 
   // ---- 隐藏数值 ----

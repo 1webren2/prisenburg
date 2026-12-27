@@ -1,0 +1,28 @@
+{
+	"body_columns": [
+		0,
+		0,
+		2,
+		4,
+		4,
+		2
+	],
+	"body_scale": 1,
+	"body_source": "walk_everyday_v7.png",
+	"foot_region": [
+		20,
+		86,
+		24,
+		6
+	],
+	"head_registration": "integer translation only",
+	"order": [
+		0,
+		1,
+		2,
+		3,
+		4,
+		5
+	],
+	"source_foot_patch_sha256": "1c796733a831f2d9c872b592fe75b7c0b50040c01f1373ea2078743426613a88"
+}

@@ -262,7 +262,7 @@ function main(argv) {
   /* eslint-enable global-require */
 
   const args = parseArgs(argv);
-  const storyPath = args.story || path.join(__dirname, 'story.json');
+  const storyPath = args.story || path.join(__dirname, '..', '03_游戏运行文本', '第一幕', '第一天', 'act1.json');
 
   let stories;
   try {

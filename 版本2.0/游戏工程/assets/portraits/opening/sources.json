@@ -1,0 +1,32 @@
+[
+  {
+    "file": "sibylla_cutout.png",
+    "source": "C:\\Users\\shi\\Desktop\\普利森堡\\西比拉常服（删除背景）.png",
+    "sha256": "a4f9b3743a6903877d84f077b48a444b6c9dddf10967b012996436726496f845",
+    "note": "User-provided background-removed original; bytes unchanged"
+  },
+  {
+    "file": "brown_cutout.png",
+    "source": "C:\\Users\\shi\\Desktop\\普利森堡\\brown（删除背景）.png",
+    "sha256": "8d91d74ae0a23a7c513214fbc106bb8f930a37b43d936d28881a8b77e5ab74eb",
+    "note": "User-provided background-removed original; bytes unchanged"
+  },
+  {
+    "file": "haier_cutout.png",
+    "source": "C:/Users/shi/Desktop/普利森堡/海尔（删除背景）.png",
+    "sha256": "7a9dd11ed18272597aafbe4d67bfc44afdebadf7b3ed977a1c524c1f3e502797",
+    "note": "User-provided background-removed original; bytes unchanged"
+  },
+  {
+    "file": "aubrey_cutout.png",
+    "source": "C:/Users/shi/Desktop/普利森堡/奥布里（删除背景）.png",
+    "sha256": "534688d3368265bbd9dc7526c850503a6b0fc95bebc417ebe38c86f6dce9c022",
+    "note": "User-provided background-removed original; bytes unchanged"
+  },
+  {
+    "file": "isabelle_cutout.png",
+    "source": "C:/Users/shi/Desktop/普利森堡/伊莎贝尔（版本二）(删除背景).png",
+    "sha256": "821bb8665d4011287766924230775392656543f70447eecc8213f2f9f31ee236",
+    "note": "User-provided background-removed original; bytes unchanged"
+  }
+]

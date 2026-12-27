@@ -1,0 +1,323 @@
+[
+  {
+    "date": "2026-12-20",
+    "title": "统一二、三楼走廊和洗衣房的视角",
+    "groups": [],
+    "phases": ["escort3", "escort2", "home_record", "lead_child", "lunch_down", "lunch_pickup", "lunch_outside"],
+    "text": "沿用大厅的正向俯视角度，二楼书房外铺石板，三楼起居区铺木地板。重绘两层的楼梯、拱门和窗灯，保留原有通行路线。",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {"id":"corridor2","text":"书房外石廊，西侧上三楼，东侧下一楼。"},
+      {"id":"corridor3","text":"教室及卧室外的木廊，西侧下二楼。"},
+      {"id":"laundry_room","text":"洗衣房与大厅共用正向视角。"}
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "title": "微调一楼大厅的纵深",
+    "groups": [],
+    "phases": ["lunch_pickup", "lunch_outside", "lunch_done"],
+    "text": "略微拉开地面的前后距离，保持主位高台、台阶和餐桌横边水平。",
+    "added": [],
+    "removed": [],
+    "changed": [{"id":"lunch_hall","text":"调整大厅正向俯视的纵深，保留原有站位和碰撞范围。"}]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "一楼大厅的东墙、餐桌和取餐位置",
+    "groups": [],
+    "phases": ["lunch_pickup", "lunch_outside", "lunch_done"],
+    "text": "调整东墙和长凳之间的通道，花盆移至高台。按座位摆放餐具，午餐托盘随桌面投影，取餐位置与海尔的站位同步移动。",
+    "added": [],
+    "removed": [],
+    "changed": [{"id":"lunch_hall","text":"调整通道、餐具、家具和取餐交互。"}]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "按洗衣工序重排洗衣房",
+    "groups": [],
+    "phases": ["lunch_pickup", "lunch_outside", "lunch_done"],
+    "text": "后部安排洗涤桶、漂洗桶和带盖水桶，侧边放待洗布篮和叠衣台。两名女仆分开操作，中央留出搬运布草的走道。",
+    "added": [],
+    "removed": [],
+    "changed": [{"id":"laundry_room","text":"更换洗衣道具和布草陈设，重设工作站及碰撞。"}]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "东楼梯后移并扩宽洗衣房",
+    "groups": [],
+    "phases": ["lunch_pickup", "lunch_outside", "lunch_done"],
+    "text": "东楼梯后移并贴到东侧外墙，梯脚与洗衣房门共用平台。洗衣房向东扩宽，备水、盆边洗涤、叠衣和布柜各有自己的位置。",
+    "added": [],
+    "removed": [],
+    "changed": [{"id":"map/hall_stairs","text":"新楼梯加高，拱门后可见继续上行的石阶。"}]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "东楼梯与洗衣房用实体墙分隔",
+    "groups": [],
+    "phases": ["lunch_pickup", "lunch_outside", "lunch_done"],
+    "text": "楼梯西侧是有厚度的石墙。洗衣房从勤务廊进出，走到门槛才切换地图。室内原有的洗衣作业和午间任务继续保留。",
+    "added": [{"id":"laundry_room","text":"独立洗衣房地图，从勤务廊南侧门槛进出，可在室内存档。"}],
+    "removed": [],
+    "changed": [{"id":"lunch_pickup","text":"撤下洗衣房的渐隐遮罩，外侧只显示实体隔墙、门和室顶。"}]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "制作一楼大厅",
+    "groups": [],
+    "phases": ["lunch_down", "lunch_pickup", "lunch_outside", "lunch_return"],
+    "text": "首日觐见和午间走动共用斜俯视大厅。重做石墙、台阶、长桌、挂毯和南主门。东楼梯下到平台后绕过短墙，洗衣房从勤务廊进入。新增地图直达检查入口。",
+    "added": [
+      {"id":"map/hall_stairs","text":"调试台可直接进入一楼东楼梯平台，检查洗衣房和大厅侧门的衔接。"}
+    ],
+    "removed": [],
+    "changed": [
+      {"id":"opening_arrival","text":"开场觐见切入同一版大厅，并用较宽的镜头保留领主高台与来客的站位。"},
+      {"id":"lunch_pickup","text":"实走镜头跟随西比拉，转过楼梯平台的短墙后可见洗衣房门口。"}
+    ],
+    "references": [
+      {"url":"https://blizzard.gamespress.com/Diablo-IV-Season-of-Blood-Press-Kit-86542","application":"参考斜俯视下的台阶、墙体厚度与近景裁切。"},
+      {"url":"https://www.supergiantgames.com/games/hades/","application":"参考实机在深色石材中用暖光和织物标识行动路线的做法。"}
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "title": "柔化一楼大厅的墙后遮挡",
+    "groups": [],
+    "phases": ["lunch_down", "lunch_pickup", "lunch_outside", "lunch_return"],
+    "text": "在墙沿添加有石面纹理的软边，门口留暖灰余光。经过门洞时遮挡平滑显隐，楼梯初见与读档仍直接遮住隔墙后的人物与物件。",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {"id":"lunch_down","text":"柔化东侧楼梯旁大厅和洗衣房的遮挡边缘。"},
+      {"id":"lunch_pickup","text":"靠近洗衣房门口、进出大厅时平滑显示或遮住房间细节。"}
+    ],
+    "references": [
+      {"url":"https://www.gamepressure.com/hades/house-of/z0ec5c","application":"参考冥府大厅暗部与暖色门口的层次。"},
+      {"url":"https://projectzomboid.com/blog/features-overview-build-42-20/","application":"参考室内实机画面和门窗边缘透光。"}
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "补做楼梯视野和洗衣房动作",
+    "groups": [],
+    "phases": ["lunch_down", "lunch_pickup", "lunch_outside", "lunch_return"],
+    "text": "东侧楼梯在梯脚转入侧廊，洗衣房入口与大厅入口错开。大厅跟随西比拉的位置显露场景，人物缩至原来的 95%，按脚底锚定。",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {"id":"lunch_down","text":"下楼和楼梯口读档时，大厅、洗衣房分别由墙体遮挡。"},
+      {"id":"lunch_pickup","text":"穿过侧廊门洞进入大厅后可以找海尔取餐。靠近洗衣房门口可以看到两位女仆在同一个桶边搓洗与拧水，原对白继续从侧廊方向传来。"}
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "调整大厅游玩镜头与建筑纵深",
+    "groups": ["庭院与大厅"],
+    "phases": ["lunch_down", "lunch_pickup", "lunch_outside", "lunch_return"],
+    "text": "午间大厅镜头随西比拉平滑移动，入场和读档直接对准当前位置。加深隔墙和家具的立面，楼梯踏面与角色脚底使用同一套高差。",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {"id":"lunch_down","text":"下楼镜头对准东侧楼梯，脚底随台阶高度下降。"},
+      {"id":"lunch_pickup","text":"镜头跟进大厅，长桌由桌面、前沿、桌腿和接地阴影交代厚度。"}
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "按草图重排一楼大厅",
+    "groups": ["庭院与大厅"],
+    "phases": ["lunch_down", "lunch_pickup", "lunch_outside", "lunch_return", "lunch_done"],
+    "text": "初次觐见和次日午餐共用平面。两张纵向长桌分列中轴两侧，桌尾给横向门厅让位。东侧楼梯与洗衣房接到侧廊，南主门连接外庭院。",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {"id":"lunch_down","text":"从二楼东侧下行楼梯走到一楼东侧平台，再经侧廊进大厅。"},
+      {"id":"lunch_pickup","text":"海尔在东边长桌的桌尾等候，女仆在洗衣房里交谈。"},
+      {"id":"lunch_outside","text":"带海尔从南主门去外院。"},
+      {"id":"lunch_return","text":"从外院同一扇主门回大厅。旧大厅存档会落在新布局对应的任务站位。"}
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "重做午间大厅、外院路线与落座",
+    "groups": [],
+    "phases": ["lunch_down", "lunch_pickup", "lunch_outside", "lunch_meal", "lunch_return", "lunch_done"],
+    "text": "沿用觐见大厅的主要陈设，将楼梯、洗衣房入口和外院门接到大厅低端。参照常服绘画风格重绘女仆服立绘。",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {"id":"lunch_down","text":"进入一楼后可见西比拉走完楼梯，到低处平台交还控制。"},
+      {"id":"lunch_outside","text":"移除高台附近的旧门。去外院需经过低端勤务区，穿过有石门框和门槛的矮木门。洗衣房入口独立。"},
+      {"id":"lunch_meal","text":"取消预摆餐盘和旧悬空坐姿。两人走到树荫下，按站稳、曲膝、落座的关键姿势坐在地上，随后才摆食物。"},
+      {"id":"lunch_return","text":"起身后收走餐盘，原路返回大厅。"}
+    ],
+    "references": [
+      {"url":"https://neverncastle.wales/the-great-hall/","application":"采用大厅低端连接勤务区和外部的布局。"},
+      {"url":"https://www.english-heritage.org.uk/medievalhousehold","application":"区分领主席位端和服务端。"},
+      {"url":"https://www.animationmentor.com/blog/tutorial-animate-characters-sitting-down/","application":"按重心转移设置压低、落地和坐稳的关键姿势。"}
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "接入第二天午间剧情",
+    "groups": [],
+    "phases": ["class_pack", "morning_done", "lunch_change", "lunch_down", "lunch_pickup", "lunch_outside", "lunch_meal", "lunch_return", "lunch_done"],
+    "entries": ["block/finished/0", "block/finished/1"],
+    "text": "按第三章的西比拉视角推进。午饭后返回大厅为本次制作终点。",
+    "added": [
+      {"id": "lunch_change", "text": "离开教室，回三楼卧室换女仆服。"},
+      {"id": "lunch_down", "text": "由三楼下到二楼，再走二楼另一端的楼梯到一楼大厅。"},
+      {"id": "lunch_pickup", "text": "到餐桌旁找海尔，收起她留的黑面包和燕麦粥，听见洗衣房的议论。"},
+      {"id": "lunch_outside", "text": "海尔跟随西比拉从大厅侧门去外院。"},
+      {"id": "lunch_meal", "text": "树荫下落座、分食，谈到伊莎贝尔送的小熊玩偶及保管办法。"},
+      {"id": "lunch_return", "text": "用餐后起身，与海尔一起返回大厅。"},
+      {"id": "lunch_done", "text": "返回大厅后的可存档节点。"}
+    ],
+    "removed": [],
+    "changed": [
+      {"id": "morning_done", "text": "旧版的终点改为离开教室、回房换装的起点。原节点编号保留，旧存档可继续。"},
+      {"id": "block/finished/1", "text": "移除「用餐与后续生活事件尚未接入」的占位说明，换为回房换女仆服、下楼用餐的任务提示。"}
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "title": "补齐拒学前与复课的过渡",
+    "groups": [],
+    "phases": ["prepare", "class_start", "class_react", "class_return", "class_continue", "class_pack"],
+    "entries": ["block/class_intervention/1", "block/lesson_end/0", "block/lesson_end/1", "block/lesson_end/2", "block/finished/0"],
+    "text": "课桌和椅子转向木板。伊莎贝尔从门口走到座位，回座时遇到玩家挡路会绕行。",
+    "added": [
+      {"id": "lesson/recall", "text": "蜡版写完后复习称呼，按前夜备课选择改变提问。"},
+      {"id": "lesson/mixes_titles", "text": "伊莎贝尔混淆称呼。"},
+      {"id": "lesson/asks_to_rest", "text": "伊莎贝尔坐不住，问能否起来一会儿。"},
+      {"id": "lesson/stay_seated", "text": "西比拉要求她坐好，继续追问当着客人的面该怎样称呼哥哥。"},
+      {"id": "lesson/insists_brother", "text": "伊莎贝尔仍坚持叫「哥哥」。"},
+      {"id": "lesson/corrects_again", "text": "西比拉要求再答一遍，伊莎贝尔转头望向门口。"}
+    ],
+    "removed": [],
+    "changed": [
+      {"id": "class_react", "text": "改由课堂复习、请求休息和纠正称呼引出拒学，争执中统一用「克莱尔老师」。"},
+      {"id": "class_continue", "text": "奥布里离场后先让伊莎贝尔歇一歇，再翻开教典，引出创世话题。"},
+      {"id": "class_pack", "text": "先收课桌上的书，再到左侧小桌收蜡版。"}
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "groups": ["最新修改直达"],
+    "phases": ["prepare", "class_start", "class_react"],
+    "text": "重做课堂开场：按作者修订稿教称呼、问安与见客。西比拉在木板旁授课，伊莎贝尔坐着问答，写满蜡版后起身拒学。前夜备课影响蜡版上的顺序和写法。"
+  },
+  {
+    "date": "2026-11-29",
+    "groups": ["最新修改直达"],
+    "phases": ["help_child", "class_start"],
+    "text": "换衣抱怨先于整理动作，西比拉扶伊莎贝尔从床沿落地，牵她直接到镜前，梳头对白与动作同场。礼节课在讲桌侧边示范，伊莎贝尔先坐着看，轮到她才起身。坐姿看门只改视线，头发、肩线、衣领和椅子使用同一张完整坐姿。"
+  },
+  {
+    "date": "2026-11-29",
+    "groups": ["最新修改直达"],
+    "phases": ["escort3", "return_book", "help_child", "class_start"],
+    "text": "晨课开场先绕到讲桌前，清出伊莎贝尔的离座路线。点击书房门会绕开盆栽接近门槛，遇阻时恢复操作。海尔在楼梯旁汇合，玩家踏上楼梯即可换层。帮助伊莎贝尔期间回卧室也可正常存取进度。"
+  },
+  {
+    "date": "2026-11-28",
+    "groups": ["最新修改直达"],
+    "phases": ["prepare", "sleep", "help_child", "class_start", "class_pack"],
+    "text": "修正床角行动卡死和晚间行李提示。备课先走到桌边再落座，取水、浇花、写蜡版和收课都在场景内演出。分步礼节改为先示范再跟练，床边牵手、入睡和换裙补上中间动作。"
+  },
+  {
+    "date": "2026-11-27",
+    "groups": ["最新修改直达"],
+    "phases": ["sleep", "help_child", "wake"],
+    "text": "重画床边整理、穿衣扣襻与梳头的袖口和手部姿势。移除衣柜门上的收纳色条。调整梳妆台前的两人站位，教师服使用独立的前后六帧步态。"
+  },
+  {
+    "date": "2026-11-27",
+    "groups": ["最新修改直达"],
+    "phases": ["record", "return_book", "sleep", "help_child", "class_start"],
+    "text": "修复鼠标拾取与归还厚本；交互和碰撞共同读取家具当前变换，点击可自动走到可达桌边。写完后厚本留在桌上，收进背包后才可归还；兼容旧存档。卧室改用木凳，靠近书桌，窗下阅读桌与镜前梳妆台分开。睡前清理行李并保存收纳状态。穿裙、双臂整理、持梳梳发和屈膝行礼采用独立像素关键姿势，移除整块旋转和直线手臂。",
+    "references": [
+      {"url": "https://docs.godotengine.org/en/stable/classes/class_collisionobject2d.html", "application": "鼠标点击轮廓与地面碰撞轮廓分开；坐标由家具实时变换得到。"},
+      {"url": "https://docs.godotengine.org/en/stable/tutorials/2d/2d_sprite_animation.html", "application": "按离散姿势帧安排准备、动作、停顿、复原；不对整个人物做缩放动画。"},
+      {"url": "https://www.vam.ac.uk/blog/museum-life/where-to-put-your-lowly-medieval-bottom", "application": "普通卧室座具选简洁木凳；不采用身份意味很强的宝座或现代侧面椅。"},
+      {"url": "https://www.english-heritage.org.uk/visit/places/goodrich-castle/history-and-stories/life-medieval-household/", "application": "参考居住空间的窗边、洗漱设施与房间功能关系；本作具体家具坐标仍按小说和可通行性设计。"}
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "groups": [
+      "最新修改直达"
+    ],
+    "phases": [
+      "record",
+      "sleep",
+      "help_child",
+      "lead_child",
+      "escort2"
+    ],
+    "text": "敲门保留走廊；走入楼梯自动换层；整页手记与坐姿书写；窗边书桌；等屏幕速度；被下躺卧；穿裙、镜前梳发与室内跟随；分层行礼姿势。"
+  },
+  {
+    "date": "2026-11-25",
+    "groups": [
+      "最新修改直达"
+    ],
+    "phases": [
+      "prepare",
+      "sleep",
+      "class_start"
+    ],
+    "text": "前夜选择课程顺序与练习方式，次日按方案演出；旧存档兼容。"
+  },
+  {
+    "date": "2026-11-25",
+    "groups": [
+      "最新修改直达",
+      "任务对白与晨课"
+    ],
+    "phases": [
+      "class_start",
+      "class_try",
+      "class_continue"
+    ],
+    "text": "礼节采用站立示范与实践；教义采用桌边讲解、跟读或复述；收尾坐姿复习后再拒学。"
+  },
+  {
+    "date": "2026-11-25",
+    "groups": [
+      "任务对白与晨课"
+    ],
+    "phases": [
+      "class_react",
+      "class_continue",
+      "class_pack"
+    ],
+    "text": "关键入场等待动作完成；海尔在门外敲门通知，伊莎贝尔走到门边后开门。"
+  },
+  {
+    "date": "2026-11-24",
+    "groups": [
+      "海尔送衣",
+      "首次书房交谈"
+    ],
+    "phases": [
+      "knock",
+      "help_child",
+      "return_book"
+    ],
+    "text": "保留玩家实际敲门位置；送衣交谈与牵手走到床边；归还厚本先敲门等待；物品收纳，不悬浮携带。"
+  },
+  {
+    "date": "2026-11-25",
+    "groups": [],
+    "phases": [
+      "escort3",
+      "escort2",
+      "home_record"
+    ],
+    "text": "海尔独立带路并在楼梯和门边等待；楼梯及书房退出先渐暗，再切换与渐亮。"
+  }
+]

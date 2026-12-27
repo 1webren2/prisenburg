@@ -1,0 +1,890 @@
+{
+  "authority": "2026-11-21 用户要求按其原文改写后明确要求进行修改。只适用于2.0运行改编；原稿与1.0保持不变。",
+  "basis": "上一轮完整待审改编稿，经用户要求接入。对白保留原语气，旁白统一西比拉视角，动作描写压缩，书房恢复原稿措辞。",
+  "entries": [
+    {
+      "scene": "opening_carriage",
+      "id": "carriage_narration_01",
+      "before": {
+        "id": "carriage_narration_01",
+        "speaker": "旁白",
+        "text": "蒙克特常常阴雨连绵，在普里森堡里则更为明显，即使是正午，潮湿的泥泞还是将马腿死死缠住，让马车只能缓慢挪动。",
+        "kind": "narration",
+        "section": "road",
+        "source_paragraph": 5,
+        "post_pause": 1.8,
+        "read_seconds": 9.37,
+        "travel_to": 147.3
+      },
+      "after": {
+        "id": "carriage_narration_01",
+        "speaker": "旁白",
+        "text": "蒙克特常常阴雨连绵，在普里森堡里则更为明显。即使是正午，潮湿的泥泞还是将马腿死死缠住，让马车只能缓慢挪动。",
+        "kind": "narration",
+        "section": "road",
+        "source_paragraph": 5,
+        "post_pause": 1.8,
+        "read_seconds": 8.77,
+        "travel_to": 147.3
+      }
+    },
+    {
+      "scene": "opening_carriage",
+      "id": "carriage_narration_05",
+      "before": {
+        "id": "carriage_narration_05",
+        "speaker": "旁白",
+        "text": "布朗管家的声音刺进你的耳朵，你抬起头，有些疲惫又无奈的望向他。",
+        "kind": "narration",
+        "section": "road",
+        "source_paragraph": 11,
+        "post_pause": 1.8,
+        "read_seconds": 6.23,
+        "travel_to": 695.0
+      },
+      "after": {
+        "id": "carriage_narration_05",
+        "speaker": "旁白",
+        "text": "布朗管家的声音刺进你的耳朵。你抬起头，有些疲惫又无奈地望向他。",
+        "kind": "narration",
+        "section": "road",
+        "source_paragraph": 11,
+        "post_pause": 1.8,
+        "read_seconds": 5.63,
+        "travel_to": 695.0
+      }
+    },
+    {
+      "scene": "opening_gate",
+      "id": "gate_29",
+      "before": {
+        "id": "gate_29",
+        "speaker": "旁白",
+        "text": "眼前这位小巧地女仆抬起眼睛偷偷看你。",
+        "kind": "narration",
+        "section": "gate",
+        "source_paragraph": 29,
+        "read_seconds": 5
+      },
+      "after": {
+        "id": "gate_29",
+        "speaker": "旁白",
+        "text": "眼前这位小巧的女仆抬起眼睛偷偷看你。",
+        "kind": "narration",
+        "section": "gate",
+        "source_paragraph": 29,
+        "read_seconds": 3.77
+      }
+    },
+    {
+      "scene": "opening_gate",
+      "id": "gate_51",
+      "before": {
+        "id": "gate_51",
+        "speaker": "旁白",
+        "text": "布郎管家冷哼一声，抢着在小女仆之前回答了你的问题。",
+        "kind": "narration",
+        "section": "haier",
+        "source_paragraph": 51,
+        "read_seconds": 5.07
+      },
+      "after": {
+        "id": "gate_51",
+        "speaker": "旁白",
+        "text": "布朗管家冷哼一声，抢着在小女仆之前回答了你的问题。",
+        "kind": "narration",
+        "section": "haier",
+        "source_paragraph": 51,
+        "read_seconds": 4.77
+      }
+    },
+    {
+      "scene": "opening_gate",
+      "id": "gate_57",
+      "before": {
+        "id": "gate_57",
+        "speaker": "旁白",
+        "text": "布朗看了看你，又看了看海尔，蛮横的骂了几句，总算是没有继续计较。",
+        "kind": "narration",
+        "section": "haier",
+        "source_paragraph": 57,
+        "read_seconds": 6.07
+      },
+      "after": {
+        "id": "gate_57",
+        "speaker": "旁白",
+        "text": "布朗看了看你，又看了看海尔，蛮横地骂了几句，总算没有继续计较。",
+        "kind": "narration",
+        "section": "haier",
+        "source_paragraph": 57,
+        "read_seconds": 5.63
+      }
+    },
+    {
+      "scene": "opening_arrival",
+      "id": "arrival_61",
+      "before": {
+        "id": "arrival_61",
+        "speaker": "旁白",
+        "text": "穿过外门，走进外庭院。途中经过一间门半掩着的宿舍，空气中飘来酒味、烟味、马粪味，还有混杂着烤面包的味道。",
+        "kind": "narration",
+        "section": "courtyard",
+        "source_paragraph": 61,
+        "read_seconds": 8.93,
+        "on_enter": "courtyard_walk"
+      },
+      "after": {
+        "id": "arrival_61",
+        "speaker": "旁白",
+        "text": "空气中飘来酒味、烟味、马粪味，还有混杂着烤面包的味道。",
+        "kind": "narration",
+        "section": "courtyard",
+        "source_paragraph": 61,
+        "read_seconds": 5.06,
+        "on_enter": "courtyard_walk"
+      }
+    },
+    {
+      "scene": "opening_arrival",
+      "id": "arrival_67",
+      "before": {
+        "id": "arrival_67",
+        "speaker": "旁白",
+        "text": "你注意到，路过的女仆总会停下来好奇地张望。像你是什么有名的大人物，当然，有名是确定的，但大人物却是错的。",
+        "kind": "narration",
+        "section": "courtyard",
+        "source_paragraph": 67,
+        "read_seconds": 8.93,
+        "on_enter": "maids_watch"
+      },
+      "after": {
+        "id": "arrival_67",
+        "speaker": "旁白",
+        "text": "像你是什么有名的大人物。当然，有名是确定的，但大人物却是错的。",
+        "kind": "narration",
+        "section": "courtyard",
+        "source_paragraph": 67,
+        "read_seconds": 5.63,
+        "on_enter": "maids_watch"
+      }
+    },
+    {
+      "scene": "opening_arrival",
+      "id": "arrival_79",
+      "before": {
+        "id": "arrival_79",
+        "speaker": "旁白",
+        "text": "你提着裙摆的手微微颤抖。你将头低得更深。",
+        "kind": "narration",
+        "section": "hall",
+        "source_paragraph": 79,
+        "read_seconds": 5
+      },
+      "after": {
+        "id": "arrival_79",
+        "speaker": "旁白",
+        "text": "你提着裙摆的手微微颤抖，将头低得更深。",
+        "kind": "narration",
+        "section": "hall",
+        "source_paragraph": 79,
+        "read_seconds": 3.91
+      }
+    },
+    {
+      "scene": "opening_arrival",
+      "id": "arrival_110",
+      "before": {
+        "id": "arrival_110",
+        "speaker": "旁白",
+        "text": "临走前，你看向大厅——主座背后，高高挂着一副画像，是沃家族最初被册封为伯爵的拉纳克·德·沃。两边的墙壁上挂着这位伯爵曾经的佩剑和铠甲，保养得很好。",
+        "kind": "narration",
+        "section": "hall",
+        "source_paragraph": 110,
+        "read_seconds": 11.93,
+        "on_enter": "portrait_look"
+      },
+      "after": {
+        "id": "arrival_110",
+        "speaker": "旁白",
+        "text": "临走前，你看向大厅——主座背后高挂着画像，两边墙壁上的佩剑和铠甲，保养得很好。",
+        "kind": "narration",
+        "section": "hall",
+        "source_paragraph": 110,
+        "read_seconds": 6.77,
+        "on_enter": "portrait_look"
+      }
+    },
+    {
+      "scene": "opening_bedroom",
+      "id": "bedroom_112",
+      "before": {
+        "id": "bedroom_112",
+        "speaker": "旁白",
+        "text": "西比拉坐在木床上，双手紧紧地抱住自己带来的一些行李，打量着这个房间，很狭窄，但是这里的待遇，比西比拉这半年间待过的任何一位伯爵公爵家都要好上很多，至少，不再是女仆们挤在一起的隔间。",
+        "kind": "narration",
+        "source_paragraph": 112,
+        "read_seconds": 14.36
+      },
+      "after": {
+        "id": "bedroom_112",
+        "speaker": "旁白",
+        "text": "房间很狭窄，但是这里的待遇，比你这半年间待过的任何一位伯爵公爵家都要好上很多。至少，不再是女仆们挤在一起的隔间。",
+        "kind": "narration",
+        "source_paragraph": 112,
+        "read_seconds": 9.2
+      }
+    },
+    {
+      "scene": "opening_bedroom",
+      "id": "bedroom_113",
+      "before": {
+        "id": "bedroom_113",
+        "speaker": "旁白",
+        "text": "书桌，床，镜子，一应俱全，甚至奥布里还为她准备了书架，西比拉站起身，将行李放在床上，手指摸着崭新的木柜，看来奥布里并不准备为难她。",
+        "kind": "narration",
+        "source_paragraph": 113,
+        "read_seconds": 10.79,
+        "actions": [
+          {
+            "at": "西比拉站起身",
+            "event": "stand_up"
+          },
+          {
+            "at": "将行李放在床上",
+            "event": "put_luggage"
+          },
+          {
+            "at": "手指摸着崭新的木柜",
+            "event": "inspect_cabinet"
+          }
+        ]
+      },
+      "after": {
+        "id": "bedroom_113",
+        "speaker": "旁白",
+        "text": "你站起身，将行李放在床上，手指摸着崭新的木柜。看来奥布里并不准备为难你。",
+        "kind": "narration",
+        "source_paragraph": 113,
+        "read_seconds": 6.34,
+        "actions": [
+          {
+            "at": "你站起身",
+            "event": "stand_up"
+          },
+          {
+            "at": "将行李放在床上",
+            "event": "put_luggage"
+          },
+          {
+            "at": "手指摸着崭新的木柜",
+            "event": "inspect_cabinet"
+          }
+        ]
+      }
+    },
+    {
+      "scene": "opening_bedroom",
+      "id": "bedroom_116",
+      "before": {
+        "id": "bedroom_116",
+        "speaker": "旁白",
+        "text": "房外，忽然传来一个稚嫩又胆怯的喊声，不用打开房门，西比拉也知道是谁。",
+        "kind": "narration",
+        "source_paragraph": 116,
+        "read_seconds": 6.36
+      },
+      "after": {
+        "id": "bedroom_116",
+        "speaker": "旁白",
+        "text": "房外，忽然传来一个稚嫩又胆怯的喊声，不用打开房门，你也知道是谁。",
+        "kind": "narration",
+        "source_paragraph": 116,
+        "read_seconds": 5.77
+      }
+    },
+    {
+      "scene": "opening_bedroom",
+      "id": "bedroom_117",
+      "before": {
+        "id": "bedroom_117",
+        "speaker": "旁白",
+        "text": "西比拉将门轻轻打开一条不大不小的缝，果然，一个瘦小的身影便出现在她面前，正是海尔，手上举着两套衣服，一套是很经典的女仆服饰，而另一套是作为教师的衣服，西比拉看着像是女牧师的衣服。",
+        "kind": "narration",
+        "source_paragraph": 117,
+        "read_seconds": 14.21,
+        "actions": [
+          {
+            "at": "一条不大不小的缝",
+            "event": "crack_door"
+          }
+        ]
+      },
+      "after": {
+        "id": "bedroom_117",
+        "speaker": "旁白",
+        "text": "你将门轻轻打开一条不大不小的缝，海尔站在门外。一套是女仆服，另一套是作为教师的衣服，你看着像是女牧师的衣服。",
+        "kind": "narration",
+        "source_paragraph": 117,
+        "read_seconds": 8.91,
+        "actions": [
+          {
+            "at": "一条不大不小的缝",
+            "event": "crack_door"
+          }
+        ]
+      }
+    },
+    {
+      "scene": "opening_bedroom",
+      "id": "bedroom_118",
+      "before": {
+        "id": "bedroom_118",
+        "speaker": "旁白",
+        "text": "西比拉接过衣服，笑了笑。",
+        "kind": "narration",
+        "source_paragraph": 118,
+        "read_seconds": 2.91,
+        "actions": [
+          {
+            "at": "接过衣服",
+            "event": "take_clothes"
+          }
+        ]
+      },
+      "after": {
+        "id": "bedroom_118",
+        "speaker": "旁白",
+        "text": "你接过衣服，笑了笑。",
+        "kind": "narration",
+        "source_paragraph": 118,
+        "read_seconds": 2.63,
+        "actions": [
+          {
+            "at": "接过衣服",
+            "event": "take_clothes"
+          }
+        ]
+      }
+    },
+    {
+      "scene": "opening_bedroom",
+      "id": "bedroom_134",
+      "before": {
+        "id": "bedroom_134",
+        "speaker": "旁白",
+        "text": "西比拉见海尔慌乱的样子，倚着房门，语气轻柔，随后准备将门关上。",
+        "kind": "narration",
+        "source_paragraph": 134,
+        "read_seconds": 5.63,
+        "actions": [
+          {
+            "at": "准备将门关上",
+            "event": "close_door"
+          }
+        ]
+      },
+      "after": {
+        "id": "bedroom_134",
+        "speaker": "旁白",
+        "text": "你见海尔慌乱的样子，倚着房门，语气轻柔，随后准备将门关上。",
+        "kind": "narration",
+        "source_paragraph": 134,
+        "read_seconds": 5.34,
+        "actions": [
+          {
+            "at": "准备将门关上",
+            "event": "close_door"
+          }
+        ]
+      }
+    },
+    {
+      "scene": "opening_bedroom",
+      "id": "bedroom_140",
+      "before": {
+        "id": "bedroom_140",
+        "speaker": "旁白",
+        "text": "西比拉重新将门打开，指着床边，随后将衣服放在了书桌之上。",
+        "kind": "narration",
+        "source_paragraph": 140,
+        "read_seconds": 5.5,
+        "actions": [
+          {
+            "at": "重新将门打开",
+            "event": "open_inside"
+          },
+          {
+            "at": "指着床边",
+            "event": "indicate_bed"
+          },
+          {
+            "at": "放在了书桌之上",
+            "event": "put_clothes"
+          }
+        ]
+      },
+      "after": {
+        "id": "bedroom_140",
+        "speaker": "旁白",
+        "text": "你重新将门打开，指着床边，随后将衣服放在了书桌之上。",
+        "kind": "narration",
+        "source_paragraph": 140,
+        "read_seconds": 4.91,
+        "actions": [
+          {
+            "at": "重新将门打开",
+            "event": "open_inside"
+          },
+          {
+            "at": "指着床边",
+            "event": "indicate_bed"
+          },
+          {
+            "at": "放在了书桌之上",
+            "event": "put_clothes"
+          }
+        ]
+      }
+    },
+    {
+      "scene": "opening_bedroom",
+      "id": "bedroom_141",
+      "before": {
+        "id": "bedroom_141",
+        "speaker": "旁白",
+        "text": "海尔走进房间，好奇地打量着西比拉的布置，毫不掩饰她的羡慕，眼睛一闪一闪的发着亮。",
+        "kind": "narration",
+        "source_paragraph": 141,
+        "read_seconds": 6.91,
+        "actions": [
+          {
+            "at": "走进房间",
+            "event": "haier_enters"
+          }
+        ]
+      },
+      "after": {
+        "id": "bedroom_141",
+        "speaker": "旁白",
+        "text": "海尔走进房间，好奇地打量着，毫不掩饰她的羡慕。",
+        "kind": "narration",
+        "source_paragraph": 141,
+        "read_seconds": 4.49,
+        "actions": [
+          {
+            "at": "走进房间",
+            "event": "haier_enters"
+          }
+        ]
+      }
+    },
+    {
+      "scene": "opening_bedroom",
+      "id": "bedroom_150",
+      "before": {
+        "id": "bedroom_150",
+        "speaker": "旁白",
+        "text": "西比拉牵着海尔在床沿坐下，坐下时西比拉还能听见床垫发出“咔嚓”一声。",
+        "kind": "narration",
+        "source_paragraph": 150,
+        "read_seconds": 6.36,
+        "actions": [
+          {
+            "at": "在床沿坐下",
+            "event": "sit_together"
+          }
+        ]
+      },
+      "after": {
+        "id": "bedroom_150",
+        "speaker": "旁白",
+        "text": "你牵着海尔在床沿坐下，床垫发出一声轻响。",
+        "kind": "narration",
+        "source_paragraph": 150,
+        "read_seconds": 4.06,
+        "actions": [
+          {
+            "at": "在床沿坐下",
+            "event": "sit_together"
+          }
+        ]
+      }
+    },
+    {
+      "scene": "opening_bedroom",
+      "id": "bedroom_164",
+      "before": {
+        "id": "bedroom_164",
+        "speaker": "旁白",
+        "text": "西比拉笑了笑。",
+        "kind": "narration",
+        "source_paragraph": 164,
+        "read_seconds": 2.4
+      },
+      "after": {
+        "id": "bedroom_164",
+        "speaker": "旁白",
+        "text": "你笑了笑。",
+        "kind": "narration",
+        "source_paragraph": 164,
+        "read_seconds": 2.4
+      }
+    },
+    {
+      "scene": "opening_bedroom",
+      "id": "bedroom_166",
+      "before": {
+        "id": "bedroom_166",
+        "speaker": "旁白",
+        "text": "海尔瞟了瞟西比拉，脸色忽然变得红润——",
+        "kind": "narration",
+        "source_paragraph": 166,
+        "read_seconds": 5
+      },
+      "after": {
+        "id": "bedroom_166",
+        "speaker": "旁白",
+        "text": "海尔瞟了你一眼，脸色忽然变得红润。",
+        "kind": "narration",
+        "source_paragraph": 166,
+        "read_seconds": 3.63
+      }
+    },
+    {
+      "scene": "opening_bedroom",
+      "id": "bedroom_169",
+      "before": {
+        "id": "bedroom_169",
+        "speaker": "旁白",
+        "text": "西比拉惊讶地笑起来——",
+        "kind": "narration",
+        "source_paragraph": 169,
+        "read_seconds": 5
+      },
+      "after": {
+        "id": "bedroom_169",
+        "speaker": "旁白",
+        "text": "你有些惊讶，随后笑起来。",
+        "kind": "narration",
+        "source_paragraph": 169,
+        "read_seconds": 2.91
+      }
+    },
+    {
+      "scene": "opening_bedroom",
+      "id": "bedroom_172",
+      "before": {
+        "id": "bedroom_172",
+        "speaker": "旁白",
+        "text": "海尔没有勉强，沉默着晃了晃腿，最后跳下床，转了个身看向西比拉——",
+        "kind": "narration",
+        "source_paragraph": 172,
+        "read_seconds": 6.07,
+        "actions": [
+          {
+            "at": "跳下床",
+            "event": "haier_stands"
+          },
+          {
+            "at": "看向西比拉",
+            "event": "haier_turns"
+          }
+        ]
+      },
+      "after": {
+        "id": "bedroom_172",
+        "speaker": "旁白",
+        "text": "海尔没有勉强，沉默着晃了晃腿，最后跳下床，转了个身看向你。",
+        "kind": "narration",
+        "source_paragraph": 172,
+        "read_seconds": 5.34,
+        "actions": [
+          {
+            "at": "跳下床",
+            "event": "haier_stands"
+          },
+          {
+            "at": "看向你",
+            "event": "haier_turns"
+          }
+        ]
+      }
+    },
+    {
+      "scene": "opening_bedroom",
+      "id": "bedroom_175",
+      "before": {
+        "id": "bedroom_175",
+        "speaker": "旁白",
+        "text": "西比拉点了点头，将海尔送出房间。",
+        "kind": "narration",
+        "source_paragraph": 175,
+        "read_seconds": 3.49,
+        "actions": [
+          {
+            "at": "将海尔送出房间",
+            "event": "escort_out"
+          }
+        ]
+      },
+      "after": {
+        "id": "bedroom_175",
+        "speaker": "旁白",
+        "text": "你点了点头，将海尔送出房间。",
+        "kind": "narration",
+        "source_paragraph": 175,
+        "read_seconds": 3.2,
+        "actions": [
+          {
+            "at": "将海尔送出房间",
+            "event": "escort_out"
+          }
+        ]
+      }
+    },
+    {
+      "scene": "opening_bedroom",
+      "id": "bedroom_181",
+      "before": {
+        "id": "bedroom_181",
+        "speaker": "旁白",
+        "text": "西比拉挥挥手，将房门轻轻关上。",
+        "kind": "narration",
+        "source_paragraph": 181,
+        "read_seconds": 5,
+        "actions": [
+          {
+            "at": "将房门轻轻关上",
+            "event": "close_farewell"
+          }
+        ]
+      },
+      "after": {
+        "id": "bedroom_181",
+        "speaker": "旁白",
+        "text": "你将房门关好，跟着海尔去书房。",
+        "kind": "narration",
+        "source_paragraph": 181,
+        "read_seconds": 3.34,
+        "actions": [
+          {
+            "at": "将房门关好",
+            "event": "close_farewell"
+          }
+        ]
+      }
+    },
+    {
+      "scene": "opening_study",
+      "id": "study_183",
+      "before": {
+        "id": "study_183",
+        "source_paragraph": 183,
+        "speaker": "旁白",
+        "text": "西比拉跟着海尔来到书房前，深吸了一口气，敲了敲门。",
+        "kind": "narration",
+        "read_seconds": 4.77,
+        "actions": [
+          {
+            "at": "书房前",
+            "event": "approach"
+          },
+          {
+            "at": "敲了敲门",
+            "event": "knock_study"
+          }
+        ]
+      },
+      "after": {
+        "id": "study_183",
+        "source_paragraph": 183,
+        "speaker": "旁白",
+        "text": "你跟在海尔的身边走到书房前，深深地吸了一口气，敲了敲门。",
+        "kind": "narration",
+        "read_seconds": 5.2,
+        "actions": [
+          {
+            "at": "书房前",
+            "event": "approach"
+          },
+          {
+            "at": "敲了敲门",
+            "event": "knock_study"
+          }
+        ]
+      }
+    },
+    {
+      "scene": "opening_study",
+      "id": "study_185",
+      "before": {
+        "id": "study_185",
+        "source_paragraph": 185,
+        "speaker": "西比拉",
+        "text": "沃大人，请问有什么吩咐？",
+        "kind": "dialogue",
+        "read_seconds": 2.91
+      },
+      "after": {
+        "id": "study_185",
+        "source_paragraph": 185,
+        "speaker": "西比拉",
+        "text": "沃大人，请问是有什么需要交代的事吗？",
+        "kind": "dialogue",
+        "read_seconds": 3.77
+      }
+    },
+    {
+      "scene": "opening_study",
+      "id": "study_186",
+      "before": {
+        "id": "study_186",
+        "source_paragraph": 186,
+        "speaker": "奥布里",
+        "text": "不必紧张，西比拉小姐。有件小事想交代给你。",
+        "kind": "dialogue",
+        "read_seconds": 4.2
+      },
+      "after": {
+        "id": "study_186",
+        "source_paragraph": 186,
+        "speaker": "奥布里",
+        "text": "西比拉小姐，你不必紧张，只是一件无关紧要的小事。",
+        "kind": "dialogue",
+        "read_seconds": 4.63
+      }
+    },
+    {
+      "scene": "opening_study",
+      "id": "study_187",
+      "before": {
+        "id": "study_187",
+        "source_paragraph": 187,
+        "speaker": "旁白",
+        "text": "西比拉仍有些紧张。",
+        "kind": "narration",
+        "read_seconds": 2.49
+      },
+      "after": {
+        "id": "study_187",
+        "source_paragraph": 187,
+        "speaker": "旁白",
+        "text": "你显然没有丝毫放松的心思。",
+        "kind": "narration",
+        "read_seconds": 3.06
+      }
+    },
+    {
+      "scene": "opening_study",
+      "id": "study_188",
+      "before": {
+        "id": "study_188",
+        "source_paragraph": 188,
+        "speaker": "奥布里",
+        "text": "我想请你把每天的生活记下来。在府里见到的事，也可以一并写进去。",
+        "kind": "dialogue",
+        "read_seconds": 5.63
+      },
+      "after": {
+        "id": "study_188",
+        "source_paragraph": 188,
+        "speaker": "奥布里",
+        "text": "我想请你记录下每天的生活，要是可以，连着府中的也一起。",
+        "kind": "dialogue",
+        "read_seconds": 5.06
+      }
+    },
+    {
+      "scene": "opening_study",
+      "id": "study_189",
+      "before": {
+        "id": "study_189",
+        "source_paragraph": 189,
+        "speaker": "旁白",
+        "text": "西比拉犹豫片刻，点了点头。",
+        "kind": "narration",
+        "read_seconds": 3.06,
+        "actions": [
+          {
+            "at": "点了点头",
+            "event": "nod"
+          }
+        ]
+      },
+      "after": {
+        "id": "study_189",
+        "source_paragraph": 189,
+        "speaker": "旁白",
+        "text": "你纠结地看着他，最终点了点头。",
+        "kind": "narration",
+        "read_seconds": 3.34,
+        "actions": [
+          {
+            "at": "点了点头",
+            "event": "nod"
+          }
+        ]
+      }
+    },
+    {
+      "scene": "opening_study",
+      "id": "study_190",
+      "before": {
+        "id": "study_190",
+        "source_paragraph": 190,
+        "speaker": "西比拉",
+        "text": "我明白了，大人。请问，这些记录要写在哪里？",
+        "kind": "dialogue",
+        "read_seconds": 4.2
+      },
+      "after": {
+        "id": "study_190",
+        "source_paragraph": 190,
+        "speaker": "西比拉",
+        "text": "我明白了，大人，请问是要用什么记录呢？",
+        "kind": "dialogue",
+        "read_seconds": 3.91
+      }
+    },
+    {
+      "scene": "opening_study",
+      "id": "study_192",
+      "before": {
+        "id": "study_192",
+        "source_paragraph": 192,
+        "speaker": "旁白",
+        "text": "西比拉带着厚书退出书房，轻轻带上了门。",
+        "kind": "narration",
+        "read_seconds": 3.91,
+        "actions": [
+          {
+            "at": "退出书房",
+            "event": "leave_study"
+          },
+          {
+            "at": "轻轻带上",
+            "event": "close_study"
+          }
+        ]
+      },
+      "after": {
+        "id": "study_192",
+        "source_paragraph": 192,
+        "speaker": "旁白",
+        "text": "你退出书房，将门轻轻带上。",
+        "kind": "narration",
+        "read_seconds": 3.06,
+        "actions": [
+          {
+            "at": "退出书房",
+            "event": "leave_study"
+          },
+          {
+            "at": "轻轻带上",
+            "event": "close_study"
+          }
+        ]
+      }
+    }
+  ]
+}

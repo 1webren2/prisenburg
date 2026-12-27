@@ -1,0 +1,31 @@
+{
+	"anchor": [
+		32,
+		92
+	],
+	"columns": [
+		"step_a",
+		"idle",
+		"step_b"
+	],
+	"frame_size": [
+		64,
+		96
+	],
+	"row_boundaries": [
+		0,
+		364,
+		711,
+		1072,
+		1448
+	],
+	"rows": [
+		"front",
+		"back",
+		"right",
+		"left"
+	],
+	"shared_scale": 0.242253521126761,
+	"source_sha256": "48efb80b69818bfc3bb6f47f2f2b64421909c3f991b59593f81530703951cd9e",
+	"status": "motion_draft_needs_art_review"
+}

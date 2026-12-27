@@ -1,0 +1,82 @@
+{
+  "authority": "2026-11-18 用户认可游戏对白改编建议并明确要求开始修改。仅适用于2.0已制作开场。",
+  "entries": [
+    {
+      "scene": "opening_arrival",
+      "source_paragraph": 103,
+      "original": "奥布里将伊莎贝尔放回原位，拍了拍她的头，对布朗说道：",
+      "text": "奥布里将伊莎贝尔放回原位，拍了拍她的头。",
+      "reason": "保留动作与情绪，去除重复引语提示"
+    },
+    {
+      "scene": "opening_arrival",
+      "source_paragraph": 106,
+      "original": "布朗直起身向你说道：",
+      "text": "布朗直起身。",
+      "reason": "保留动作与情绪，去除重复引语提示"
+    },
+    {
+      "scene": "opening_bedroom",
+      "source_paragraph": 118,
+      "original": "她将衣服从海尔手上拿下，笑着说——",
+      "text": "西比拉接过衣服，笑了笑。",
+      "reason": "保留动作与情绪，去除重复引语提示"
+    },
+    {
+      "scene": "opening_bedroom",
+      "source_paragraph": 134,
+      "original": "西比拉见海尔慌乱的样子，倚着房门轻轻说道，随后准备将门关上。",
+      "text": "西比拉见海尔慌乱的样子，倚着房门，语气轻柔，随后准备将门关上。",
+      "reason": "保留动作与情绪，去除重复引语提示"
+    },
+    {
+      "scene": "opening_bedroom",
+      "source_paragraph": 135,
+      "original": "海尔见状将手卡着门，说道——",
+      "text": "海尔伸手抵住了门。",
+      "reason": "保留动作与情绪，去除重复引语提示"
+    },
+    {
+      "scene": "opening_bedroom",
+      "source_paragraph": 141,
+      "original": "海尔走进房间，好奇地打量着西比拉的布置，毫不掩饰她的羡慕，眼睛一闪一闪的发着亮，她说道——",
+      "text": "海尔走进房间，好奇地打量着西比拉的布置，毫不掩饰她的羡慕，眼睛一闪一闪的发着亮。",
+      "reason": "保留动作与情绪，去除重复引语提示"
+    },
+    {
+      "scene": "opening_bedroom",
+      "source_paragraph": 151,
+      "original": "海尔说道——",
+      "text": null,
+      "reason": "删除纯说话人提示"
+    },
+    {
+      "scene": "opening_bedroom",
+      "source_paragraph": 157,
+      "original": "西比拉问道。",
+      "text": null,
+      "reason": "删除纯说话人提示"
+    },
+    {
+      "scene": "opening_bedroom",
+      "source_paragraph": 161,
+      "original": "海尔摇了摇头，嘟着嘴，坐在床上的脚还碰不到地面，随意地晃着，低下头说道——",
+      "text": "海尔摇了摇头，嘟着嘴，坐在床上的脚还碰不到地面，随意地晃着，低下头。",
+      "reason": "保留动作与情绪，去除重复引语提示"
+    },
+    {
+      "scene": "opening_bedroom",
+      "source_paragraph": 164,
+      "original": "西比拉笑着说。",
+      "text": "西比拉笑了笑。",
+      "reason": "保留动作与情绪，去除重复引语提示"
+    },
+    {
+      "scene": "opening_bedroom",
+      "source_paragraph": 175,
+      "original": "西比拉点了点头，将海尔送出房间，对她说道。",
+      "text": "西比拉点了点头，将海尔送出房间。",
+      "reason": "保留动作与情绪，去除重复引语提示"
+    }
+  ]
+}

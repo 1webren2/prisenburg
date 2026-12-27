@@ -1,0 +1,9 @@
+{
+  "authority": "作者于2026-11-10明确补充的演出规则",
+  "party": ["布朗管家", "西比拉", "海尔"],
+  "haier_role": "撑伞迎接并陪同两人入堡，避免两人淋雨",
+  "haier_present_through": ["吊桥", "门洞", "外庭院", "前往大厅的路线"],
+  "haier_stops_at": "大厅门口",
+  "silent_presence": true,
+  "dialogue_policy": "没有台词不代表离场；不为在场补写对白"
+}

@@ -1,0 +1,32 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/hall_3d.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/hall3d/CastleHall.glb" id="2"]
+
+[node name="HallPreview" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Castle" parent="." instance=ExtResource("2")]
+
+[node name="Camera" type="Camera3D" parent="."]
+projection = 1
+size = 11.6
+current = true
+near = 0.05
+far = 70.0
+
+[node name="World" type="WorldEnvironment" parent="."]
+
+[node name="Daylight" type="DirectionalLight3D" parent="."]
+shadow_enabled = true
+shadow_bias = 0.035
+shadow_normal_bias = 1.2
+directional_shadow_max_distance = 47.0
+
+[node name="Collision" type="StaticBody3D" parent="."]
+
+[node name="Sibylla" type="CharacterBody3D" parent="."]
+floor_snap_length = 0.23
+floor_constant_speed = true
+
+[node name="Help" type="CanvasLayer" parent="."]

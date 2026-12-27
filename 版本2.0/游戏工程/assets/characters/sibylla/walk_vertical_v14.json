@@ -1,0 +1,66 @@
+{
+	"columns": [
+		0,
+		0,
+		2,
+		4,
+		4,
+		2
+	],
+	"foot_overlay": false,
+	"head": "original idle y0..39",
+	"lower_body": "whole original pixels, no resizing/cropping seam",
+	"offsets": [
+		[
+			0,
+			2
+		],
+		[
+			0,
+			2
+		],
+		[
+			0,
+			0
+		],
+		[
+			0,
+			2
+		],
+		[
+			0,
+			2
+		],
+		[
+			0,
+			0
+		],
+		[
+			1,
+			0
+		],
+		[
+			1,
+			0
+		],
+		[
+			0,
+			0
+		],
+		[
+			-1,
+			1
+		],
+		[
+			-1,
+			1
+		],
+		[
+			0,
+			0
+		]
+	],
+	"scale": 1,
+	"source": "walk_everyday_v7.png",
+	"source_sha256": "957998c18c420433ca260bc940436027891adcdb5ddd3c9b2282c45c705f4868"
+}

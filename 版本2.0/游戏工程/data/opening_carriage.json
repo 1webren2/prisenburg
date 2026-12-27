@@ -1,0 +1,216 @@
+{
+  "id": "opening_carriage",
+  "text_status": "author_confirmed_script",
+  "source": "版本1.0/作者剧情稿/当前有效/普里森堡_第一二天剧情稿_第一夜日记后续衔接修正版.docx",
+  "source_sha256": "04a122b877363bac9019d17cf93077147b2c8cd0f19829f31fb7b14218373575",
+  "scope": "Complete author carriage sequence: narration and dialogue in source order, paragraphs 5-24 excluding section headings. No added fiction.",
+  "lines": [
+    {
+      "id": "carriage_narration_01",
+      "speaker": "旁白",
+      "text": "蒙克特常常阴雨连绵，在普里森堡里则更为明显。即使是正午，潮湿的泥泞还是将马腿死死缠住，让马车只能缓慢挪动。",
+      "kind": "narration",
+      "section": "road",
+      "source_paragraph": 5,
+      "post_pause": 1.8,
+      "read_seconds": 8.77,
+      "travel_to": 147.3
+    },
+    {
+      "id": "carriage_narration_02",
+      "speaker": "旁白",
+      "text": "你与布朗管家来到了奥布里·德·沃伯爵的领地。",
+      "kind": "narration",
+      "section": "road",
+      "source_paragraph": 6,
+      "post_pause": 1.8,
+      "read_seconds": 5.8,
+      "travel_to": 238.5
+    },
+    {
+      "id": "carriage_narration_03",
+      "speaker": "旁白",
+      "text": "车帘被掀开一条缝，雨点立刻打在布朗管家脸上。",
+      "kind": "narration",
+      "section": "road",
+      "source_paragraph": 7,
+      "post_pause": 1.8,
+      "read_seconds": 5.8,
+      "travel_to": 329.7
+    },
+    {
+      "id": "carriage_01",
+      "speaker": "布朗管家",
+      "text": "哦！这该死的雨，我们恐怕得天黑才能到伯爵家中了。",
+      "kind": "dialogue",
+      "section": "road",
+      "source_paragraph": 8,
+      "post_pause": 1.1,
+      "read_seconds": 5.1,
+      "travel_to": 409.9
+    },
+    {
+      "id": "carriage_narration_04",
+      "speaker": "旁白",
+      "text": "他骂了一声，又把帘子摔回去，抬起倒八眉，看向你。",
+      "kind": "narration",
+      "section": "road",
+      "source_paragraph": 9,
+      "post_pause": 1.8,
+      "read_seconds": 5.8,
+      "travel_to": 501.1
+    },
+    {
+      "id": "carriage_02",
+      "speaker": "布朗管家",
+      "text": "西比拉小姐，作为奥布里大人新买下的仆人，你对于路途延期似乎很不在意呢。",
+      "kind": "dialogue",
+      "section": "road",
+      "source_paragraph": 10,
+      "post_pause": 1.1,
+      "read_seconds": 6.1,
+      "travel_to": 597.0
+    },
+    {
+      "id": "carriage_narration_05",
+      "speaker": "旁白",
+      "text": "布朗管家的声音刺进你的耳朵。你抬起头，有些疲惫又无奈地望向他。",
+      "kind": "narration",
+      "section": "road",
+      "source_paragraph": 11,
+      "post_pause": 1.8,
+      "read_seconds": 5.63,
+      "travel_to": 695.0
+    },
+    {
+      "id": "carriage_03",
+      "speaker": "西比拉",
+      "text": "管家先生，我已经习惯了因为各种原因导致延长的路途。相比这些，我更担忧让伯爵大人等得久了。",
+      "kind": "dialogue",
+      "section": "road",
+      "source_paragraph": 12,
+      "post_pause": 1.1,
+      "read_seconds": 7.39,
+      "travel_to": 811.2
+    },
+    {
+      "id": "carriage_04",
+      "speaker": "布朗管家",
+      "text": "西比拉小姐，很快就能见到了。",
+      "kind": "dialogue",
+      "section": "road",
+      "source_paragraph": 13,
+      "post_pause": 1.1,
+      "read_seconds": 5.1,
+      "travel_to": 891.4
+    },
+    {
+      "id": "carriage_narration_06",
+      "speaker": "旁白",
+      "text": "你扭过头，望向车外的阴云。车队正好驶入普里森堡的外层树林，光线更加阴暗。",
+      "kind": "narration",
+      "section": "forest",
+      "source_paragraph": 15,
+      "post_pause": 1.8,
+      "read_seconds": 6.94,
+      "travel_to": 1000.5
+    },
+    {
+      "id": "carriage_narration_07",
+      "speaker": "旁白",
+      "text": "你叫做西比拉·德·克莱尔，克莱尔伯爵的长女。",
+      "kind": "narration",
+      "section": "forest",
+      "source_paragraph": 16,
+      "post_pause": 1.8,
+      "read_seconds": 5.8,
+      "travel_to": 1091.7
+    },
+    {
+      "id": "carriage_narration_08",
+      "speaker": "旁白",
+      "text": "半年前，克莱尔伯爵被沃伯爵向查理陛下提起诉讼，最终以异教徒罪名剥夺爵位。克莱尔家族领地大部分赏给了沃伯爵，子女被当作仆人售卖。",
+      "kind": "narration",
+      "section": "forest",
+      "source_paragraph": 17,
+      "post_pause": 1.8,
+      "read_seconds": 10.8,
+      "travel_to": 1261.5
+    },
+    {
+      "id": "carriage_narration_09",
+      "speaker": "旁白",
+      "text": "几日前，你被沃伯爵买下，如今正被布朗管家运往普里森堡的府邸。",
+      "kind": "narration",
+      "section": "forest",
+      "source_paragraph": 18,
+      "post_pause": 1.8,
+      "read_seconds": 6.09,
+      "travel_to": 1357.3
+    },
+    {
+      "id": "carriage_05",
+      "speaker": "西比拉",
+      "text": "管家先生，请问伯爵大人要怎么安排我呢？",
+      "kind": "dialogue",
+      "section": "forest",
+      "source_paragraph": 19,
+      "post_pause": 1.1,
+      "read_seconds": 5.1,
+      "travel_to": 1437.5
+    },
+    {
+      "id": "carriage_06",
+      "speaker": "布朗管家",
+      "text": "这一切都要听奥布里大人的安排！",
+      "kind": "dialogue",
+      "section": "forest",
+      "source_paragraph": 20,
+      "post_pause": 1.1,
+      "read_seconds": 5.1,
+      "travel_to": 1517.6
+    },
+    {
+      "id": "carriage_07",
+      "speaker": "西比拉",
+      "text": "我知道了，管家先生。",
+      "kind": "dialogue",
+      "section": "forest",
+      "source_paragraph": 21,
+      "post_pause": 1.1,
+      "read_seconds": 5.1,
+      "travel_to": 1597.8,
+      "on_leave": "window_silence"
+    },
+    {
+      "id": "carriage_narration_10",
+      "speaker": "旁白",
+      "text": "你继续望向车外的乌云。不远处，一座古典质朴的城堡缓缓浮现在阴雨之中——灰褐色城墙与山融为一体，只有塔楼顶端的蓝色旗帜在雨中摇曳。",
+      "kind": "narration",
+      "section": "castle",
+      "source_paragraph": 23,
+      "post_pause": 1.8,
+      "read_seconds": 10.94,
+      "travel_to": 1769.9,
+      "on_enter": "reveal_castle"
+    },
+    {
+      "id": "carriage_08",
+      "speaker": "布朗管家",
+      "text": "西比拉小姐，就快要到了。",
+      "kind": "dialogue",
+      "section": "castle",
+      "source_paragraph": 24,
+      "post_pause": 1.1,
+      "read_seconds": 5.1,
+      "travel_to": 1850
+    }
+  ],
+  "establish_seconds": 2.5,
+  "auto_estimate_seconds": 120.2,
+  "presentation_events": {
+    "window_silence_seconds": 10.0,
+    "castle_reveal_seconds": 4.0,
+    "castle_minimum_view_seconds": 4.0
+  }
+}

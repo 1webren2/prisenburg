@@ -1,0 +1,84 @@
+{
+  "authority": "2026-11-25 用户要求备课选择连接次日课堂，并分别表现身体实践与教义讲解。",
+  "scope": "新增课堂过程旁白为授权改编，不冒充小说原文；人物对白仍来自原文。",
+  "choices": {
+    "first": [
+      "etiquette",
+      "doctrine"
+    ],
+    "method": [
+      "steps",
+      "whole"
+    ]
+  },
+  "narration": [
+    {
+      "action": "to_practice",
+      "narration": "两人离开书桌，在空地上相对站定。"
+    },
+    {
+      "action": "bow_demo",
+      "narration": "西比拉先示范问候时的站姿与行礼。"
+    },
+    {
+      "action": "bow_follow",
+      "narration": "她将动作拆开，伊莎贝尔跟着练习站姿，再试着俯身行礼。"
+    },
+    {
+      "action": "bow_correct",
+      "narration": "西比拉走近一些，指出她抬头过早的地方，重新示范。"
+    },
+    {
+      "action": "bow_retry",
+      "narration": "伊莎贝尔照着又做了一次，随后把脸转向门口。"
+    },
+    {
+      "action": "bow_try",
+      "narration": "轮到独立尝试，伊莎贝尔将问候与行礼的先后弄混了。"
+    },
+    {
+      "action": "bow_correct",
+      "narration": "西比拉将完整动作重新做了一遍，示意她留意先后。"
+    },
+    {
+      "action": "bow_retry",
+      "narration": "伊莎贝尔再次尝试，动作渐渐敷衍起来。"
+    },
+    {
+      "action": "to_desk",
+      "narration": "伊莎贝尔在桌后坐着，西比拉翻开昨夜选定的教典段落。"
+    },
+    {
+      "action": "explain",
+      "narration": "西比拉讲解选定的一小段，指着书上的文字说明意思。"
+    },
+    {
+      "action": "read_follow",
+      "narration": "她读完一句便停下来，等伊莎贝尔跟读，再解释下一句。"
+    },
+    {
+      "action": "read_correct",
+      "narration": "伊莎贝尔漏掉了几个词。西比拉指回那一行，带她重新读过。"
+    },
+    {
+      "action": "read_try",
+      "narration": "讲解结束，西比拉请她复述。伊莎贝尔说到一半，停了下来。"
+    },
+    {
+      "action": "read_correct",
+      "narration": "西比拉重新解释前后的意思，伊莎贝尔低头看了看书。"
+    },
+    {
+      "action": "read_restless",
+      "narration": "再读下去时，伊莎贝尔的目光开始离开书页。"
+    },
+    {
+      "action": "to_desk",
+      "narration": "两人回到桌边，温习刚才读过的内容。"
+    },
+    {
+      "action": "review",
+      "narration": "西比拉继续讲解。伊莎贝尔坐不住了，跟读的声音也渐渐停下。"
+    }
+  ]
+}

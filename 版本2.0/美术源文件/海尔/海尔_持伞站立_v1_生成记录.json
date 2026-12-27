@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-10",
+  "tool": "built-in image_gen",
+  "mode": "precise-object-edit",
+  "prompt": "Use case: precise-object-edit. Asset: production top-down RPG pixel sprite, transparent background. Edit target: attached approved Haier four-view sprite strip. Modify ONLY the FRONT character (first cell) into a clearly readable one-hand umbrella-holding standing pose; other views are reference only and should be omitted from output. Output ONE front-facing full-body sprite, crisp native low-resolution pixel clusters, no blur, no glow, no text. Preserve exactly her approved child height and width, head/hair silhouette, face, blue-black long hair, white gathered blouse, charcoal pinafore, hem, shoes and grounded neutral stance. Same slightly overhead camera. Her RIGHT arm on VIEWER LEFT bends naturally at the elbow, moving her fist up beside the left edge of her ribcage, just below shoulder height. White sleeve must connect shoulder to elbow to wrist; small skin-tone fist wraps around a slim vertical wooden umbrella shaft beside her body, NOT across her face. Her other arm rests naturally by her side. Include only a SHORT straight segment of shaft through the fist, not canopy; the reusable game umbrella will extend from this grip. Hand must visibly enclose the shaft with fingers in FRONT and thumb to the side. No clasped hands, no hands on hips, no additional character, no aging up, no wider shoulders, no new dress, no lift of a foot. Frame with transparent margin, single sprite oriented straight down toward camera. Make discrete square pixel art matching reference, no smooth painted detail.",
+  "reference": "../../游戏工程/assets/characters/haier/standing_child_v3.png",
+  "source": "海尔_持伞站立_v1.png",
+  "runtime": "../../游戏工程/assets/characters/haier/holding_umbrella_v1.png",
+  "processing": "Godot Image: alpha threshold 0.5, crop alpha bounds, nearest-neighbour resize to 66px tall, place on 64x96 frame with anchor [32,92]. No changes to approved standing/walk sheets.",
+  "registration": {
+    "frame_size": [
+      64,
+      96
+    ],
+    "visible_height": 66,
+    "anchor": [
+      32,
+      92
+    ],
+    "grip_pixel": [
+      23,
+      60
+    ],
+    "grip_relative_to_feet": [
+      -9,
+      -32
+    ]
+  },
+  "status": "single front standing holding pose integrated in formal opening; not a walking animation"
+}

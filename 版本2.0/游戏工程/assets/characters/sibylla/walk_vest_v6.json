@@ -1,0 +1,25 @@
+{
+	"anchor": [
+		32,
+		92
+	],
+	"columns": [
+		"step_a",
+		"idle",
+		"step_b"
+	],
+	"frame_size": [
+		64,
+		96
+	],
+	"front_back_source": "walk_vest_v5.png",
+	"rows": [
+		"front",
+		"back",
+		"right",
+		"left"
+	],
+	"side_shared_scale": 0.206730769230769,
+	"source_sha256": "f9869e08c41f27882c93caad1b3791d0e3bf1e936629b4316b4c9a8d60c101cd",
+	"status": "profile_revision_requires_visual_review"
+}
